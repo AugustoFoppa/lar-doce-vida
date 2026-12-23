@@ -1,0 +1,149 @@
+{
+	"id": "config.neighborhood",
+	"name": "Vila das Amoras",
+	"slots": [
+		{
+			"lot": "lot.jasmine",
+			"map": [
+				-34,
+				-16
+			]
+		},
+		{
+			"lot": "lot.sunflower",
+			"map": [
+				0,
+				-18
+			]
+		},
+		{
+			"lot": "lot.empty",
+			"map": [
+				34,
+				-18
+			]
+		},
+		{
+			"lot": "lot.neighbor",
+			"map": [
+				-34,
+				16
+			]
+		},
+		{
+			"lot": "lot.park",
+			"map": [
+				0,
+				19
+			]
+		},
+		{
+			"lot": "lot.cafe",
+			"map": [
+				33,
+				16
+			]
+		},
+		{
+			"lot": "lot.small",
+			"map": [
+				-34,
+				-50
+			]
+		},
+		{
+			"lot": "lot.medium",
+			"map": [
+				0,
+				-52
+			]
+		},
+		{
+			"lot": "lot.studio",
+			"map": [
+				34,
+				-50
+			]
+		},
+		{
+			"lot": "lot.pool",
+			"map": [
+				-20,
+				50
+			]
+		},
+		{
+			"lot": "lot.family",
+			"map": [
+				20,
+				52
+			]
+		},
+		{
+			"lot": "lot.library",
+			"map": [
+				-68,
+				-16
+			]
+		},
+		{
+			"lot": "lot.gym",
+			"map": [
+				68,
+				-18
+			]
+		},
+		{
+			"lot": "lot.fair",
+			"map": [
+				-68,
+				16
+			]
+		},
+		{
+			"lot": "lot.lake",
+			"map": [
+				68,
+				16
+			]
+		}
+	],
+	"travel_minutes": 30,
+	"auto_return": {
+		"from_hour": 23,
+		"to_hour": 6,
+		"needs_below": {
+			"need.energy": 10,
+			"need.hygiene": 1
+		}
+	},
+	"stay_need_range": [
+		40,
+		90
+	],
+	"community_npcs": [
+		2,
+		5
+	],
+	"npc_need_range": [
+		35,
+		75
+	],
+	"npc_count": 8,
+	"travel_phrases": [
+		"Procurando o outro pé do sapato…",
+		"Regando as amoreiras da rua…",
+		"Cumprimentando o gato da esquina…",
+		"Escolhendo o caminho mais florido…",
+		"Conferindo se o fogão está desligado…",
+		"Acenando para o carteiro…"
+	],
+	"story": {
+		"hour": 12,
+		"chance": 0.1,
+		"mood_buffs": [
+			"buff.good_news",
+			"buff.bad_news"
+		]
+	}
+}

@@ -1,0 +1,16 @@
+[
+	{
+		"id": "config.stories",
+		"hour": 17,
+		"frequencies": {
+			"many": 0.8,
+			"normal": 0.5,
+			"few": 0.25,
+			"none": 0.0
+		},
+		"min_gap_hours": 24,
+		"cooldown_days": 14,
+		"max_loss": 200,
+		"diary_limit": 500
+	}
+]

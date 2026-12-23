@@ -1,0 +1,23 @@
+[
+	{"id": "int.social.chat", "display_name": "Bater papo", "friendship": 3, "social": 15, "fun": 2, "chance": 0.95, "icon": "chat", "weight": 4},
+	{"id": "int.social.joke", "display_name": "Contar piada", "friendship": 4, "social": 10, "fun": 10, "chance": 0.75, "icon": "laugh", "weight": 2},
+	{"id": "int.social.compliment", "display_name": "Elogiar", "friendship": 5, "social": 10, "fun": 2, "chance": 0.8, "icon": "star", "weight": 2},
+	{"id": "int.social.hug", "display_name": "Abraçar", "friendship": 6, "social": 18, "fun": 4, "chance": 0.85, "icon": "hug", "weight": 1.5, "requires": {"friendship_at_least": 20}},
+	{"id": "int.social.gossip", "display_name": "Fofocar", "friendship": 4, "social": 14, "fun": 8, "chance": 0.8, "icon": "whisper", "weight": 1.5, "requires": {"friendship_at_least": 10}},
+	{"id": "int.social.argue", "display_name": "Discutir", "friendship": -8, "romance": -4, "social": 8, "fun": -5, "chance": 1.0, "icon": "storm", "weight": 0.15, "friendly": false},
+	{"id": "int.social.apologize", "display_name": "Pedir desculpas", "friendship": 10, "social": 8, "chance": 0.7, "icon": "flower", "weight": 3, "requires": {"friendship_below": 0}},
+	{"id": "int.social.flirt", "display_name": "Paquerar", "friendship": 2, "romance": 6, "social": 12, "fun": 6, "chance": 0.6, "icon": "wink", "weight": 1.5, "romantic": true, "requires": {"friendship_at_least": 15}},
+	{"id": "int.social.kiss", "display_name": "Beijar", "friendship": 2, "romance": 8, "social": 18, "fun": 8, "chance": 0.7, "icon": "heart", "weight": 2, "romantic": true, "requires": {"romance_at_least": 35}},
+	{"id": "int.social.date_ask", "display_name": "Pedir em namoro", "friendship": 5, "romance": 10, "social": 15, "fun": 10, "chance": 0.8, "icon": "heart", "friendly": false, "romantic": true, "bond_result": "dating", "requires": {"romance_at_least": 50, "bond": ""}},
+	{"id": "int.social.propose", "display_name": "Pedir em casamento", "friendship": 8, "romance": 12, "social": 20, "fun": 15, "chance": 0.85, "icon": "ring", "friendly": false, "romantic": true, "bond_result": "married", "requires": {"romance_at_least": 75, "bond": "dating"}},
+	{"id": "int.social.secret", "display_name": "Contar segredo", "friendship": 8, "romance": 0, "social": 14, "fun": 4, "chance": 0.75, "icon": "whisper", "weight": 0.8, "requires": {"friendship_at_least": 40}},
+	{"id": "int.social.advice", "display_name": "Pedir conselho", "friendship": 4, "romance": 0, "social": 12, "fun": 2, "chance": 0.9, "icon": "chat", "weight": 1.0, "requires": {"friendship_at_least": 15}},
+	{"id": "int.social.dance", "display_name": "Dançar junto", "friendship": 6, "romance": 2, "social": 16, "fun": 18, "chance": 0.8, "icon": "star", "weight": 2.0, "requires": {"radio": true}},
+	{"id": "int.social.highfive", "display_name": "Toca aqui", "friendship": 3, "romance": 0, "social": 8, "fun": 8, "chance": 0.95, "icon": "smile", "weight": 1.0, "requires": {"friendship_at_least": 10}},
+	{"id": "int.social.gift", "display_name": "Dar presente (ƒ 30)", "friendship": 10, "romance": 0, "social": 12, "fun": 8, "chance": 0.9, "icon": "flower", "weight": 0.0, "friendly": false, "price": 30},
+	{"id": "int.social.story", "display_name": "Contar causo", "friendship": 4, "romance": 0, "social": 12, "fun": 10, "chance": 0.8, "icon": "laugh", "weight": 1.5},
+	{"id": "int.social.tickle", "display_name": "Fazer cócegas", "friendship": 5, "romance": 0, "social": 10, "fun": 14, "chance": 0.75, "icon": "laugh", "weight": 0.6, "requires": {"friendship_at_least": 30}},
+	{"id": "int.social.hands", "display_name": "Andar de mãos dadas", "friendship": 2, "romance": 6, "social": 16, "fun": 8, "chance": 0.9, "icon": "heart", "weight": 1.0, "requires": {"bonds": ["dating", "married"]}, "romantic": true},
+	{"id": "int.social.serenade", "display_name": "Fazer serenata", "friendship": 3, "romance": 10, "social": 14, "fun": 10, "chance": 0.65, "icon": "heart", "weight": 0.6, "requires": {"skill": {"skill.music": 3}}, "romantic": true},
+	{"id": "int.social.comfort", "display_name": "Consolar", "friendship": 8, "romance": 0, "social": 18, "fun": 2, "chance": 0.85, "icon": "hug", "weight": 3.0, "requires": {"target_emotion": "sad"}}
+]

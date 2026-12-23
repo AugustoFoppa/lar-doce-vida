@@ -1,0 +1,152 @@
+{
+	"id": "config.seasons",
+	"days_per_season": 7,
+	"length_options": [
+		7,
+		14
+	],
+	"order": [
+		"spring",
+		"summer",
+		"autumn",
+		"winter"
+	],
+	"seasons": {
+		"spring": {
+			"name": "Primavera",
+			"weather": {
+				"sunny": 55,
+				"cloudy": 20,
+				"rain": 25
+			},
+			"temp": [
+				16,
+				24
+			],
+			"heat_chance": 0.0,
+			"day_shift": 0.0,
+			"grass": "#6F9A48",
+			"grass_alt": "#5C8640",
+			"ground": "#6F9A48",
+			"foliage": "#4E8A45",
+			"blossom": "#f4a6b8"
+		},
+		"summer": {
+			"name": "Verão",
+			"weather": {
+				"sunny": 70,
+				"cloudy": 15,
+				"rain": 15
+			},
+			"temp": [
+				24,
+				29
+			],
+			"hot_temp": [
+				30,
+				34
+			],
+			"heat_chance": 0.2,
+			"day_shift": 1.0,
+			"grass": "#668F42",
+			"grass_alt": "#557C38",
+			"ground": "#628A42",
+			"foliage": "#3F6E3C",
+			"blossom": "#f2c14e"
+		},
+		"autumn": {
+			"name": "Outono",
+			"weather": {
+				"sunny": 40,
+				"cloudy": 35,
+				"rain": 25
+			},
+			"temp": [
+				12,
+				22
+			],
+			"heat_chance": 0.0,
+			"day_shift": -0.5,
+			"grass": "#BDAE69",
+			"grass_alt": "#B1A15E",
+			"ground": "#B4A462",
+			"foliage": "#e07f2f",
+			"blossom": "#c8553d"
+		},
+		"winter": {
+			"name": "Inverno",
+			"weather": {
+				"sunny": 35,
+				"cloudy": 30,
+				"rain": 15,
+				"snow": 20
+			},
+			"temp": [
+				2,
+				14
+			],
+			"heat_chance": 0.0,
+			"day_shift": -1.0,
+			"grass": "#e4ebf3",
+			"grass_alt": "#d6e0ec",
+			"ground": "#d3dde9",
+			"foliage": "#3f6f58",
+			"blossom": "#f4f7fa"
+		}
+	},
+	"sky_names": {
+		"sunny": "Ensolarado",
+		"cloudy": "Nublado",
+		"rain": "Chuva",
+		"snow": "Neve"
+	},
+	"hot_at": 30,
+	"cold_at": 8,
+	"warm_at": 20,
+	"rain_hygiene_per_minute": 0.2,
+	"heat_energy_factor": 1.2,
+	"child_puddle_factor": 1.2,
+	"outdoor_bad_weather_factor": 0.3,
+	"puddle_advertisement": 30,
+	"child_puddle_advertisement": 70,
+	"snowman_advertisement": 35,
+	"snowman_object": "obj.snowman",
+	"melt_hour": 12,
+	"holidays": [
+		{
+			"id": "flowers",
+			"season": "spring",
+			"day": 4,
+			"name": "Festa das Flores"
+		},
+		{
+			"id": "beach",
+			"season": "summer",
+			"day": 3,
+			"name": "Dia de Praia"
+		},
+		{
+			"id": "lanterns",
+			"season": "autumn",
+			"day": 4,
+			"name": "Noite das Lanternas"
+		},
+		{
+			"id": "lights",
+			"season": "winter",
+			"day": 5,
+			"name": "Festa das Luzes",
+			"gift_hour": 9,
+			"gift_fun": 25
+		},
+		{
+			"id": "junina",
+			"season": "autumn",
+			"day": 6,
+			"name": "Festa Junina",
+			"gift_hour": 17,
+			"gift_fun": 20
+		}
+	],
+	"warn_hour": 18
+}

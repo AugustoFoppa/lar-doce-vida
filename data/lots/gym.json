@@ -1,0 +1,482 @@
+{
+	"id": "lot.gym",
+	"name": "Academia Pé de Vento",
+	"description": "Esteiras, pesos, saco de pancada e um bom chuveiro.",
+	"size": [
+		20,
+		20
+	],
+	"neighborhood": {
+		"type": "community",
+		"kind": "gym"
+	},
+	"walls": [
+		{
+			"a": [
+				3,
+				3
+			],
+			"b": [
+				17,
+				3
+			],
+			"front": "paint.wine"
+		},
+		{
+			"a": [
+				3,
+				3
+			],
+			"b": [
+				3,
+				13
+			]
+		},
+		{
+			"a": [
+				17,
+				3
+			],
+			"b": [
+				17,
+				13
+			]
+		},
+		{
+			"a": [
+				3,
+				13
+			],
+			"b": [
+				17,
+				13
+			]
+		}
+	],
+	"openings": [
+		{
+			"edge": [
+				9,
+				13,
+				0
+			],
+			"def": "opening.door_glass"
+		},
+		{
+			"edge": [
+				10,
+				13,
+				0
+			],
+			"def": "opening.door_glass"
+		},
+		{
+			"edge": [
+				5,
+				13,
+				0
+			],
+			"def": "opening.window_large"
+		},
+		{
+			"edge": [
+				14,
+				13,
+				0
+			],
+			"def": "opening.window_large"
+		},
+		{
+			"edge": [
+				3,
+				5,
+				1
+			],
+			"def": "opening.window_large"
+		},
+		{
+			"edge": [
+				3,
+				10,
+				1
+			],
+			"def": "opening.window_large"
+		},
+		{
+			"edge": [
+				17,
+				5,
+				1
+			],
+			"def": "opening.window_large"
+		},
+		{
+			"edge": [
+				17,
+				10,
+				1
+			],
+			"def": "opening.window_large"
+		}
+	],
+	"floors": [
+		{
+			"rect": [
+				3,
+				3,
+				14,
+				10
+			],
+			"floor": "floor.herringbone"
+		},
+		{
+			"rect": [
+				9,
+				13,
+				2,
+				7
+			],
+			"floor": "floor.stone"
+		}
+	],
+	"objects": [
+		{
+			"def": "obj.treadmill",
+			"cell": [
+				4,
+				4
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.treadmill",
+			"cell": [
+				6,
+				4
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.treadmill",
+			"cell": [
+				8,
+				4
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.weights",
+			"cell": [
+				11,
+				4
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.weights",
+			"cell": [
+				13,
+				4
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.punching.bag",
+			"cell": [
+				15,
+				4
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.yoga.mat",
+			"cell": [
+				4,
+				9
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.yoga.mat",
+			"cell": [
+				6,
+				9
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.bike",
+			"cell": [
+				9,
+				9
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.bike",
+			"cell": [
+				11,
+				9
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.shower.basic",
+			"cell": [
+				15,
+				11
+			],
+			"rot": 3
+		},
+		{
+			"def": "obj.shower.basic",
+			"cell": [
+				15,
+				9
+			],
+			"rot": 3
+		},
+		{
+			"def": "obj.radio",
+			"cell": [
+				13,
+				12
+			],
+			"rot": 2
+		},
+		{
+			"def": "obj.plant.tall",
+			"cell": [
+				3,
+				12
+			],
+			"rot": 0
+		}
+	],
+	"decor": [
+		{
+			"prop": "bush",
+			"pos": [
+				1.5,
+				0,
+				2.0
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 400
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				18.5,
+				0,
+				2.0
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 401
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				1.5,
+				0,
+				7.33
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 402
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				18.5,
+				0,
+				7.33
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 403
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				1.5,
+				0,
+				12.67
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 404
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				18.5,
+				0,
+				12.67
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 405
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				1.5,
+				0,
+				18.0
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 406
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				18.5,
+				0,
+				18.0
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 407
+		},
+		{
+			"prop": "flowerbed",
+			"pos": [
+				4.0,
+				0,
+				18.8
+			],
+			"rot": 0,
+			"size": [
+				1.6,
+				0.2,
+				0.7
+			],
+			"color": "#d9574c",
+			"seed": 420
+		},
+		{
+			"prop": "flowerbed",
+			"pos": [
+				6.4,
+				0,
+				18.8
+			],
+			"rot": 0,
+			"size": [
+				1.6,
+				0.2,
+				0.7
+			],
+			"color": "#e2a13c",
+			"seed": 421
+		},
+		{
+			"prop": "flowerbed",
+			"pos": [
+				8.8,
+				0,
+				18.8
+			],
+			"rot": 0,
+			"size": [
+				1.6,
+				0.2,
+				0.7
+			],
+			"color": "#c8607a",
+			"seed": 422
+		},
+		{
+			"prop": "flowerbed",
+			"pos": [
+				11.2,
+				0,
+				18.8
+			],
+			"rot": 0,
+			"size": [
+				1.6,
+				0.2,
+				0.7
+			],
+			"color": "#d9574c",
+			"seed": 423
+		},
+		{
+			"prop": "flowerbed",
+			"pos": [
+				13.6,
+				0,
+				18.8
+			],
+			"rot": 0,
+			"size": [
+				1.6,
+				0.2,
+				0.7
+			],
+			"color": "#e2a13c",
+			"seed": 424
+		},
+		{
+			"prop": "flowerbed",
+			"pos": [
+				16.0,
+				0,
+				18.8
+			],
+			"rot": 0,
+			"size": [
+				1.6,
+				0.2,
+				0.7
+			],
+			"color": "#c8607a",
+			"seed": 425
+		}
+	]
+}

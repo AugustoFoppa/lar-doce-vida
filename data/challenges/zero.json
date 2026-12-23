@@ -1,0 +1,54 @@
+{
+	"id": "ch.zero",
+	"kind": "life",
+	"order": 1,
+	"name": "Do Zero ao Topo",
+	"difficulty": 3,
+	"description": "Um terreno vazio, nenhum trocado no bolso e um kit de acampamento. Cada móvel vira uma conquista.",
+	"rules_text": ["Começa sem dinheiro", "Sem emprego fixo: coleta, horta, quadros e bicos", "Contas só a partir da etapa 3"],
+	"reward_text": "Troféu Primeiro Tijolo e a estátua do Topo",
+	"start": {
+		"funds": 0,
+		"lot": "lot.empty",
+		"free_lot": true,
+		"members": {"min": 1, "max": 2, "ages": ["young", "adult"]},
+		"kit": [
+			{"def": "obj.camp.tent", "cell": [11, 7]},
+			{"def": "obj.camp.latrine", "cell": [19, 7]},
+			{"def": "obj.camp.shower", "cell": [19, 10]},
+			{"def": "obj.camp.cooler", "cell": [11, 11]},
+			{"def": "obj.camp.stump", "cell": [13, 12]},
+			{"def": "obj.camp.veg", "cell": [17, 12]}
+		]
+	},
+	"rules": {"no_career": true, "no_move": true, "bills_from_stage": 3, "babies_from_stage": 3, "max_pets": 1},
+	"economy": {
+		"harvest_per_level": 12,
+		"harvest_beds": 6,
+		"sales": {"int.lake.fish": [10, 24], "int.dig": [6, 14]},
+		"sales_per_day": 3,
+		"sale_min_minutes": 15
+	},
+	"stages": [
+		{"name": "Uma cama de verdade", "goals": [
+			{"type": "own", "interaction": "int.bed.sleep", "count": 1, "text": "Comprar uma cama"},
+			{"type": "own", "interaction": "int.toilet.use", "count": 1, "text": "Comprar um vaso"}
+		], "reward": {"funds": 150}},
+		{"name": "Quatro paredes", "goals": [
+			{"type": "rooms", "count": 1, "text": "Fechar um cômodo com porta"},
+			{"type": "own", "interaction": "int.shower.take", "count": 1, "text": "Comprar um chuveiro"},
+			{"type": "own", "interaction": "int.stove.cook", "count": 1, "text": "Comprar um fogão"}
+		], "reward": {"funds": 300}},
+		{"name": "Lar doce lar", "goals": [
+			{"type": "rooms", "count": 2, "text": "Ter dois cômodos com porta"},
+			{"type": "own", "interaction": "int.fridge.snack", "count": 1, "text": "Comprar uma geladeira"},
+			{"type": "built_value", "amount": 5000, "text": "Casa e móveis valendo ƒ 5.000"}
+		], "reward": {"funds": 500, "object": "obj.reward.first_brick"}},
+		{"name": "No topo", "optional": true, "goals": [
+			{"type": "built_value", "amount": 20000, "text": "Casa e móveis valendo ƒ 20.000"},
+			{"type": "funds", "amount": 5000, "text": "Guardar ƒ 5.000"},
+			{"type": "skill", "skill": "", "level": 7, "text": "Chegar ao nível 7 em uma habilidade"}
+		], "reward": {"object": "obj.reward.top"}}
+	],
+	"medals": {"gold_days": 25, "silver_days": 40}
+}

@@ -1,0 +1,22 @@
+{
+	"id": "config.new_game",
+	"lot": "lot.starter",
+	"funds": 20000,
+	"residents": [
+		{
+			"name": "Lia",
+			"cell": [
+				9,
+				7
+			],
+			"appearance": {
+				"skin_color": "d9a07a",
+				"hair_color": "4a2a1e",
+				"hair_style": "long",
+				"top_color": "e2665a",
+				"bottom_color": "3f5f8a",
+				"outfit": "tshirt"
+			}
+		}
+	]
+}

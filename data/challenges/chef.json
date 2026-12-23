@@ -1,0 +1,53 @@
+{
+	"id": "ch.chef",
+	"kind": "life",
+	"order": 2,
+	"name": "Mestre-Cuca",
+	"difficulty": 2,
+	"description": "Uma cozinha, um caderno em branco e muita fome de aprender.",
+	"rules_text": [
+		"Começa com ƒ 4.000",
+		"Nada de pedir comida por telefone"
+	],
+	"reward_text": "Avental de honra",
+	"start": {
+		"funds": 4000,
+		"lot": "lot.starter",
+		"free_lot": true
+	},
+	"rules": {
+		"no_phone_food": true
+	},
+	"stages": [
+		{
+			"name": "Mestre-Cuca",
+			"goals": [
+				{
+					"type": "skill",
+					"text": "Culinária no nível 5",
+					"skill": "skill.cooking",
+					"level": 5
+				},
+				{
+					"type": "collection_items",
+					"text": "Fazer 10 receitas diferentes",
+					"collection": "col.recipes",
+					"count": 10
+				},
+				{
+					"type": "parties",
+					"text": "Uma festa com prata",
+					"medal": 2,
+					"count": 1
+				}
+			],
+			"reward": {
+				"object": "obj.reward.apron"
+			}
+		}
+	],
+	"medals": {
+		"gold_days": 14,
+		"silver_days": 21
+	}
+}

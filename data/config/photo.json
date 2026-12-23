@@ -1,0 +1,171 @@
+[
+	{
+		"id": "config.photo",
+		"ranges": {
+			"pitch": [
+				0,
+				80
+			],
+			"roll": [
+				-30,
+				30
+			],
+			"fov": [
+				18,
+				70
+			],
+			"distance": [
+				1.5,
+				40
+			],
+			"hour": [
+				6,
+				23
+			]
+		},
+		"weathers": [
+			{
+				"id": "",
+				"name": "Sol"
+			},
+			{
+				"id": "cloudy",
+				"name": "Nublado"
+			},
+			{
+				"id": "rain",
+				"name": "Chuva"
+			},
+			{
+				"id": "snow",
+				"name": "Neve"
+			}
+		],
+		"filters": [
+			"Natural",
+			"Mel",
+			"Aurora",
+			"Tarde Antiga",
+			"Preto e Branco",
+			"Sonho"
+		],
+		"frames": [
+			"Sem moldura",
+			"Instantânea",
+			"Flores"
+		],
+		"caption_limit": 40,
+		"poses": [
+			{
+				"id": "wave",
+				"name": "Acenar",
+				"face": {
+					"mouth": "smile",
+					"brow_tilt": 0,
+					"brow_lift": 0,
+					"eye_open": 1.0
+				}
+			},
+			{
+				"id": "clap",
+				"name": "Palmas",
+				"face": {
+					"mouth": "smile",
+					"brow_tilt": 0,
+					"brow_lift": 0,
+					"eye_open": 1.0
+				}
+			},
+			{
+				"id": "laugh",
+				"name": "Rir",
+				"face": {
+					"mouth": "smile",
+					"brow_tilt": 0,
+					"brow_lift": 0,
+					"eye_open": 1.0
+				}
+			},
+			{
+				"id": "dance",
+				"name": "Dançar",
+				"face": {
+					"mouth": "smile",
+					"brow_tilt": 0,
+					"brow_lift": 0,
+					"eye_open": 1.0
+				}
+			},
+			{
+				"id": "hug",
+				"name": "Abraço",
+				"face": {
+					"mouth": "smile",
+					"brow_tilt": 0,
+					"brow_lift": 0,
+					"eye_open": 1.0
+				}
+			},
+			{
+				"id": "cheer",
+				"name": "Comemorar",
+				"face": {
+					"mouth": "smile",
+					"brow_tilt": 0,
+					"brow_lift": 0,
+					"eye_open": 1.0
+				}
+			},
+			{
+				"id": "read",
+				"name": "Ler",
+				"face": {
+					"mouth": "own",
+					"brow_tilt": 0,
+					"brow_lift": 0,
+					"eye_open": 1.0
+				}
+			},
+			{
+				"id": "paint",
+				"name": "Pintar",
+				"face": {
+					"mouth": "own",
+					"brow_tilt": 0,
+					"brow_lift": 0,
+					"eye_open": 1.0
+				}
+			},
+			{
+				"id": "floor",
+				"name": "Sentar no chão",
+				"face": {
+					"mouth": "smile",
+					"brow_tilt": 0,
+					"brow_lift": 0,
+					"eye_open": 1.0
+				}
+			},
+			{
+				"id": "sad",
+				"name": "Triste",
+				"face": {
+					"mouth": "frown",
+					"brow_tilt": 0.38,
+					"brow_lift": 0.0,
+					"eye_open": 0.8
+				}
+			},
+			{
+				"id": "angry",
+				"name": "Bravo",
+				"face": {
+					"mouth": "flat",
+					"brow_tilt": -0.42,
+					"brow_lift": -0.01,
+					"eye_open": 0.75
+				}
+			}
+		]
+	}
+]

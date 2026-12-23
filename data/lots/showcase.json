@@ -1,0 +1,65 @@
+{
+	"id": "lot.showcase",
+	"name": "Sala Vitrine",
+	"size": [20, 15],
+	"slot": "lot.jasmine",
+	"facade": "paint.facade_sage",
+	"room_paints": [
+		{"rect": [6, 4, 8, 6], "paint": "paint.wine"}
+	],
+	"floors": [
+		{"rect": [6, 4, 8, 6], "floor": "floor.herringbone"}
+	],
+	"walls": [
+		{"a": [6, 4], "b": [14, 4]},
+		{"a": [6, 4], "b": [6, 10]},
+		{"a": [14, 4], "b": [14, 10]},
+		{"a": [6, 10], "b": [14, 10]}
+	],
+	"openings": [
+		{"edge": [7, 4, 0], "def": "opening.window_large"},
+		{"edge": [8, 4, 0], "def": "opening.window_large"},
+		{"edge": [6, 9, 1], "def": "opening.door_wood"}
+	],
+	"objects": [
+		{"def": "obj.plant.tall", "cell": [6, 4], "rot": 0},
+		{"def": "obj.sofa.basic", "cell": [6, 6], "rot": 1},
+		{"def": "obj.rug.living", "cell": [8, 6], "rot": 1},
+		{"def": "obj.table.coffee", "cell": [8, 6], "rot": 1},
+		{"def": "obj.armchair", "cell": [9, 4], "rot": 0},
+		{"def": "obj.bookshelf", "cell": [11, 4], "rot": 0},
+		{"def": "obj.bookshelf", "cell": [12, 4], "rot": 0},
+		{"def": "obj.lamp.floor", "cell": [10, 4], "rot": 0},
+		{"def": "obj.plant.pot", "cell": [13, 4], "rot": 0},
+		{"def": "obj.painting", "cell": [6, 5], "rot": 1},
+		{"def": "obj.table.side", "cell": [6, 8], "rot": 1},
+		{"def": "obj.lamp.floor", "cell": [6, 5], "rot": 0},
+		{"def": "obj.table.small", "cell": [11, 7], "rot": 0},
+		{"def": "obj.chair.wood", "cell": [11, 8], "rot": 2},
+		{"def": "obj.chair.wood", "cell": [12, 7], "rot": 3},
+		{"def": "obj.plant.tall", "cell": [13, 9], "rot": 0}
+	],
+	"decor": [
+		{"prop": "gallery", "pos": [6.07, 1.62, 7.0], "rot": 90, "size": [1.25, 1, 0.1], "color": "#9c6238", "edge": [6, 7, 1], "seed": 4},
+		{"prop": "shelf", "pos": [6.07, 1.92, 8.45], "rot": 90, "size": [1.1, 0.1, 0.2], "color": "#a87a52", "edge": [6, 8, 1], "seed": 9},
+		{"prop": "clock", "pos": [6.07, 2.05, 5.5], "rot": 90, "size": [0.3, 0.3, 0.3], "color": "#9c6238", "edge": [6, 5, 1]},
+		{"prop": "frame", "pos": [6.07, 1.35, 8.4], "rot": 90, "size": [0.42, 0.52, 0.03], "color": "#c9a35a", "edge": [6, 8, 1], "seed": 9},
+		{"prop": "shelf", "pos": [10.0, 1.95, 4.07], "rot": 0, "size": [0.9, 0.1, 0.2], "color": "#a87a52", "edge": [9, 4, 0], "seed": 2},
+		{"prop": "frame", "pos": [9.45, 1.52, 4.07], "rot": 0, "size": [0.44, 0.34, 0.03], "color": "#c9a35a", "edge": [9, 4, 0], "seed": 1},
+		{"prop": "frame", "pos": [10.05, 1.46, 4.07], "rot": 0, "size": [0.34, 0.44, 0.03], "color": "#9c6238", "edge": [10, 4, 0], "seed": 2},
+		{"prop": "frame", "pos": [13.45, 1.6, 4.07], "rot": 0, "size": [0.5, 0.66, 0.03], "color": "#e9ded0", "edge": [13, 4, 0], "seed": 6},
+		{"prop": "string_lights", "pos": [10.0, 2.52, 4.07], "rot": 0, "size": [7.8, 0.22, 0.1], "color": "#a87a52", "edge": [9, 4, 0]},
+		{"prop": "string_lights", "pos": [6.07, 2.52, 7.0], "rot": 90, "size": [5.8, 0.22, 0.1], "color": "#a87a52", "edge": [6, 7, 1]},
+		{"prop": "plant_trailing", "pos": [10.95, 1.98, 4.16], "rot": 0, "size": [0.3, 0.7, 0.3], "color": "#c8714d", "edge": [10, 4, 0], "seed": 12},
+		{"prop": "pendant", "pos": [11.5, 2.9, 7.5], "rot": 0, "size": [0.5, 0.75, 0.5], "color": "#f2d9a0"},
+		{"prop": "rug", "pos": [11.8, 0.002, 7.9], "rot": 0, "size": [2.2, 0.012, 2.0], "color": "#4f6f72", "color2": "#e3c48a"},
+		{"prop": "plant_palm", "pos": [6.55, 0, 9.45], "rot": 0, "size": [0.8, 1.5, 0.8], "color": "#c8714d", "seed": 7},
+		{"prop": "plant_snake", "pos": [13.55, 0, 5.3], "rot": 0, "size": [0.4, 0.8, 0.4], "color": "#e9dcc0", "seed": 3},
+		{"prop": "basket", "pos": [7.5, 0, 8.55], "rot": 0, "size": [0.46, 0.3, 0.46], "color": "#b0794a"},
+		{"prop": "guitar", "pos": [10.75, 0, 4.3], "rot": 0, "size": [0.3, 0.3, 0.3], "color": "#c08250"},
+		{"prop": "slippers", "pos": [7.35, 0.02, 6.95], "rot": 70, "size": [0.3, 0.3, 0.3], "color": "#8fa596"},
+		{"prop": "backpack", "pos": [13.6, 0, 6.6], "rot": -80, "size": [0.3, 0.3, 0.3], "color": "#4f6f8f"},
+		{"prop": "book_stack", "pos": [9.75, 0, 5.15], "rot": 0, "size": [0.2, 0.16, 0.15], "color": "#a87a52", "seed": 33},
+		{"prop": "cushion", "pos": [8.0, 0.09, 8.85], "rot": 25, "size": [0.52, 0.5, 0.16], "color": "#d99a32", "style": "plaid", "color2": "#8a5a2b"}
+	]
+}

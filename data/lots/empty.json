@@ -1,0 +1,13 @@
+{
+	"id": "lot.empty",
+	"name": "Terreno da Colina",
+	"choice": 3,
+	"price": 5000,
+	"description": "Só grama e vista bonita. Construa do seu jeito.",
+	"size": [30, 20],
+	"floors": [],
+	"walls": [],
+	"openings": [],
+	"objects": [],
+	"neighborhood": {"type": "empty", "land": 5000}
+}

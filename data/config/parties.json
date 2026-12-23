@@ -1,0 +1,369 @@
+{
+	"id": "config.parties",
+	"max_guests": 8,
+	"accept_base": 0.5,
+	"arrive_within": 60,
+	"guest_decay": 0.5,
+	"goal_advertisement": 30,
+	"host_factor": 2.0,
+	"start_wait_limit": 360,
+	"delays": [
+		0,
+		120,
+		360,
+		1440
+	],
+	"delay_names": [
+		"Agora",
+		"Daqui a 2 horas",
+		"Daqui a 6 horas",
+		"Amanhã nesta hora"
+	],
+	"venues": {
+		"home": "Em casa",
+		"lot.park": "Praça",
+		"lot.cafe": "Café",
+		"lot.fair": "Feira"
+	},
+	"medals": [
+		"Que mico",
+		"Bronze",
+		"Prata",
+		"Ouro"
+	],
+	"flop_buff": "buff.party_flop",
+	"nice_buff": "buff.party_nice",
+	"memory_object": "obj.memory.frame",
+	"events": [
+		{
+			"id": "party.birthday",
+			"name": "Festa de aniversário",
+			"hours": 4,
+			"cost": 120,
+			"venues": [
+				"home",
+				"lot.park",
+				"lot.cafe"
+			],
+			"host_ages": [
+				"child",
+				"teen",
+				"young",
+				"adult",
+				"elder"
+			],
+			"props": [
+				"obj.party.cake",
+				"obj.party.balloons",
+				"obj.party.balloons",
+				"obj.radio"
+			],
+			"goals": [
+				{
+					"text": "Soprar as velas",
+					"actions": [
+						"int.party.candles"
+					],
+					"by": "host",
+					"count": 1
+				},
+				{
+					"text": "Fazer 3 elogios",
+					"actions": [
+						"int.social.compliment"
+					],
+					"count": 3
+				},
+				{
+					"text": "2 convidados dançam",
+					"actions": [
+						"int.radio.dance"
+					],
+					"by": "guests",
+					"count": 2,
+					"distinct": true
+				}
+			],
+			"gold": {
+				"buff": "buff.party_joy",
+				"funds": 200
+			},
+			"silver": {
+				"buff": "buff.party_joy",
+				"buff_factor": 0.5,
+				"funds": 100
+			}
+		},
+		{
+			"id": "party.house",
+			"name": "Festinha em casa",
+			"hours": 5,
+			"cost": 80,
+			"venues": [
+				"home",
+				"lot.park",
+				"lot.cafe"
+			],
+			"host_ages": [
+				"teen",
+				"young",
+				"adult",
+				"elder"
+			],
+			"props": [
+				"obj.party.table",
+				"obj.party.balloons",
+				"obj.party.balloons",
+				"obj.radio"
+			],
+			"goals": [
+				{
+					"text": "4 conversas",
+					"actions": [
+						"@social"
+					],
+					"count": 4
+				},
+				{
+					"text": "3 comem petiscos",
+					"actions": [
+						"int.party.snack"
+					],
+					"count": 3,
+					"distinct": true
+				},
+				{
+					"text": "3 dançam",
+					"actions": [
+						"int.radio.dance"
+					],
+					"count": 3,
+					"distinct": true
+				}
+			],
+			"gold": {
+				"friendship": 8
+			},
+			"silver": {
+				"friendship": 4
+			}
+		},
+		{
+			"id": "party.dinner",
+			"name": "Jantar",
+			"hours": 3,
+			"cost": 150,
+			"venues": [
+				"home"
+			],
+			"host_ages": [
+				"young",
+				"adult",
+				"elder"
+			],
+			"props": [
+				"obj.party.table"
+			],
+			"goals": [
+				{
+					"text": "Cozinhar",
+					"actions": [
+						"int.stove.cook"
+					],
+					"count": 1
+				},
+				{
+					"text": "3 à mesa",
+					"actions": [
+						"int.party.dine"
+					],
+					"count": 3,
+					"distinct": true
+				},
+				{
+					"text": "5 conversas",
+					"actions": [
+						"@social"
+					],
+					"count": 5
+				}
+			],
+			"gold": {
+				"xp": {
+					"skill.cooking": 120
+				}
+			},
+			"silver": {
+				"xp": {
+					"skill.cooking": 60
+				}
+			}
+		},
+		{
+			"id": "party.date",
+			"name": "Encontro a dois",
+			"hours": 3,
+			"cost": 0,
+			"venues": [
+				"home",
+				"lot.park",
+				"lot.cafe"
+			],
+			"host_ages": [
+				"young",
+				"adult",
+				"elder"
+			],
+			"max_guests": 1,
+			"romantic": true,
+			"props": [
+				"obj.party.table",
+				"obj.party.balloons"
+			],
+			"goals": [
+				{
+					"text": "2 elogios",
+					"actions": [
+						"int.social.compliment"
+					],
+					"count": 2
+				},
+				{
+					"text": "1 paquera",
+					"actions": [
+						"int.social.flirt"
+					],
+					"count": 1
+				},
+				{
+					"text": "Comer juntos",
+					"actions": [
+						"int.party.snack"
+					],
+					"count": 2,
+					"distinct": true
+				}
+			],
+			"gold": {
+				"romance": 15,
+				"memory": true
+			},
+			"silver": {
+				"romance": 7.5
+			}
+		},
+		{
+			"id": "party.wedding",
+			"name": "Casamento",
+			"hours": 4,
+			"cost": 600,
+			"venues": [
+				"home",
+				"lot.park",
+				"lot.cafe"
+			],
+			"host_ages": [
+				"young",
+				"adult",
+				"elder"
+			],
+			"needs_partner": "dating",
+			"props": [
+				"obj.party.arch",
+				"obj.party.cake",
+				"obj.party.balloons",
+				"obj.party.balloons",
+				"obj.radio"
+			],
+			"goals": [
+				{
+					"text": "Trocar votos no arco",
+					"actions": [
+						"int.party.vows"
+					],
+					"count": 1
+				},
+				{
+					"text": "4 comem bolo",
+					"actions": [
+						"int.party.cake"
+					],
+					"count": 4,
+					"distinct": true
+				},
+				{
+					"text": "Dançar",
+					"actions": [
+						"int.radio.dance"
+					],
+					"count": 1
+				}
+			],
+			"gold": {
+				"funds": 1000,
+				"points": 500
+			},
+			"silver": {
+				"funds": 500,
+				"points": 250
+			}
+		},
+		{
+			"id": "party.junina",
+			"name": "Festa Junina",
+			"hours": 5,
+			"cost": 130,
+			"venues": [
+				"home",
+				"lot.park",
+				"lot.fair"
+			],
+			"host_ages": [
+				"teen",
+				"young",
+				"adult",
+				"elder"
+			],
+			"props": [
+				"obj.party.table",
+				"obj.party.balloons",
+				"obj.party.balloons",
+				"obj.radio"
+			],
+			"goals": [
+				{
+					"text": "Quadrilha: 3 dançam",
+					"actions": [
+						"int.radio.dance"
+					],
+					"count": 3,
+					"distinct": true
+				},
+				{
+					"text": "3 comem quitutes",
+					"actions": [
+						"int.party.snack"
+					],
+					"count": 3,
+					"distinct": true
+				},
+				{
+					"text": "3 conversas",
+					"actions": [
+						"@social"
+					],
+					"count": 3
+				}
+			],
+			"gold": {
+				"buff": "buff.party_joy",
+				"funds": 180
+			},
+			"silver": {
+				"buff": "buff.party_joy",
+				"buff_factor": 0.5,
+				"funds": 90
+			}
+		}
+	]
+}

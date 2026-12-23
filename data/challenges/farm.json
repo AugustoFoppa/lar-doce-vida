@@ -1,0 +1,101 @@
+{
+	"id": "ch.farm",
+	"kind": "life",
+	"order": 6,
+	"name": "Mão na Terra",
+	"difficulty": 3,
+	"description": "Um terreno, um acampamento e uma horta para sustentar a casa.",
+	"rules_text": [
+		"Terreno vazio e ƒ 2.500",
+		"Sem emprego fixo",
+		"Kit de acampamento"
+	],
+	"reward_text": "Carrinho florido",
+	"start": {
+		"funds": 2500,
+		"lot": "lot.empty",
+		"free_lot": true,
+		"kit": [
+			{
+				"def": "obj.camp.tent",
+				"cell": [
+					11,
+					7
+				]
+			},
+			{
+				"def": "obj.camp.latrine",
+				"cell": [
+					19,
+					7
+				]
+			},
+			{
+				"def": "obj.camp.shower",
+				"cell": [
+					19,
+					10
+				]
+			},
+			{
+				"def": "obj.camp.cooler",
+				"cell": [
+					11,
+					11
+				]
+			},
+			{
+				"def": "obj.camp.stump",
+				"cell": [
+					13,
+					12
+				]
+			},
+			{
+				"def": "obj.camp.veg",
+				"cell": [
+					17,
+					12
+				]
+			}
+		]
+	},
+	"rules": {
+		"no_career": true
+	},
+	"stages": [
+		{
+			"name": "Mão na Terra",
+			"goals": [
+				{
+					"type": "counter",
+					"text": "Fazer 30 colheitas",
+					"counter": "harvests",
+					"count": 30
+				},
+				{
+					"type": "skill",
+					"text": "Jardinagem no nível 5",
+					"skill": "skill.gardening",
+					"level": 5
+				},
+				{
+					"type": "rooms",
+					"text": "Ter dois cômodos com porta",
+					"count": 2
+				}
+			],
+			"reward": {
+				"object": "obj.reward.wheelbarrow"
+			}
+		}
+	],
+	"medals": {
+		"gold_days": 18,
+		"silver_days": 28
+	},
+	"economy": {
+		"harvest_per_level": 12,
+		"harvest_beds": 6
+	}
+}

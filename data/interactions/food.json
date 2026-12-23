@@ -1,0 +1,6 @@
+[
+	{"id": "int.food.prep", "display_name": "Preparar os ingredientes", "slots": ["use"], "anim": "use", "autonomous": false, "skill": "skill.cooking", "tags": ["food"], "ages": ["teen", "young", "adult", "elder"], "max_minutes": 60},
+	{"id": "int.food.eat", "display_name": "Comer", "target": "food", "anim": "snack", "autonomous": false, "tags": ["food"], "max_minutes": 20},
+	{"id": "int.food.wash", "display_name": "Lavar louça", "target": "food", "anim": "use", "autonomous": false, "max_minutes": 10},
+	{"id": "int.food.trash", "display_name": "Jogar comida fora", "target": "food", "anim": "use", "autonomous": false, "max_minutes": 5}
+]

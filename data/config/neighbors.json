@@ -1,0 +1,10 @@
+{
+	"id": "config.neighbors",
+	"list": [
+		{"id": "n.tereza", "name": "Tereza", "age": "adult", "gender": "f", "appearance": {"skin_color": "a9714b", "hair_color": "241a16", "hair_style": "curly", "top": "shirt", "top_color": "f2b63c", "bottom": "skirt", "bottom_color": "5b4b7a", "shoes": "sandals"}},
+		{"id": "n.otavio", "name": "Otávio", "age": "young", "gender": "m", "appearance": {"skin_color": "eab99a", "hair_color": "8a5a2b", "hair_style": "short", "top": "hoodie", "top_color": "3f8f7b", "bottom": "pants", "bottom_color": "3d3f4a", "accessory": "glasses"}},
+		{"id": "n.marina", "name": "Marina", "age": "young", "gender": "f", "appearance": {"skin_color": "f1c6a5", "hair_color": "b5452f", "hair_style": "bob", "top": "sweater", "top_color": "7a9cc6", "bottom": "leggings", "bottom_color": "2f2f3a"}},
+		{"id": "n.joaquim", "name": "Seu Joaquim", "age": "elder", "gender": "m", "appearance": {"skin_color": "d9a07a", "hair_color": "d8d4cf", "hair_style": "bald", "top": "jacket", "top_color": "6f8f55", "bottom": "pants", "bottom_color": "6a5848", "accessory": "glasses", "width": 1.15}},
+		{"id": "n.bia", "name": "Bia", "age": "adult", "gender": "x", "appearance": {"skin_color": "8a5a3c", "hair_color": "5b3b8c", "hair_style": "afro", "top": "tank", "top_color": "e2665a", "bottom": "shorts", "bottom_color": "3f5f8a", "accessory": "earrings"}}
+	]
+}

@@ -1,0 +1,23 @@
+extends Node
+## Sinais globais que desacoplam núcleo, views e UI. Só declara; não guarda estado.
+
+@warning_ignore_start("unused_signal")
+signal clock_speed_changed(speed_index: int)
+signal day_started(day: int)
+signal mode_changed(mode: int)
+signal selection_changed(uid: int)
+signal world_loaded()
+signal game_saved(slot: String)
+signal map_requested()
+signal go_home_requested()
+signal sim_need_changed(sim_uid: int, need_id: String, value: float)
+signal interaction_started(sim_uid: int, interaction_id: String)
+signal interaction_finished(sim_uid: int, interaction_id: String)
+signal object_placed(object_uid: int)
+signal object_removed(object_uid: int)
+signal walls_changed(lot_uid: int, floor_level: int)
+signal buff_added(sim_uid: int, buff_id: String)
+signal level_up(sim_uid: int, skill_id: String)
+signal look_requested(sim_uid: int)
+signal notification_posted(text: String)
+@warning_ignore_restore("unused_signal")

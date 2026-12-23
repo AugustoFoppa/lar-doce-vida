@@ -1,0 +1,117 @@
+{
+	"id": "config.mood",
+	"happy_average": 70,
+	"happy": "happy",
+	"neutral": "neutral",
+	"emotions": {
+		"happy": {
+			"name": "Feliz",
+			"color": "#81b29a",
+			"tone": "good",
+			"face": {
+				"mouth": "smile",
+				"brow_tilt": 0,
+				"brow_lift": 0,
+				"eye_open": 1.0
+			},
+			"slouch": -0.03
+		},
+		"neutral": {
+			"name": "Numa boa",
+			"color": "#d9d2c5",
+			"tone": "neutral",
+			"face": {
+				"mouth": "own",
+				"brow_tilt": 0,
+				"brow_lift": 0,
+				"eye_open": 1.0
+			}
+		},
+		"energized": {
+			"name": "Com pique",
+			"color": "#f2cc8f",
+			"tone": "good",
+			"face": {
+				"mouth": "grin",
+				"brow_tilt": 0.1,
+				"brow_lift": 0.01,
+				"eye_open": 1.12
+			},
+			"slouch": -0.06
+		},
+		"uncomfortable": {
+			"name": "Desconfortável",
+			"color": "#e07a5f",
+			"tone": "bad",
+			"face": {
+				"mouth": "wavy",
+				"brow_tilt": -0.22,
+				"brow_lift": -0.0,
+				"eye_open": 0.85
+			},
+			"slouch": 0.08
+		},
+		"tense": {
+			"name": "Sob tensão",
+			"color": "#c8553d",
+			"tone": "bad",
+			"face": {
+				"mouth": "flat",
+				"brow_tilt": -0.42,
+				"brow_lift": -0.01,
+				"eye_open": 0.75
+			}
+		},
+		"sad": {
+			"name": "Triste",
+			"color": "#8ecae6",
+			"tone": "bad",
+			"face": {
+				"mouth": "frown",
+				"brow_tilt": 0.38,
+				"brow_lift": 0.0,
+				"eye_open": 0.8
+			},
+			"slouch": 0.16
+		},
+		"embarrassed": {
+			"name": "Com vergonha",
+			"color": "#f4a6b8",
+			"tone": "bad",
+			"face": {
+				"mouth": "small",
+				"brow_tilt": 0.25,
+				"brow_lift": 0.01,
+				"eye_open": 0.6
+			},
+			"slouch": 0.14
+		},
+		"tired": {
+			"name": "Com sono",
+			"color": "#b7aed0",
+			"tone": "bad",
+			"slouch": 0.22,
+			"face": {
+				"mouth": "small",
+				"brow_tilt": 0.18,
+				"brow_lift": -0.01,
+				"eye_open": 0.45
+			}
+		},
+		"in_love": {
+			"name": "Nas nuvens",
+			"color": "#f28fb1",
+			"tone": "good",
+			"slouch": -0.05,
+			"face": {
+				"mouth": "smile",
+				"brow_tilt": 0.14,
+				"brow_lift": 0.01,
+				"eye_open": 0.85
+			}
+		}
+	},
+	"thought_below": 30,
+	"thought_seconds": 4,
+	"thought_interval_minutes": 30
+}

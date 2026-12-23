@@ -1,0 +1,7 @@
+[
+	{"id": "int.fair.eat", "display_name": "Comer na barraca (ƒ 10)", "slots": ["use", "use_2"], "anim": "snack", "per_minute": {"need.hunger": 3.0, "need.fun": 0.6}, "max_minutes": 15, "price": 10, "tags": ["guest", "food"], "advertisements": {"need.hunger": 45}},
+	{"id": "int.fair.stickers", "display_name": "Comprar figurinha (ƒ 5)", "slots": ["use", "use_2"], "anim": "use", "per_minute": {"need.fun": 2.0}, "max_minutes": 4, "price": 5, "tags": ["guest"]},
+	{"id": "int.lake.fish", "display_name": "Pescar", "slots": ["use", "use_2"], "anim": "use", "per_minute": {"need.fun": 0.9}, "max_minutes": 45, "tags": ["guest"], "until_full": "need.fun", "advertisements": {"need.fun": 45}},
+	{"id": "int.dig", "display_name": "Cavar pedrinhas", "slots": ["use", "use_2"], "anim": "use", "per_minute": {"need.fun": 1.0, "need.hygiene": -0.6}, "max_minutes": 20, "tags": ["guest"], "advertisements": {"need.fun": 25}},
+	{"id": "int.fix", "display_name": "Consertar", "slots": ["use", "use_2", "use_3", "use_4", "watch", "sit", "sleep"], "anim": "use", "skill": "skill.handiness", "per_minute": {"need.fun": -0.1}, "max_minutes": 30, "autonomous": false, "optional_access": true, "ages": ["teen", "young", "adult", "elder"]}
+]

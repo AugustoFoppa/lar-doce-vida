@@ -1,0 +1,7 @@
+[
+	{"id": "col.shells", "name": "Conchas", "hint": "Pesque no Lago das Garças.", "color": "#f4a6b8", "items": ["Concha rosada", "Leque-do-mar", "Caramujo listrado", "Búzio", "Concha-lua", "Vieira dourada", "Espiralzinha", "Madrepérola"], "source": "int.lake.fish", "chance": 0.4, "reward": "obj.reward.shell_lamp", "prize": 500},
+	{"id": "col.butterflies", "name": "Borboletas", "hint": "Cuide das plantas em dias bonitos.", "color": "#e8913a", "items": ["Borboleta-monarca", "Azul-seda", "Amarelinha", "Olho-de-coruja", "Borboleta-folha", "Asa-de-vidro", "Capitão-do-mato", "Borboleta-zebra"], "source": "int.garden", "chance": 0.25, "reward": "obj.reward.butterfly", "prize": 500},
+	{"id": "col.stickers", "name": "Figurinhas", "hint": "Compre na banca da Feira.", "color": "#4f86c6", "items": ["O ipê", "O colibri", "A fonte", "O coreto", "A capivara", "O tucano", "O trenzinho", "O balão", "A sanfona", "A pipa", "O vaga-lume", "A lua cheia"], "source": "int.fair.stickers", "chance": 1.0, "reward": "obj.reward.album", "prize": 500},
+	{"id": "col.pebbles", "name": "Pedrinhas", "hint": "Cave nos montinhos da praça e do lago.", "color": "#8ecae6", "items": ["Quartzo", "Ametista", "Pedra-sabão", "Ágata", "Citrino", "Turmalina", "Seixo coração", "Cristal de rio"], "source": "int.dig", "chance": 0.6, "reward": "obj.reward.gem", "prize": 500},
+	{"id": "col.recipes", "name": "Receitas", "hint": "Cada prato cozido entra no caderno.", "color": "#d9574c", "items": [], "source": "int.stove.cook", "chance": 1.0, "reward": "obj.reward.cookbook", "prize": 500}
+]

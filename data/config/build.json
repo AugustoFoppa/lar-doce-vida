@@ -1,0 +1,66 @@
+{
+	"id": "config.build",
+	"used_refund_rate": 0.8,
+	"undo_limit": 50,
+	"wall_price": 30,
+	"default_paint": "paint.cream",
+	"default_floor": "floor.wood",
+	"demolish_refund_rate": 0.8,
+	"ambience_max": 10,
+	"night_from": 19,
+	"night_to": 6,
+	"fence_price": 10,
+	"gate_price": 60,
+	"fence_prices": {"fence": 10, "fence_rustic": 8, "fence_iron": 15, "hedge": 12},
+	"room_discount": 0.05,
+	"floor_distance": 10,
+	"roof_types": [
+		[
+			"gable",
+			"Duas águas"
+		],
+		[
+			"hip",
+			"Quatro águas"
+		],
+		[
+			"flat",
+			"Plano"
+		]
+	],
+	"roof_colors": [
+		[
+			"clay",
+			"Barro",
+			"#c8664a"
+		],
+		[
+			"wine",
+			"Vinho",
+			"#8e3b46"
+		],
+		[
+			"blue",
+			"Azul",
+			"#4f749c"
+		],
+		[
+			"green",
+			"Verde",
+			"#5e8b62"
+		],
+		[
+			"graphite",
+			"Grafite",
+			"#57575f"
+		],
+		[
+			"cream",
+			"Creme",
+			"#e6d3ac"
+		]
+	],
+	"roof_slope": 0.55,
+	"roof_max_height": 2.2,
+	"roof_view_distance": 26
+}

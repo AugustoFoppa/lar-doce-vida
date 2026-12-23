@@ -1,0 +1,9 @@
+{
+	"id": "room.bedroom.kid",
+	"display_name": "Quarto infantil",
+	"size": [3, 4],
+	"floor": "floor.carpet_blue",
+	"paint": "paint.leaves",
+	"openings": [{"edge": [1, 4, 0], "def": "opening.door_wood"}, {"edge": [1, 0, 0], "def": "opening.window_small"}],
+	"objects": [{"def": "obj.bed.kid", "cell": [0, 0], "rot": 0}, {"def": "obj.toybox", "cell": [2, 0], "rot": 0}, {"def": "obj.desk", "cell": [2, 2], "rot": 3}, {"def": "obj.rug.round", "cell": [1, 2], "rot": 0}]
+}

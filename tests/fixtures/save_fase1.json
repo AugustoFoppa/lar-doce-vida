@@ -1,0 +1,10677 @@
+{
+	"family_name": "",
+	"relations": {
+		"pairs": {},
+		"family": []
+	},
+	"away": [
+		{
+			"uid": 19,
+			"name": "Tereza",
+			"appearance": {
+				"skin_color": "a9714b",
+				"hair_color": "241a16",
+				"top_color": "f2b63c",
+				"bottom_color": "5b4b7a",
+				"shoe_color": "33302e",
+				"eye_color": "2b2320",
+				"hair_style": "curly",
+				"top": "shirt",
+				"bottom": "skirt",
+				"shoes": "sandals",
+				"accessory": "none",
+				"eyes": 0,
+				"nose": 0,
+				"mouth": 0,
+				"height": 1.0,
+				"width": 1.0
+			},
+			"position": [
+				0.0,
+				0.0
+			],
+			"facing": 0.0,
+			"needs": {
+				"need.hunger": 80.0,
+				"need.energy": 90.0,
+				"need.bladder": 80.0,
+				"need.hygiene": 80.0,
+				"need.fun": 70.0,
+				"need.social": 70.0
+			},
+			"buffs": {},
+			"queue": [],
+			"idle_minutes": 0,
+			"last_interaction": "",
+			"emotion": "neutral",
+			"age": "adult",
+			"gender": "f",
+			"traits": [],
+			"aspiration": "",
+			"visit": "",
+			"visit_minutes": 0,
+			"neighbor_id": "n.tereza",
+			"skills": {},
+			"career": "",
+			"career_level": 1,
+			"performance": 50.0,
+			"retired": false,
+			"leaving": "",
+			"off_lot": "",
+			"away_until": 0,
+			"left_tone": "",
+			"skip_day": -1,
+			"grade": 50.0,
+			"homework_day": -1,
+			"counters": {},
+			"wants": [],
+			"want_block": -1,
+			"points": 0,
+			"rewards": [],
+			"goals_done": [],
+			"age_days": 0,
+			"party_until": 0,
+			"pregnant_until": 0,
+			"other_parent": 0
+		},
+		{
+			"uid": 20,
+			"name": "Otávio",
+			"appearance": {
+				"skin_color": "eab99a",
+				"hair_color": "8a5a2b",
+				"top_color": "3f8f7b",
+				"bottom_color": "3d3f4a",
+				"shoe_color": "33302e",
+				"eye_color": "2b2320",
+				"hair_style": "short",
+				"top": "hoodie",
+				"bottom": "pants",
+				"shoes": "sneakers",
+				"accessory": "glasses",
+				"eyes": 0,
+				"nose": 0,
+				"mouth": 0,
+				"height": 1.0,
+				"width": 1.0
+			},
+			"position": [
+				0.0,
+				0.0
+			],
+			"facing": 0.0,
+			"needs": {
+				"need.hunger": 80.0,
+				"need.energy": 90.0,
+				"need.bladder": 80.0,
+				"need.hygiene": 80.0,
+				"need.fun": 70.0,
+				"need.social": 70.0
+			},
+			"buffs": {},
+			"queue": [],
+			"idle_minutes": 0,
+			"last_interaction": "",
+			"emotion": "neutral",
+			"age": "young",
+			"gender": "m",
+			"traits": [],
+			"aspiration": "",
+			"visit": "",
+			"visit_minutes": 0,
+			"neighbor_id": "n.otavio",
+			"skills": {},
+			"career": "career.media",
+			"career_level": 1,
+			"performance": 50.0,
+			"retired": false,
+			"leaving": "",
+			"off_lot": "",
+			"away_until": 0,
+			"left_tone": "",
+			"skip_day": -1,
+			"grade": 50.0,
+			"homework_day": -1,
+			"counters": {},
+			"wants": [],
+			"want_block": -1,
+			"points": 0,
+			"rewards": [],
+			"goals_done": [],
+			"age_days": 0,
+			"party_until": 0,
+			"pregnant_until": 0,
+			"other_parent": 0
+		},
+		{
+			"uid": 21,
+			"name": "Marina",
+			"appearance": {
+				"skin_color": "f1c6a5",
+				"hair_color": "b5452f",
+				"top_color": "7a9cc6",
+				"bottom_color": "2f2f3a",
+				"shoe_color": "33302e",
+				"eye_color": "2b2320",
+				"hair_style": "bob",
+				"top": "sweater",
+				"bottom": "leggings",
+				"shoes": "sneakers",
+				"accessory": "none",
+				"eyes": 0,
+				"nose": 0,
+				"mouth": 0,
+				"height": 1.0,
+				"width": 1.0
+			},
+			"position": [
+				0.0,
+				0.0
+			],
+			"facing": 0.0,
+			"needs": {
+				"need.hunger": 80.0,
+				"need.energy": 90.0,
+				"need.bladder": 80.0,
+				"need.hygiene": 80.0,
+				"need.fun": 70.0,
+				"need.social": 70.0
+			},
+			"buffs": {},
+			"queue": [],
+			"idle_minutes": 0,
+			"last_interaction": "",
+			"emotion": "neutral",
+			"age": "young",
+			"gender": "f",
+			"traits": [],
+			"aspiration": "",
+			"visit": "",
+			"visit_minutes": 0,
+			"neighbor_id": "n.marina",
+			"skills": {},
+			"career": "",
+			"career_level": 1,
+			"performance": 50.0,
+			"retired": false,
+			"leaving": "",
+			"off_lot": "",
+			"away_until": 0,
+			"left_tone": "",
+			"skip_day": -1,
+			"grade": 50.0,
+			"homework_day": -1,
+			"counters": {},
+			"wants": [],
+			"want_block": -1,
+			"points": 0,
+			"rewards": [],
+			"goals_done": [],
+			"age_days": 0,
+			"party_until": 0,
+			"pregnant_until": 0,
+			"other_parent": 0
+		},
+		{
+			"uid": 22,
+			"name": "Seu Joaquim",
+			"appearance": {
+				"skin_color": "d9a07a",
+				"hair_color": "d8d4cf",
+				"top_color": "6f8f55",
+				"bottom_color": "6a5848",
+				"shoe_color": "33302e",
+				"eye_color": "2b2320",
+				"hair_style": "bald",
+				"top": "jacket",
+				"bottom": "pants",
+				"shoes": "sneakers",
+				"accessory": "glasses",
+				"eyes": 0,
+				"nose": 0,
+				"mouth": 0,
+				"height": 1.0,
+				"width": 1.15
+			},
+			"position": [
+				0.0,
+				0.0
+			],
+			"facing": 0.0,
+			"needs": {
+				"need.hunger": 80.0,
+				"need.energy": 90.0,
+				"need.bladder": 80.0,
+				"need.hygiene": 80.0,
+				"need.fun": 70.0,
+				"need.social": 70.0
+			},
+			"buffs": {},
+			"queue": [],
+			"idle_minutes": 0,
+			"last_interaction": "",
+			"emotion": "neutral",
+			"age": "elder",
+			"gender": "m",
+			"traits": [],
+			"aspiration": "",
+			"visit": "",
+			"visit_minutes": 0,
+			"neighbor_id": "n.joaquim",
+			"skills": {},
+			"career": "",
+			"career_level": 1,
+			"performance": 50.0,
+			"retired": false,
+			"leaving": "",
+			"off_lot": "",
+			"away_until": 0,
+			"left_tone": "",
+			"skip_day": -1,
+			"grade": 50.0,
+			"homework_day": -1,
+			"counters": {},
+			"wants": [],
+			"want_block": -1,
+			"points": 0,
+			"rewards": [],
+			"goals_done": [],
+			"age_days": 0,
+			"party_until": 0,
+			"pregnant_until": 0,
+			"other_parent": 0
+		},
+		{
+			"uid": 23,
+			"name": "Bia",
+			"appearance": {
+				"skin_color": "8a5a3c",
+				"hair_color": "5b3b8c",
+				"top_color": "e2665a",
+				"bottom_color": "3f5f8a",
+				"shoe_color": "33302e",
+				"eye_color": "2b2320",
+				"hair_style": "afro",
+				"top": "tank",
+				"bottom": "shorts",
+				"shoes": "sneakers",
+				"accessory": "earrings",
+				"eyes": 0,
+				"nose": 0,
+				"mouth": 0,
+				"height": 1.0,
+				"width": 1.0
+			},
+			"position": [
+				0.0,
+				0.0
+			],
+			"facing": 0.0,
+			"needs": {
+				"need.hunger": 80.0,
+				"need.energy": 90.0,
+				"need.bladder": 80.0,
+				"need.hygiene": 80.0,
+				"need.fun": 70.0,
+				"need.social": 70.0
+			},
+			"buffs": {},
+			"queue": [],
+			"idle_minutes": 0,
+			"last_interaction": "",
+			"emotion": "neutral",
+			"age": "adult",
+			"gender": "x",
+			"traits": [],
+			"aspiration": "",
+			"visit": "",
+			"visit_minutes": 0,
+			"neighbor_id": "n.bia",
+			"skills": {},
+			"career": "",
+			"career_level": 1,
+			"performance": 50.0,
+			"retired": false,
+			"leaving": "",
+			"off_lot": "",
+			"away_until": 0,
+			"left_tone": "",
+			"skip_day": -1,
+			"grade": 50.0,
+			"homework_day": -1,
+			"counters": {},
+			"wants": [],
+			"want_block": -1,
+			"points": 0,
+			"rewards": [],
+			"goals_done": [],
+			"age_days": 0,
+			"party_until": 0,
+			"pregnant_until": 0,
+			"other_parent": 0
+		},
+		{
+			"uid": 24,
+			"name": "Beto",
+			"appearance": {
+				"skin_color": "a9714b",
+				"hair_color": "8a5a2b",
+				"top_color": "f4e3b5",
+				"bottom_color": "7a5ba6",
+				"shoe_color": "3f5f8a",
+				"eye_color": "8a6a2a",
+				"hair_style": "spiky",
+				"top": "shirt",
+				"bottom": "jeans",
+				"shoes": "sandals",
+				"accessory": "none",
+				"eyes": 0,
+				"nose": 2,
+				"mouth": 1,
+				"height": 0.93,
+				"width": 0.95
+			},
+			"position": [
+				0.0,
+				0.0
+			],
+			"facing": 0.0,
+			"needs": {
+				"need.hunger": 80.0,
+				"need.energy": 90.0,
+				"need.bladder": 80.0,
+				"need.hygiene": 80.0,
+				"need.fun": 70.0,
+				"need.social": 70.0
+			},
+			"buffs": {},
+			"queue": [],
+			"idle_minutes": 0,
+			"last_interaction": "",
+			"emotion": "neutral",
+			"age": "young",
+			"gender": "m",
+			"traits": [
+				"trait.neat",
+				"trait.romantic",
+				"trait.lazy"
+			],
+			"aspiration": "",
+			"visit": "",
+			"visit_minutes": 0,
+			"neighbor_id": "n.random24",
+			"skills": {},
+			"career": "",
+			"career_level": 1,
+			"performance": 50.0,
+			"retired": false,
+			"leaving": "",
+			"off_lot": "",
+			"away_until": 0,
+			"left_tone": "",
+			"skip_day": -1,
+			"grade": 50.0,
+			"homework_day": -1,
+			"counters": {},
+			"wants": [],
+			"want_block": -1,
+			"points": 0,
+			"rewards": [],
+			"goals_done": [],
+			"age_days": 0,
+			"party_until": 0,
+			"pregnant_until": 0,
+			"other_parent": 0
+		},
+		{
+			"uid": 25,
+			"name": "Luna",
+			"appearance": {
+				"skin_color": "6f4530",
+				"hair_color": "2b201a",
+				"top_color": "3f5f8a",
+				"bottom_color": "4a4458",
+				"shoe_color": "33302e",
+				"eye_color": "5a3a22",
+				"hair_style": "pigtails",
+				"top": "jacket",
+				"bottom": "skirt",
+				"shoes": "sandals",
+				"accessory": "none",
+				"eyes": 2,
+				"nose": 0,
+				"mouth": 0,
+				"height": 1.01,
+				"width": 1.01
+			},
+			"position": [
+				0.0,
+				0.0
+			],
+			"facing": 0.0,
+			"needs": {
+				"need.hunger": 80.0,
+				"need.energy": 90.0,
+				"need.bladder": 80.0,
+				"need.hygiene": 80.0,
+				"need.fun": 70.0,
+				"need.social": 70.0
+			},
+			"buffs": {},
+			"queue": [],
+			"idle_minutes": 0,
+			"last_interaction": "",
+			"emotion": "neutral",
+			"age": "young",
+			"gender": "f",
+			"traits": [
+				"trait.creative",
+				"trait.slob",
+				"trait.romantic"
+			],
+			"aspiration": "",
+			"visit": "",
+			"visit_minutes": 0,
+			"neighbor_id": "n.random25",
+			"skills": {},
+			"career": "",
+			"career_level": 1,
+			"performance": 50.0,
+			"retired": false,
+			"leaving": "",
+			"off_lot": "",
+			"away_until": 0,
+			"left_tone": "",
+			"skip_day": -1,
+			"grade": 50.0,
+			"homework_day": -1,
+			"counters": {},
+			"wants": [],
+			"want_block": -1,
+			"points": 0,
+			"rewards": [],
+			"goals_done": [],
+			"age_days": 0,
+			"party_until": 0,
+			"pregnant_until": 0,
+			"other_parent": 0
+		},
+		{
+			"uid": 26,
+			"name": "Vicente",
+			"appearance": {
+				"skin_color": "43291d",
+				"hair_color": "6b4226",
+				"top_color": "3f8f7b",
+				"bottom_color": "f4e3b5",
+				"shoe_color": "3f5f8a",
+				"eye_color": "3d6f9e",
+				"hair_style": "bald",
+				"top": "sweater",
+				"bottom": "jeans",
+				"shoes": "boots",
+				"accessory": "glasses",
+				"eyes": 1,
+				"nose": 2,
+				"mouth": 2,
+				"height": 1.07,
+				"width": 1.09
+			},
+			"position": [
+				0.0,
+				0.0
+			],
+			"facing": 0.0,
+			"needs": {
+				"need.hunger": 80.0,
+				"need.energy": 90.0,
+				"need.bladder": 80.0,
+				"need.hygiene": 80.0,
+				"need.fun": 70.0,
+				"need.social": 70.0
+			},
+			"buffs": {},
+			"queue": [],
+			"idle_minutes": 0,
+			"last_interaction": "",
+			"emotion": "neutral",
+			"age": "young",
+			"gender": "m",
+			"traits": [
+				"trait.cheerful",
+				"trait.romantic",
+				"trait.active"
+			],
+			"aspiration": "",
+			"visit": "",
+			"visit_minutes": 0,
+			"neighbor_id": "n.random26",
+			"skills": {},
+			"career": "",
+			"career_level": 1,
+			"performance": 50.0,
+			"retired": false,
+			"leaving": "",
+			"off_lot": "",
+			"away_until": 0,
+			"left_tone": "",
+			"skip_day": -1,
+			"grade": 50.0,
+			"homework_day": -1,
+			"counters": {},
+			"wants": [],
+			"want_block": -1,
+			"points": 0,
+			"rewards": [],
+			"goals_done": [],
+			"age_days": 0,
+			"party_until": 0,
+			"pregnant_until": 0,
+			"other_parent": 0
+		}
+	],
+	"invites": [],
+	"next_ring": -1,
+	"world_seed": "4242",
+	"rng_state": "-3771674803733683758",
+	"next_uid": 132,
+	"minute": 1180,
+	"autonomy_level": 2,
+	"funds": 24160,
+	"town": {
+		"home": "lot.jasmine",
+		"active": "lot.jasmine",
+		"lots": {
+			"lot.sunflower": {
+				"fences": [],
+				"roof": {
+					"type": "gable",
+					"color": "clay"
+				},
+				"uid": 1,
+				"id": "lot.sunflower",
+				"name": "Casa Girassol",
+				"size": [
+					30,
+					20
+				],
+				"floors": [
+					{
+						"rect": [
+							3,
+							2,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							3,
+							3,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							3,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							3,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							3,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							3,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							3,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							3,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							3,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							3,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							4,
+							2,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							4,
+							3,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							4,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							4,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							4,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							4,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							4,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							4,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							4,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							4,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							5,
+							2,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							5,
+							3,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							5,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							5,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							5,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							5,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							5,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							5,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							5,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							5,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							6,
+							2,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							6,
+							3,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							6,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							6,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							6,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							6,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							6,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							6,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							6,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							6,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							7,
+							2,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							7,
+							3,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							7,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							7,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							7,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							7,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							7,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							7,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							7,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							7,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							8,
+							2,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							8,
+							3,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							8,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							8,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							8,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							8,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							8,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							8,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							8,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							8,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							8,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							8,
+							13,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							8,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							9,
+							2,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							9,
+							3,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							9,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							9,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							9,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							9,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							9,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							9,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							9,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							9,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							10,
+							2,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							10,
+							3,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							10,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							10,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							10,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							10,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							10,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							10,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							10,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							10,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							11,
+							2,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							11,
+							3,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							11,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							11,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							11,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							11,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							11,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							11,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							11,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							11,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							12,
+							2,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							12,
+							3,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							12,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							12,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							12,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							12,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							12,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							12,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							12,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							12,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							13,
+							2,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							13,
+							3,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							13,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							13,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							13,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							13,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							13,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							13,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							13,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							13,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							14,
+							2,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							14,
+							3,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							14,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							14,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							14,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							14,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							14,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							14,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							14,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							14,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							15,
+							2,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							15,
+							3,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							15,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							15,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							15,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							15,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							15,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							15,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							15,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							15,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							16,
+							2,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							16,
+							3,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							16,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							16,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							16,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							16,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							16,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							16,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							16,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					},
+					{
+						"rect": [
+							16,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.tile_blue"
+					}
+				],
+				"walls": [
+					{
+						"a": [
+							3,
+							2
+						],
+						"b": [
+							4,
+							2
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							3,
+							2
+						],
+						"b": [
+							3,
+							3
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							3,
+							3
+						],
+						"b": [
+							3,
+							4
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							3,
+							4
+						],
+						"b": [
+							3,
+							5
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							3,
+							5
+						],
+						"b": [
+							3,
+							6
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							3,
+							6
+						],
+						"b": [
+							3,
+							7
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							3,
+							7
+						],
+						"b": [
+							4,
+							7
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							3,
+							7
+						],
+						"b": [
+							3,
+							8
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							3,
+							8
+						],
+						"b": [
+							3,
+							9
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							3,
+							9
+						],
+						"b": [
+							3,
+							10
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							3,
+							10
+						],
+						"b": [
+							3,
+							11
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							3,
+							11
+						],
+						"b": [
+							3,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							3,
+							12
+						],
+						"b": [
+							4,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							4,
+							2
+						],
+						"b": [
+							5,
+							2
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							4,
+							7
+						],
+						"b": [
+							5,
+							7
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							4,
+							12
+						],
+						"b": [
+							5,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							5,
+							2
+						],
+						"b": [
+							6,
+							2
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							5,
+							7
+						],
+						"b": [
+							6,
+							7
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							5,
+							12
+						],
+						"b": [
+							6,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							6,
+							2
+						],
+						"b": [
+							7,
+							2
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							6,
+							7
+						],
+						"b": [
+							7,
+							7
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							6,
+							12
+						],
+						"b": [
+							7,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							7,
+							2
+						],
+						"b": [
+							8,
+							2
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							7,
+							7
+						],
+						"b": [
+							8,
+							7
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							7,
+							12
+						],
+						"b": [
+							8,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							8,
+							2
+						],
+						"b": [
+							9,
+							2
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							8,
+							2
+						],
+						"b": [
+							8,
+							3
+						],
+						"front": "paint.sage",
+						"back": "paint.sky"
+					},
+					{
+						"a": [
+							8,
+							3
+						],
+						"b": [
+							8,
+							4
+						],
+						"front": "paint.sage",
+						"back": "paint.sky"
+					},
+					{
+						"a": [
+							8,
+							4
+						],
+						"b": [
+							8,
+							5
+						],
+						"front": "paint.sage",
+						"back": "paint.sky"
+					},
+					{
+						"a": [
+							8,
+							5
+						],
+						"b": [
+							8,
+							6
+						],
+						"front": "paint.sage",
+						"back": "paint.sky"
+					},
+					{
+						"a": [
+							8,
+							6
+						],
+						"b": [
+							8,
+							7
+						],
+						"front": "paint.sage",
+						"back": "paint.sky"
+					},
+					{
+						"a": [
+							8,
+							7
+						],
+						"b": [
+							9,
+							7
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							8,
+							12
+						],
+						"b": [
+							9,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							9,
+							2
+						],
+						"b": [
+							10,
+							2
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							9,
+							7
+						],
+						"b": [
+							10,
+							7
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							9,
+							12
+						],
+						"b": [
+							10,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							10,
+							2
+						],
+						"b": [
+							11,
+							2
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							10,
+							7
+						],
+						"b": [
+							11,
+							7
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							10,
+							12
+						],
+						"b": [
+							11,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							11,
+							2
+						],
+						"b": [
+							12,
+							2
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							11,
+							7
+						],
+						"b": [
+							12,
+							7
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							11,
+							12
+						],
+						"b": [
+							12,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							12,
+							2
+						],
+						"b": [
+							13,
+							2
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							12,
+							7
+						],
+						"b": [
+							13,
+							7
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							12,
+							12
+						],
+						"b": [
+							13,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							13,
+							2
+						],
+						"b": [
+							14,
+							2
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							13,
+							2
+						],
+						"b": [
+							13,
+							3
+						],
+						"front": "paint.cream",
+						"back": "paint.tiles"
+					},
+					{
+						"a": [
+							13,
+							3
+						],
+						"b": [
+							13,
+							4
+						],
+						"front": "paint.cream",
+						"back": "paint.tiles"
+					},
+					{
+						"a": [
+							13,
+							4
+						],
+						"b": [
+							13,
+							5
+						],
+						"front": "paint.cream",
+						"back": "paint.tiles"
+					},
+					{
+						"a": [
+							13,
+							5
+						],
+						"b": [
+							13,
+							6
+						],
+						"front": "paint.cream",
+						"back": "paint.tiles"
+					},
+					{
+						"a": [
+							13,
+							6
+						],
+						"b": [
+							13,
+							7
+						],
+						"front": "paint.cream",
+						"back": "paint.tiles"
+					},
+					{
+						"a": [
+							13,
+							7
+						],
+						"b": [
+							14,
+							7
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							13,
+							12
+						],
+						"b": [
+							14,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							14,
+							2
+						],
+						"b": [
+							15,
+							2
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							14,
+							7
+						],
+						"b": [
+							15,
+							7
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							14,
+							9
+						],
+						"b": [
+							15,
+							9
+						],
+						"front": "paint.tiles",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							14,
+							9
+						],
+						"b": [
+							14,
+							10
+						],
+						"front": "paint.cream",
+						"back": "paint.tiles"
+					},
+					{
+						"a": [
+							14,
+							10
+						],
+						"b": [
+							14,
+							11
+						],
+						"front": "paint.cream",
+						"back": "paint.tiles"
+					},
+					{
+						"a": [
+							14,
+							11
+						],
+						"b": [
+							14,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.tiles"
+					},
+					{
+						"a": [
+							14,
+							12
+						],
+						"b": [
+							15,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							15,
+							2
+						],
+						"b": [
+							16,
+							2
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							15,
+							7
+						],
+						"b": [
+							16,
+							7
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							15,
+							9
+						],
+						"b": [
+							16,
+							9
+						],
+						"front": "paint.tiles",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							15,
+							12
+						],
+						"b": [
+							16,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							16,
+							2
+						],
+						"b": [
+							17,
+							2
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							16,
+							7
+						],
+						"b": [
+							17,
+							7
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							16,
+							9
+						],
+						"b": [
+							17,
+							9
+						],
+						"front": "paint.tiles",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							16,
+							12
+						],
+						"b": [
+							17,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							17,
+							2
+						],
+						"b": [
+							17,
+							3
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							17,
+							3
+						],
+						"b": [
+							17,
+							4
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							17,
+							4
+						],
+						"b": [
+							17,
+							5
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							17,
+							5
+						],
+						"b": [
+							17,
+							6
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							17,
+							6
+						],
+						"b": [
+							17,
+							7
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							17,
+							7
+						],
+						"b": [
+							17,
+							8
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							17,
+							8
+						],
+						"b": [
+							17,
+							9
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							17,
+							9
+						],
+						"b": [
+							17,
+							10
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							17,
+							10
+						],
+						"b": [
+							17,
+							11
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							17,
+							11
+						],
+						"b": [
+							17,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					}
+				],
+				"openings": [
+					{
+						"edge": [
+							3,
+							4,
+							1
+						],
+						"def": "opening.window_small"
+					},
+					{
+						"edge": [
+							5,
+							7,
+							0
+						],
+						"def": "opening.door_wood"
+					},
+					{
+						"edge": [
+							5,
+							12,
+							0
+						],
+						"def": "opening.window_large"
+					},
+					{
+						"edge": [
+							6,
+							2,
+							0
+						],
+						"def": "opening.window_small"
+					},
+					{
+						"edge": [
+							8,
+							12,
+							0
+						],
+						"def": "opening.door_wood"
+					},
+					{
+						"edge": [
+							10,
+							7,
+							0
+						],
+						"def": "opening.door_wood"
+					},
+					{
+						"edge": [
+							11,
+							2,
+							0
+						],
+						"def": "opening.window_small"
+					},
+					{
+						"edge": [
+							11,
+							12,
+							0
+						],
+						"def": "opening.window_large"
+					},
+					{
+						"edge": [
+							14,
+							7,
+							0
+						],
+						"def": "opening.door_wood"
+					},
+					{
+						"edge": [
+							14,
+							10,
+							1
+						],
+						"def": "opening.door_wood"
+					},
+					{
+						"edge": [
+							15,
+							2,
+							0
+						],
+						"def": "opening.window_small"
+					},
+					{
+						"edge": [
+							17,
+							8,
+							1
+						],
+						"def": "opening.window_large"
+					}
+				],
+				"objects": [
+					{
+						"uid": 27,
+						"def": "obj.bed.double",
+						"cell": [
+							3,
+							2
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 28,
+						"def": "obj.nightstand.lamp",
+						"cell": [
+							5,
+							2
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 29,
+						"def": "obj.bed.single",
+						"cell": [
+							8,
+							2
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 30,
+						"def": "obj.nightstand.lamp",
+						"cell": [
+							9,
+							2
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 31,
+						"def": "obj.bed.single",
+						"cell": [
+							10,
+							2
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 32,
+						"def": "obj.bed.single",
+						"cell": [
+							12,
+							2
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 33,
+						"def": "obj.shower.basic",
+						"cell": [
+							13,
+							2
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 34,
+						"def": "obj.toilet.basic",
+						"cell": [
+							16,
+							2
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 35,
+						"def": "obj.sink.basic",
+						"cell": [
+							16,
+							4
+						],
+						"rot": 3,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 36,
+						"def": "obj.fridge.basic",
+						"cell": [
+							3,
+							8
+						],
+						"rot": 1,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 37,
+						"def": "obj.stove.basic",
+						"cell": [
+							3,
+							9
+						],
+						"rot": 1,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 38,
+						"def": "obj.counter.basic",
+						"cell": [
+							3,
+							10
+						],
+						"rot": 1,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 39,
+						"def": "obj.table.small",
+						"cell": [
+							5,
+							9
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 40,
+						"def": "obj.chair.wood",
+						"cell": [
+							6,
+							9
+						],
+						"rot": 3,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 41,
+						"def": "obj.chair.wood",
+						"cell": [
+							5,
+							10
+						],
+						"rot": 2,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 42,
+						"def": "obj.phone.table",
+						"cell": [
+							8,
+							7
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 43,
+						"def": "obj.tv.basic",
+						"cell": [
+							11,
+							7
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 44,
+						"def": "obj.rug.living",
+						"cell": [
+							11,
+							9
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 45,
+						"def": "obj.sofa.basic",
+						"cell": [
+							11,
+							10
+						],
+						"rot": 2,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 46,
+						"def": "obj.bookshelf",
+						"cell": [
+							13,
+							7
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 47,
+						"def": "obj.armchair",
+						"cell": [
+							9,
+							10
+						],
+						"rot": 2,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 48,
+						"def": "obj.pet.bowl",
+						"cell": [
+							4,
+							11
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 49,
+						"def": "obj.plant.pot",
+						"cell": [
+							3,
+							11
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 50,
+						"def": "obj.toilet.basic",
+						"cell": [
+							16,
+							9
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 51,
+						"def": "obj.shower.basic",
+						"cell": [
+							16,
+							11
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 52,
+						"def": "obj.sink.basic",
+						"cell": [
+							15,
+							11
+						],
+						"rot": 2,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					}
+				]
+			},
+			"lot.empty": {
+				"fences": [],
+				"roof": {
+					"type": "gable",
+					"color": "clay"
+				},
+				"uid": 1,
+				"id": "lot.empty",
+				"name": "Terreno da Colina",
+				"size": [
+					30,
+					20
+				],
+				"floors": [],
+				"walls": [],
+				"openings": [],
+				"objects": []
+			},
+			"lot.neighbor": {
+				"fences": [],
+				"roof": {
+					"type": "gable",
+					"color": "clay"
+				},
+				"uid": 1,
+				"id": "lot.neighbor",
+				"name": "Sobrado dos Figueira",
+				"size": [
+					30,
+					20
+				],
+				"floors": [
+					{
+						"rect": [
+							8,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							8,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							8,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							8,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							8,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							8,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							8,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							8,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							8,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							9,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							9,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							9,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							9,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							9,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							9,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							9,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							9,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							9,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							10,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							10,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							10,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							10,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							10,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							10,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							10,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							10,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							10,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							11,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							11,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							11,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							11,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							11,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							11,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							11,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							11,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							11,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							12,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							12,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							12,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							12,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							12,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							12,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							12,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							12,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							12,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							13,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							13,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							13,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							13,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							13,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							13,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							13,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							13,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							13,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							13,
+							13,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							13,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							13,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							13,
+							16,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							13,
+							17,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							13,
+							18,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							13,
+							19,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							14,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							14,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							14,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							14,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							14,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							14,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							14,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							14,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							15,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							15,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							15,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							15,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							15,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							15,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							15,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							15,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							15,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							16,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							16,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							16,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							16,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							16,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							16,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							16,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							16,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							16,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							17,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							17,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							17,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							17,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							17,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							17,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							17,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							17,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							17,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							18,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							18,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							18,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							18,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							18,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							18,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							18,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							18,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							18,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							19,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							19,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							19,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							19,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							19,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							19,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							19,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							19,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					},
+					{
+						"rect": [
+							19,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.wood"
+					}
+				],
+				"walls": [
+					{
+						"a": [
+							8,
+							4
+						],
+						"b": [
+							9,
+							4
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							8,
+							4
+						],
+						"b": [
+							8,
+							5
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							8,
+							5
+						],
+						"b": [
+							8,
+							6
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							8,
+							6
+						],
+						"b": [
+							8,
+							7
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							8,
+							7
+						],
+						"b": [
+							8,
+							8
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							8,
+							8
+						],
+						"b": [
+							8,
+							9
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							8,
+							9
+						],
+						"b": [
+							8,
+							10
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							8,
+							10
+						],
+						"b": [
+							8,
+							11
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							8,
+							11
+						],
+						"b": [
+							8,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							8,
+							12
+						],
+						"b": [
+							8,
+							13
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							8,
+							13
+						],
+						"b": [
+							9,
+							13
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							9,
+							4
+						],
+						"b": [
+							10,
+							4
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							9,
+							13
+						],
+						"b": [
+							10,
+							13
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							10,
+							4
+						],
+						"b": [
+							11,
+							4
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							10,
+							13
+						],
+						"b": [
+							11,
+							13
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							11,
+							4
+						],
+						"b": [
+							12,
+							4
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							11,
+							13
+						],
+						"b": [
+							12,
+							13
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							12,
+							4
+						],
+						"b": [
+							13,
+							4
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							12,
+							13
+						],
+						"b": [
+							13,
+							13
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							13,
+							4
+						],
+						"b": [
+							14,
+							4
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							13,
+							13
+						],
+						"b": [
+							14,
+							13
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							14,
+							4
+						],
+						"b": [
+							15,
+							4
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							14,
+							13
+						],
+						"b": [
+							15,
+							13
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							15,
+							4
+						],
+						"b": [
+							16,
+							4
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							15,
+							13
+						],
+						"b": [
+							16,
+							13
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							16,
+							4
+						],
+						"b": [
+							17,
+							4
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							16,
+							4
+						],
+						"b": [
+							16,
+							5
+						],
+						"front": "paint.cream",
+						"back": "paint.sage"
+					},
+					{
+						"a": [
+							16,
+							5
+						],
+						"b": [
+							16,
+							6
+						],
+						"front": "paint.cream",
+						"back": "paint.sage"
+					},
+					{
+						"a": [
+							16,
+							6
+						],
+						"b": [
+							16,
+							7
+						],
+						"front": "paint.cream",
+						"back": "paint.sage"
+					},
+					{
+						"a": [
+							16,
+							7
+						],
+						"b": [
+							16,
+							8
+						],
+						"front": "paint.cream",
+						"back": "paint.sage"
+					},
+					{
+						"a": [
+							16,
+							8
+						],
+						"b": [
+							17,
+							8
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							16,
+							13
+						],
+						"b": [
+							17,
+							13
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							17,
+							4
+						],
+						"b": [
+							18,
+							4
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							17,
+							8
+						],
+						"b": [
+							18,
+							8
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							17,
+							13
+						],
+						"b": [
+							18,
+							13
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							18,
+							4
+						],
+						"b": [
+							19,
+							4
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							18,
+							8
+						],
+						"b": [
+							19,
+							8
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							18,
+							13
+						],
+						"b": [
+							19,
+							13
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							19,
+							4
+						],
+						"b": [
+							20,
+							4
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							19,
+							8
+						],
+						"b": [
+							20,
+							8
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							19,
+							13
+						],
+						"b": [
+							20,
+							13
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							20,
+							4
+						],
+						"b": [
+							20,
+							5
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							20,
+							5
+						],
+						"b": [
+							20,
+							6
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							20,
+							6
+						],
+						"b": [
+							20,
+							7
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							20,
+							7
+						],
+						"b": [
+							20,
+							8
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							20,
+							8
+						],
+						"b": [
+							20,
+							9
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							20,
+							9
+						],
+						"b": [
+							20,
+							10
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							20,
+							10
+						],
+						"b": [
+							20,
+							11
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							20,
+							11
+						],
+						"b": [
+							20,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							20,
+							12
+						],
+						"b": [
+							20,
+							13
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					}
+				],
+				"openings": [
+					{
+						"edge": [
+							8,
+							8,
+							1
+						],
+						"def": "opening.window_small"
+					},
+					{
+						"edge": [
+							10,
+							4,
+							0
+						],
+						"def": "opening.window_large"
+					},
+					{
+						"edge": [
+							10,
+							13,
+							0
+						],
+						"def": "opening.window_large"
+					},
+					{
+						"edge": [
+							13,
+							13,
+							0
+						],
+						"def": "opening.door_wood"
+					},
+					{
+						"edge": [
+							16,
+							6,
+							1
+						],
+						"def": "opening.door_wood"
+					},
+					{
+						"edge": [
+							17,
+							13,
+							0
+						],
+						"def": "opening.window_large"
+					},
+					{
+						"edge": [
+							18,
+							4,
+							0
+						],
+						"def": "opening.window_small"
+					}
+				],
+				"objects": [
+					{
+						"uid": 53,
+						"def": "obj.fridge.basic",
+						"cell": [
+							17,
+							4
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 54,
+						"def": "obj.stove.basic",
+						"cell": [
+							18,
+							4
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 55,
+						"def": "obj.counter.basic",
+						"cell": [
+							19,
+							4
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 56,
+						"def": "obj.table.small",
+						"cell": [
+							17,
+							10
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 57,
+						"def": "obj.chair.wood",
+						"cell": [
+							18,
+							10
+						],
+						"rot": 3,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 58,
+						"def": "obj.chair.wood",
+						"cell": [
+							16,
+							10
+						],
+						"rot": 1,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 59,
+						"def": "obj.sofa.basic",
+						"cell": [
+							10,
+							10
+						],
+						"rot": 2,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 60,
+						"def": "obj.tv.basic",
+						"cell": [
+							10,
+							8
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 61,
+						"def": "obj.rug.living",
+						"cell": [
+							10,
+							9
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 62,
+						"def": "obj.bookshelf",
+						"cell": [
+							8,
+							5
+						],
+						"rot": 1,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 63,
+						"def": "obj.plant.pot",
+						"cell": [
+							8,
+							12
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 64,
+						"def": "obj.plant.pot",
+						"cell": [
+							19,
+							12
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					}
+				]
+			},
+			"lot.park": {
+				"fences": [],
+				"roof": {
+					"type": "gable",
+					"color": "clay"
+				},
+				"uid": 1,
+				"id": "lot.park",
+				"name": "Praça do Ipê",
+				"size": [
+					30,
+					30
+				],
+				"floors": [
+					{
+						"rect": [
+							0,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							0,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							1,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							1,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							2,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							2,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							3,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							3,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							4,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							4,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							5,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							5,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							6,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							6,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							7,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							7,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							8,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							8,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							9,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							9,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							10,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							10,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							11,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							11,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							11,
+							13,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							11,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							11,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							11,
+							16,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							11,
+							17,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							11,
+							18,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							12,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							12,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							12,
+							13,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							12,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							12,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							12,
+							16,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							12,
+							17,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							12,
+							18,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							13,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							13,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							13,
+							13,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							13,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							13,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							13,
+							16,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							13,
+							17,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							13,
+							18,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							0,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							1,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							2,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							3,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							13,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							16,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							17,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							18,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							19,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							20,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							21,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							22,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							23,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							24,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							25,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							26,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							27,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							28,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							29,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							0,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							1,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							2,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							3,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							13,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							16,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							17,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							18,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							19,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							20,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							21,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							22,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							23,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							24,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							25,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							26,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							27,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							28,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							29,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							16,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							16,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							16,
+							13,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							16,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							16,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							16,
+							16,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							16,
+							17,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							16,
+							18,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							17,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							17,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							17,
+							13,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							17,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							17,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							17,
+							16,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							17,
+							17,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							17,
+							18,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							18,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							18,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							18,
+							13,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							18,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							18,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							18,
+							16,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							18,
+							17,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							18,
+							18,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							19,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							19,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							20,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							20,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							21,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							21,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							22,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							22,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							23,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							23,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							24,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							24,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							25,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							25,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							26,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							26,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							27,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							27,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							28,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							28,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							29,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							29,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					}
+				],
+				"walls": [],
+				"openings": [],
+				"objects": [
+					{
+						"uid": 65,
+						"def": "obj.park.fountain",
+						"cell": [
+							14,
+							14
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 66,
+						"def": "obj.park.bench",
+						"cell": [
+							12,
+							11
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 67,
+						"def": "obj.park.bench",
+						"cell": [
+							16,
+							11
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 68,
+						"def": "obj.park.bench",
+						"cell": [
+							12,
+							18
+						],
+						"rot": 2,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 69,
+						"def": "obj.park.bench",
+						"cell": [
+							16,
+							18
+						],
+						"rot": 2,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 70,
+						"def": "obj.chess",
+						"cell": [
+							7,
+							9
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 71,
+						"def": "obj.chess",
+						"cell": [
+							21,
+							19
+						],
+						"rot": 1,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 72,
+						"def": "obj.park.ipe",
+						"cell": [
+							4,
+							4
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 73,
+						"def": "obj.park.ipe",
+						"cell": [
+							24,
+							5
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 74,
+						"def": "obj.park.ipe",
+						"cell": [
+							5,
+							23
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 75,
+						"def": "obj.park.ipe",
+						"cell": [
+							23,
+							23
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 76,
+						"def": "obj.park.ipe",
+						"cell": [
+							9,
+							3
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 77,
+						"def": "obj.park.ipe",
+						"cell": [
+							20,
+							26
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 78,
+						"def": "obj.park.flowers",
+						"cell": [
+							13,
+							10
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 79,
+						"def": "obj.park.flowers",
+						"cell": [
+							16,
+							10
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 80,
+						"def": "obj.park.flowers",
+						"cell": [
+							13,
+							19
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 81,
+						"def": "obj.park.flowers",
+						"cell": [
+							16,
+							19
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 82,
+						"def": "obj.park.lamp",
+						"cell": [
+							13,
+							13
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 83,
+						"def": "obj.park.lamp",
+						"cell": [
+							16,
+							16
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					}
+				]
+			},
+			"lot.cafe": {
+				"fences": [],
+				"roof": {
+					"type": "gable",
+					"color": "clay"
+				},
+				"uid": 1,
+				"id": "lot.cafe",
+				"name": "Café Colibri",
+				"size": [
+					20,
+					20
+				],
+				"floors": [
+					{
+						"rect": [
+							4,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							4,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							4,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							4,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							4,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							4,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							4,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							4,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							4,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							4,
+							13,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							4,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							4,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							4,
+							16,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							5,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							5,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							5,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							5,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							5,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							5,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							5,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							5,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							5,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							5,
+							13,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							5,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							5,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							5,
+							16,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							6,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							6,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							6,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							6,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							6,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							6,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							6,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							6,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							6,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							6,
+							13,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							6,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							6,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							6,
+							16,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							7,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							7,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							7,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							7,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							7,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							7,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							7,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							7,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							7,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							7,
+							13,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							7,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							7,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							7,
+							16,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							8,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							8,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							8,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							8,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							8,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							8,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							8,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							8,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							8,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							8,
+							13,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							8,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							8,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							8,
+							16,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							9,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							9,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							9,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							9,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							9,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							9,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							9,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							9,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							9,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							9,
+							13,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							9,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							9,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							9,
+							16,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							9,
+							17,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							9,
+							18,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							9,
+							19,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							10,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							10,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							10,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							10,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							10,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							10,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							10,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							10,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							10,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							10,
+							13,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							10,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							10,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							10,
+							16,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							10,
+							17,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							10,
+							18,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							10,
+							19,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							11,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							11,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							11,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							11,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							11,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							11,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							11,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							11,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							11,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							11,
+							13,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							11,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							11,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							11,
+							16,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							12,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							12,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							12,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							12,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							12,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							12,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							12,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							12,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							12,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							12,
+							13,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							12,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							12,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							12,
+							16,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							13,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							13,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							13,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							13,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							13,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							13,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							13,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							13,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							13,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							13,
+							13,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							13,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							13,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							13,
+							16,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							14,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							14,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							14,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							14,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							14,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							14,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							14,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							14,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							13,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							14,
+							16,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							4,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							15,
+							5,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							15,
+							6,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							15,
+							7,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							15,
+							8,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							15,
+							9,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							15,
+							10,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							15,
+							11,
+							1,
+							1
+						],
+						"floor": "floor.tile_cream"
+					},
+					{
+						"rect": [
+							15,
+							12,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							13,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							14,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							15,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					},
+					{
+						"rect": [
+							15,
+							16,
+							1,
+							1
+						],
+						"floor": "floor.stone"
+					}
+				],
+				"walls": [
+					{
+						"a": [
+							4,
+							4
+						],
+						"b": [
+							5,
+							4
+						],
+						"front": "paint.sage",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							4,
+							4
+						],
+						"b": [
+							4,
+							5
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							4,
+							5
+						],
+						"b": [
+							4,
+							6
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							4,
+							6
+						],
+						"b": [
+							4,
+							7
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							4,
+							7
+						],
+						"b": [
+							4,
+							8
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							4,
+							8
+						],
+						"b": [
+							4,
+							9
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							4,
+							9
+						],
+						"b": [
+							4,
+							10
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							4,
+							10
+						],
+						"b": [
+							4,
+							11
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							4,
+							11
+						],
+						"b": [
+							4,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							4,
+							12
+						],
+						"b": [
+							5,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							5,
+							4
+						],
+						"b": [
+							6,
+							4
+						],
+						"front": "paint.sage",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							5,
+							12
+						],
+						"b": [
+							6,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							6,
+							4
+						],
+						"b": [
+							7,
+							4
+						],
+						"front": "paint.sage",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							6,
+							12
+						],
+						"b": [
+							7,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							7,
+							4
+						],
+						"b": [
+							8,
+							4
+						],
+						"front": "paint.sage",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							7,
+							12
+						],
+						"b": [
+							8,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							8,
+							4
+						],
+						"b": [
+							9,
+							4
+						],
+						"front": "paint.sage",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							8,
+							12
+						],
+						"b": [
+							9,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							9,
+							4
+						],
+						"b": [
+							10,
+							4
+						],
+						"front": "paint.sage",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							9,
+							12
+						],
+						"b": [
+							10,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							10,
+							4
+						],
+						"b": [
+							11,
+							4
+						],
+						"front": "paint.sage",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							10,
+							12
+						],
+						"b": [
+							11,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							11,
+							4
+						],
+						"b": [
+							12,
+							4
+						],
+						"front": "paint.sage",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							11,
+							12
+						],
+						"b": [
+							12,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							12,
+							4
+						],
+						"b": [
+							13,
+							4
+						],
+						"front": "paint.sage",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							12,
+							12
+						],
+						"b": [
+							13,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							13,
+							4
+						],
+						"b": [
+							14,
+							4
+						],
+						"front": "paint.sage",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							13,
+							12
+						],
+						"b": [
+							14,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							14,
+							4
+						],
+						"b": [
+							15,
+							4
+						],
+						"front": "paint.sage",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							14,
+							12
+						],
+						"b": [
+							15,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							15,
+							4
+						],
+						"b": [
+							16,
+							4
+						],
+						"front": "paint.sage",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							15,
+							12
+						],
+						"b": [
+							16,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							16,
+							4
+						],
+						"b": [
+							16,
+							5
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							16,
+							5
+						],
+						"b": [
+							16,
+							6
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							16,
+							6
+						],
+						"b": [
+							16,
+							7
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							16,
+							7
+						],
+						"b": [
+							16,
+							8
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							16,
+							8
+						],
+						"b": [
+							16,
+							9
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							16,
+							9
+						],
+						"b": [
+							16,
+							10
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							16,
+							10
+						],
+						"b": [
+							16,
+							11
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					},
+					{
+						"a": [
+							16,
+							11
+						],
+						"b": [
+							16,
+							12
+						],
+						"front": "paint.cream",
+						"back": "paint.cream"
+					}
+				],
+				"openings": [
+					{
+						"edge": [
+							4,
+							8,
+							1
+						],
+						"def": "opening.window_large"
+					},
+					{
+						"edge": [
+							6,
+							12,
+							0
+						],
+						"def": "opening.window_large"
+					},
+					{
+						"edge": [
+							9,
+							12,
+							0
+						],
+						"def": "opening.door_glass"
+					},
+					{
+						"edge": [
+							10,
+							12,
+							0
+						],
+						"def": "opening.door_glass"
+					},
+					{
+						"edge": [
+							13,
+							12,
+							0
+						],
+						"def": "opening.window_large"
+					},
+					{
+						"edge": [
+							16,
+							8,
+							1
+						],
+						"def": "opening.window_large"
+					}
+				],
+				"objects": [
+					{
+						"uid": 84,
+						"def": "obj.cafe.counter",
+						"cell": [
+							8,
+							5
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 85,
+						"def": "obj.cafe.counter",
+						"cell": [
+							11,
+							5
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 86,
+						"def": "obj.table.small",
+						"cell": [
+							6,
+							8
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 87,
+						"def": "obj.chair.wood",
+						"cell": [
+							7,
+							8
+						],
+						"rot": 3,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 88,
+						"def": "obj.chair.wood",
+						"cell": [
+							5,
+							8
+						],
+						"rot": 1,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 89,
+						"def": "obj.table.small",
+						"cell": [
+							13,
+							8
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 90,
+						"def": "obj.chair.wood",
+						"cell": [
+							14,
+							8
+						],
+						"rot": 3,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 91,
+						"def": "obj.chair.wood",
+						"cell": [
+							12,
+							8
+						],
+						"rot": 1,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 92,
+						"def": "obj.table.small",
+						"cell": [
+							6,
+							14
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 93,
+						"def": "obj.chair.wood",
+						"cell": [
+							7,
+							14
+						],
+						"rot": 3,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 94,
+						"def": "obj.table.small",
+						"cell": [
+							13,
+							14
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 95,
+						"def": "obj.chair.wood",
+						"cell": [
+							12,
+							14
+						],
+						"rot": 1,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 96,
+						"def": "obj.park.bench",
+						"cell": [
+							5,
+							16
+						],
+						"rot": 2,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 97,
+						"def": "obj.plant.pot",
+						"cell": [
+							4,
+							4
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 98,
+						"def": "obj.plant.pot",
+						"cell": [
+							15,
+							4
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 99,
+						"def": "obj.park.flowers",
+						"cell": [
+							8,
+							13
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					},
+					{
+						"uid": 100,
+						"def": "obj.park.flowers",
+						"cell": [
+							11,
+							13
+						],
+						"rot": 0,
+						"day": -1,
+						"owners": {},
+						"color": 0
+					}
+				]
+			}
+		}
+	},
+	"active_lot": {
+		"fences": [],
+		"roof": {
+			"type": "gable",
+			"color": "clay"
+		},
+		"uid": 1,
+		"id": "lot.starter",
+		"name": "Chalé Jasmim",
+		"size": [
+			20,
+			15
+		],
+		"floors": [
+			{
+				"rect": [
+					5,
+					3,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					5,
+					4,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					5,
+					5,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					5,
+					6,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					5,
+					7,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					5,
+					8,
+					1,
+					1
+				],
+				"floor": "floor.tile_cream"
+			},
+			{
+				"rect": [
+					5,
+					9,
+					1,
+					1
+				],
+				"floor": "floor.tile_cream"
+			},
+			{
+				"rect": [
+					5,
+					10,
+					1,
+					1
+				],
+				"floor": "floor.tile_cream"
+			},
+			{
+				"rect": [
+					6,
+					3,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					6,
+					4,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					6,
+					5,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					6,
+					6,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					6,
+					7,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					6,
+					8,
+					1,
+					1
+				],
+				"floor": "floor.tile_cream"
+			},
+			{
+				"rect": [
+					6,
+					9,
+					1,
+					1
+				],
+				"floor": "floor.tile_cream"
+			},
+			{
+				"rect": [
+					6,
+					10,
+					1,
+					1
+				],
+				"floor": "floor.tile_cream"
+			},
+			{
+				"rect": [
+					7,
+					3,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					7,
+					4,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					7,
+					5,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					7,
+					6,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					7,
+					7,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					7,
+					8,
+					1,
+					1
+				],
+				"floor": "floor.tile_cream"
+			},
+			{
+				"rect": [
+					7,
+					9,
+					1,
+					1
+				],
+				"floor": "floor.tile_cream"
+			},
+			{
+				"rect": [
+					7,
+					10,
+					1,
+					1
+				],
+				"floor": "floor.tile_cream"
+			},
+			{
+				"rect": [
+					8,
+					3,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					8,
+					4,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					8,
+					5,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					8,
+					6,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					8,
+					7,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					8,
+					8,
+					1,
+					1
+				],
+				"floor": "floor.tile_cream"
+			},
+			{
+				"rect": [
+					8,
+					9,
+					1,
+					1
+				],
+				"floor": "floor.tile_cream"
+			},
+			{
+				"rect": [
+					8,
+					10,
+					1,
+					1
+				],
+				"floor": "floor.tile_cream"
+			},
+			{
+				"rect": [
+					9,
+					3,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					9,
+					4,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					9,
+					5,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					9,
+					6,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					9,
+					7,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					9,
+					8,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					9,
+					9,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					9,
+					10,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					9,
+					11,
+					1,
+					1
+				],
+				"floor": "floor.stone"
+			},
+			{
+				"rect": [
+					9,
+					12,
+					1,
+					1
+				],
+				"floor": "floor.stone"
+			},
+			{
+				"rect": [
+					9,
+					13,
+					1,
+					1
+				],
+				"floor": "floor.stone"
+			},
+			{
+				"rect": [
+					9,
+					14,
+					1,
+					1
+				],
+				"floor": "floor.stone"
+			},
+			{
+				"rect": [
+					10,
+					3,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					10,
+					4,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					10,
+					5,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					10,
+					6,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					10,
+					7,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					10,
+					8,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					10,
+					9,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					10,
+					10,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					11,
+					3,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					11,
+					4,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					11,
+					5,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					11,
+					6,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					11,
+					7,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					11,
+					8,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					11,
+					9,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					11,
+					10,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					12,
+					3,
+					1,
+					1
+				],
+				"floor": "floor.tile_blue"
+			},
+			{
+				"rect": [
+					12,
+					4,
+					1,
+					1
+				],
+				"floor": "floor.tile_blue"
+			},
+			{
+				"rect": [
+					12,
+					5,
+					1,
+					1
+				],
+				"floor": "floor.tile_blue"
+			},
+			{
+				"rect": [
+					12,
+					6,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					12,
+					7,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					12,
+					8,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					12,
+					9,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					12,
+					10,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					13,
+					3,
+					1,
+					1
+				],
+				"floor": "floor.tile_blue"
+			},
+			{
+				"rect": [
+					13,
+					4,
+					1,
+					1
+				],
+				"floor": "floor.tile_blue"
+			},
+			{
+				"rect": [
+					13,
+					5,
+					1,
+					1
+				],
+				"floor": "floor.tile_blue"
+			},
+			{
+				"rect": [
+					13,
+					6,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					13,
+					7,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					13,
+					8,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					13,
+					9,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					13,
+					10,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					14,
+					3,
+					1,
+					1
+				],
+				"floor": "floor.tile_blue"
+			},
+			{
+				"rect": [
+					14,
+					4,
+					1,
+					1
+				],
+				"floor": "floor.tile_blue"
+			},
+			{
+				"rect": [
+					14,
+					5,
+					1,
+					1
+				],
+				"floor": "floor.tile_blue"
+			},
+			{
+				"rect": [
+					14,
+					6,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					14,
+					7,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					14,
+					8,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					14,
+					9,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			},
+			{
+				"rect": [
+					14,
+					10,
+					1,
+					1
+				],
+				"floor": "floor.wood"
+			}
+		],
+		"walls": [
+			{
+				"a": [
+					5,
+					3
+				],
+				"b": [
+					6,
+					3
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					5,
+					3
+				],
+				"b": [
+					5,
+					4
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					5,
+					4
+				],
+				"b": [
+					5,
+					5
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					5,
+					5
+				],
+				"b": [
+					5,
+					6
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					5,
+					6
+				],
+				"b": [
+					5,
+					7
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					5,
+					7
+				],
+				"b": [
+					5,
+					8
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					5,
+					8
+				],
+				"b": [
+					5,
+					9
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					5,
+					9
+				],
+				"b": [
+					5,
+					10
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					5,
+					10
+				],
+				"b": [
+					5,
+					11
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					5,
+					11
+				],
+				"b": [
+					6,
+					11
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					6,
+					3
+				],
+				"b": [
+					7,
+					3
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					6,
+					11
+				],
+				"b": [
+					7,
+					11
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					7,
+					3
+				],
+				"b": [
+					8,
+					3
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					7,
+					11
+				],
+				"b": [
+					8,
+					11
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					8,
+					3
+				],
+				"b": [
+					9,
+					3
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					8,
+					11
+				],
+				"b": [
+					9,
+					11
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					9,
+					3
+				],
+				"b": [
+					10,
+					3
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					9,
+					11
+				],
+				"b": [
+					10,
+					11
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					10,
+					3
+				],
+				"b": [
+					11,
+					3
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					10,
+					11
+				],
+				"b": [
+					11,
+					11
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					11,
+					3
+				],
+				"b": [
+					12,
+					3
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					11,
+					11
+				],
+				"b": [
+					12,
+					11
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					12,
+					3
+				],
+				"b": [
+					13,
+					3
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					12,
+					3
+				],
+				"b": [
+					12,
+					4
+				],
+				"front": "paint.cream",
+				"back": "paint.sky"
+			},
+			{
+				"a": [
+					12,
+					4
+				],
+				"b": [
+					12,
+					5
+				],
+				"front": "paint.cream",
+				"back": "paint.sky"
+			},
+			{
+				"a": [
+					12,
+					5
+				],
+				"b": [
+					12,
+					6
+				],
+				"front": "paint.cream",
+				"back": "paint.sky"
+			},
+			{
+				"a": [
+					12,
+					6
+				],
+				"b": [
+					13,
+					6
+				],
+				"front": "paint.tiles",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					12,
+					11
+				],
+				"b": [
+					13,
+					11
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					13,
+					3
+				],
+				"b": [
+					14,
+					3
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					13,
+					6
+				],
+				"b": [
+					14,
+					6
+				],
+				"front": "paint.tiles",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					13,
+					11
+				],
+				"b": [
+					14,
+					11
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					14,
+					3
+				],
+				"b": [
+					15,
+					3
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					14,
+					6
+				],
+				"b": [
+					15,
+					6
+				],
+				"front": "paint.tiles",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					14,
+					11
+				],
+				"b": [
+					15,
+					11
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					15,
+					3
+				],
+				"b": [
+					15,
+					4
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					15,
+					4
+				],
+				"b": [
+					15,
+					5
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					15,
+					5
+				],
+				"b": [
+					15,
+					6
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					15,
+					6
+				],
+				"b": [
+					15,
+					7
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					15,
+					7
+				],
+				"b": [
+					15,
+					8
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					15,
+					8
+				],
+				"b": [
+					15,
+					9
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					15,
+					9
+				],
+				"b": [
+					15,
+					10
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			},
+			{
+				"a": [
+					15,
+					10
+				],
+				"b": [
+					15,
+					11
+				],
+				"front": "paint.cream",
+				"back": "paint.cream"
+			}
+		],
+		"openings": [
+			{
+				"edge": [
+					5,
+					6,
+					1
+				],
+				"def": "opening.window_small"
+			},
+			{
+				"edge": [
+					6,
+					11,
+					0
+				],
+				"def": "opening.window_large"
+			},
+			{
+				"edge": [
+					8,
+					3,
+					0
+				],
+				"def": "opening.window_small"
+			},
+			{
+				"edge": [
+					9,
+					11,
+					0
+				],
+				"def": "opening.door_wood"
+			},
+			{
+				"edge": [
+					12,
+					6,
+					0
+				],
+				"def": "opening.door_wood"
+			},
+			{
+				"edge": [
+					12,
+					11,
+					0
+				],
+				"def": "opening.window_large"
+			},
+			{
+				"edge": [
+					13,
+					3,
+					0
+				],
+				"def": "opening.window_small"
+			},
+			{
+				"edge": [
+					15,
+					8,
+					1
+				],
+				"def": "opening.window_large"
+			}
+		],
+		"objects": [
+			{
+				"uid": 1,
+				"def": "obj.bed.single",
+				"cell": [
+					7,
+					3
+				],
+				"rot": 0,
+				"day": -1,
+				"owners": {},
+				"color": 0
+			},
+			{
+				"uid": 2,
+				"def": "obj.nightstand.lamp",
+				"cell": [
+					6,
+					3
+				],
+				"rot": 0,
+				"day": -1,
+				"owners": {},
+				"color": 0
+			},
+			{
+				"uid": 3,
+				"def": "obj.bookshelf",
+				"cell": [
+					10,
+					3
+				],
+				"rot": 0,
+				"day": -1,
+				"owners": {},
+				"color": 0
+			},
+			{
+				"uid": 4,
+				"def": "obj.shower.basic",
+				"cell": [
+					12,
+					3
+				],
+				"rot": 0,
+				"day": -1,
+				"owners": {},
+				"color": 0
+			},
+			{
+				"uid": 5,
+				"def": "obj.toilet.basic",
+				"cell": [
+					14,
+					3
+				],
+				"rot": 0,
+				"day": -1,
+				"owners": {},
+				"color": 0
+			},
+			{
+				"uid": 6,
+				"def": "obj.sink.basic",
+				"cell": [
+					14,
+					5
+				],
+				"rot": 3,
+				"day": -1,
+				"owners": {},
+				"color": 0
+			},
+			{
+				"uid": 7,
+				"def": "obj.fridge.basic",
+				"cell": [
+					5,
+					8
+				],
+				"rot": 1,
+				"day": -1,
+				"owners": {},
+				"color": 0
+			},
+			{
+				"uid": 8,
+				"def": "obj.stove.basic",
+				"cell": [
+					5,
+					9
+				],
+				"rot": 1,
+				"day": -1,
+				"owners": {},
+				"color": 0
+			},
+			{
+				"uid": 9,
+				"def": "obj.counter.basic",
+				"cell": [
+					5,
+					10
+				],
+				"rot": 1,
+				"day": -1,
+				"owners": {},
+				"color": 0
+			},
+			{
+				"uid": 10,
+				"def": "obj.table.small",
+				"cell": [
+					7,
+					9
+				],
+				"rot": 0,
+				"day": -1,
+				"owners": {},
+				"color": 0
+			},
+			{
+				"uid": 11,
+				"def": "obj.chair.wood",
+				"cell": [
+					8,
+					9
+				],
+				"rot": 3,
+				"day": -1,
+				"owners": {},
+				"color": 0
+			},
+			{
+				"uid": 12,
+				"def": "obj.rug.living",
+				"cell": [
+					12,
+					8
+				],
+				"rot": 0,
+				"day": -1,
+				"owners": {},
+				"color": 0
+			},
+			{
+				"uid": 13,
+				"def": "obj.tv.basic",
+				"cell": [
+					12,
+					7
+				],
+				"rot": 0,
+				"day": -1,
+				"owners": {},
+				"color": 0
+			},
+			{
+				"uid": 14,
+				"def": "obj.sofa.basic",
+				"cell": [
+					12,
+					9
+				],
+				"rot": 2,
+				"day": -1,
+				"owners": {},
+				"color": 0
+			},
+			{
+				"uid": 15,
+				"def": "obj.phone.table",
+				"cell": [
+					11,
+					3
+				],
+				"rot": 0,
+				"day": -1,
+				"owners": {},
+				"color": 0
+			},
+			{
+				"uid": 16,
+				"def": "obj.pet.bowl",
+				"cell": [
+					8,
+					10
+				],
+				"rot": 0,
+				"day": -1,
+				"owners": {},
+				"color": 0
+			},
+			{
+				"uid": 17,
+				"def": "obj.plant.pot",
+				"cell": [
+					14,
+					10
+				],
+				"rot": 0,
+				"day": -1,
+				"owners": {},
+				"color": 0
+			},
+			{
+				"uid": 101,
+				"def": "obj.chess",
+				"cell": [
+					10,
+					6
+				],
+				"rot": 0,
+				"day": 0,
+				"owners": {},
+				"color": 2
+			},
+			{
+				"uid": 102,
+				"def": "obj.sofa.basic",
+				"cell": [
+					3,
+					11
+				],
+				"rot": 0,
+				"day": 0,
+				"owners": {},
+				"color": 0
+			},
+			{
+				"uid": 103,
+				"def": "obj.lamp.floor",
+				"cell": [
+					12,
+					8
+				],
+				"rot": 0,
+				"day": 0,
+				"owners": {},
+				"color": 0
+			}
+		]
+	},
+	"residents": [
+		{
+			"uid": 18,
+			"name": "Lia",
+			"appearance": {
+				"skin_color": "d9a07a",
+				"hair_color": "4a2a1e",
+				"top_color": "e2665a",
+				"bottom_color": "3f5f8a",
+				"shoe_color": "33302e",
+				"eye_color": "2b2320",
+				"hair_style": "long",
+				"top": "tshirt",
+				"bottom": "pants",
+				"shoes": "sneakers",
+				"accessory": "none",
+				"eyes": 0,
+				"nose": 0,
+				"mouth": 0,
+				"height": 1.0,
+				"width": 1.0
+			},
+			"position": [
+				9.5,
+				9.5
+			],
+			"facing": -1.570796,
+			"needs": {
+				"need.hunger": 74.8,
+				"need.energy": 31.6331,
+				"need.bladder": 95.066679,
+				"need.hygiene": 95.066642,
+				"need.fun": 91.4,
+				"need.social": 90.533286
+			},
+			"buffs": {
+				"buff.clean": 45,
+				"buff.nice_place": -1
+			},
+			"queue": [
+				{
+					"uid": 131,
+					"interaction": "int.seat.sit",
+					"target": 11,
+					"cell": [
+						0,
+						0
+					],
+					"source": 1,
+					"phase": 3,
+					"path": [
+						[
+							10.5,
+							8.5
+						],
+						[
+							9.5,
+							9.5
+						]
+					],
+					"path_index": 2,
+					"route_minutes": 2,
+					"elapsed": 3,
+					"duration": 16,
+					"slot_uid": 11,
+					"slot_name": "sit",
+					"pose": [
+						8.5600004196167,
+						9.5,
+						0.46,
+						-1.570796
+					],
+					"anim": "sit",
+					"link": 0,
+					"outcome": 0,
+					"guest": 0,
+					"partner": 0,
+					"topic": ""
+				}
+			],
+			"idle_minutes": 0,
+			"last_interaction": "int.seat.sit",
+			"emotion": "happy",
+			"age": "adult",
+			"gender": "x",
+			"traits": [],
+			"aspiration": "",
+			"visit": "",
+			"visit_minutes": 0,
+			"neighbor_id": "",
+			"skills": {
+				"skill.logic": 128.0
+			},
+			"career": "",
+			"career_level": 1,
+			"performance": 50.0,
+			"retired": false,
+			"leaving": "",
+			"off_lot": "",
+			"away_until": 0,
+			"left_tone": "",
+			"skip_day": -1,
+			"grade": 50.0,
+			"homework_day": -1,
+			"counters": {},
+			"wants": [
+				{
+					"id": "want.chess",
+					"done": false
+				},
+				{
+					"id": "want.buy",
+					"done": false
+				}
+			],
+			"want_block": 2,
+			"points": 0,
+			"rewards": [],
+			"goals_done": [],
+			"age_days": 1,
+			"party_until": 0,
+			"pregnant_until": 0,
+			"other_parent": 0
+		}
+	],
+	"bills": {
+		"debt": 0,
+		"due": 0,
+		"auto_pay": false
+	},
+	"life": {
+		"aging": true,
+		"duration": 1.0,
+		"death": false,
+		"memorial": [],
+		"ghost": {}
+	},
+	"pets": {
+		"list": []
+	},
+	"climate": {
+		"length": 7,
+		"locked": ""
+	},
+	"parties": {
+		"party": {},
+		"last": {}
+	}
+}

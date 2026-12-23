@@ -1,0 +1,27 @@
+{
+	"id": "config.lifecycle",
+	"stage_days": {"baby": 3, "child": 7, "teen": 7, "young": 14, "adult": 20, "elder": 10},
+	"duration_options": [0.5, 1.0, 4.0],
+	"defaults": {"aging": true, "duration": 1.0, "death": false},
+	"birthday_hour": 18,
+	"party_minutes": 60,
+	"elder_walk_factor": 0.75,
+	"max_household": 8,
+	"family_friendship": 45,
+	"pregnancy_days": 3,
+	"try_chance": 0.8,
+	"try_romance_at_least": 60,
+	"parent_ages": ["young", "adult"],
+	"adoption_cost": 500,
+	"crib": "obj.crib",
+	"ghost": {"hour": 22, "chance": 0.3, "minutes": 60},
+	"baby": {
+		"carer_ages": ["young", "adult", "elder"],
+		"decay_per_hour": {"need.hunger": 9, "need.hygiene": 6, "need.social": 7},
+		"care": {"need.hunger": "int.baby.feed", "need.hygiene": "int.baby.change", "need.social": "int.baby.cuddle"},
+		"care_below": 55,
+		"critical_below": 25,
+		"cry_below": 30,
+		"sitter_floor": 45
+	}
+}

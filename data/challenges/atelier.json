@@ -1,0 +1,52 @@
+{
+	"id": "ch.atelier",
+	"kind": "life",
+	"order": 3,
+	"name": "Ateliê Próprio",
+	"difficulty": 2,
+	"description": "Viver de arte: pintar, vender e juntar um bom pé-de-meia.",
+	"rules_text": [
+		"Começa com ƒ 2.000",
+		"Sem emprego fixo"
+	],
+	"reward_text": "Paleta dourada",
+	"start": {
+		"funds": 2000,
+		"lot": "lot.starter",
+		"free_lot": true
+	},
+	"rules": {
+		"no_career": true
+	},
+	"stages": [
+		{
+			"name": "Ateliê Próprio",
+			"goals": [
+				{
+					"type": "counter",
+					"text": "Vender 8 quadros",
+					"counter": "paintings",
+					"count": 8
+				},
+				{
+					"type": "skill",
+					"text": "Criatividade no nível 5",
+					"skill": "skill.creativity",
+					"level": 5
+				},
+				{
+					"type": "funds",
+					"text": "Juntar ƒ 6.000",
+					"amount": 6000
+				}
+			],
+			"reward": {
+				"object": "obj.reward.palette"
+			}
+		}
+	],
+	"medals": {
+		"gold_days": 16,
+		"silver_days": 24
+	}
+}

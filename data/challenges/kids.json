@@ -1,0 +1,66 @@
+{
+	"id": "ch.kids",
+	"kind": "life",
+	"order": 7,
+	"name": "Turminha",
+	"difficulty": 2,
+	"description": "Um adulto, duas crianças e boletim em dia.",
+	"rules_text": [
+		"Começa com ƒ 6.000",
+		"1 adulto e 2 crianças",
+		"O envelhecimento fica desligado"
+	],
+	"reward_text": "Lousa da turma",
+	"start": {
+		"funds": 6000,
+		"lot": "lot.medium",
+		"free_lot": true,
+		"members": {
+			"min": 3,
+			"max": 3,
+			"ages": [
+				"young",
+				"adult",
+				"child"
+			],
+			"at_least": {
+				"child": 2
+			},
+			"hint": "A Turminha precisa de 1 jovem ou adulto e 2 crianças."
+		}
+	},
+	"rules": {
+		"aging": false
+	},
+	"stages": [
+		{
+			"name": "Turminha",
+			"goals": [
+				{
+					"type": "grades",
+					"text": "Todas as crianças com nota 80",
+					"min": 80
+				},
+				{
+					"type": "skill",
+					"text": "Lógica no nível 3",
+					"skill": "skill.logic",
+					"level": 3
+				},
+				{
+					"type": "parties",
+					"text": "Uma festa com bronze ou melhor",
+					"medal": 1,
+					"count": 1
+				}
+			],
+			"reward": {
+				"object": "obj.reward.blackboard"
+			}
+		}
+	],
+	"medals": {
+		"gold_days": 14,
+		"silver_days": 21
+	}
+}

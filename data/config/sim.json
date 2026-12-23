@@ -1,0 +1,7 @@
+{
+	"id": "config.sim",
+	"walk_meters_per_minute": 1.6,
+	"queue_limit": 8,
+	"route_timeout_minutes": 60,
+	"move_interaction": "int.move.here"
+}

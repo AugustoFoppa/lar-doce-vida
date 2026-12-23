@@ -1,0 +1,5 @@
+[
+	{"id": "int.cafe.coffee", "display_name": "Tomar café (ƒ 8)", "slots": ["use"], "anim": "snack", "price": 8, "tags": ["guest", "food"], "per_minute": {"need.energy": 1.5, "need.fun": 1.0}, "max_minutes": 10, "advertisements": {"need.energy": 30, "need.fun": 20}},
+	{"id": "int.cafe.cake", "display_name": "Comer bolo (ƒ 12)", "slots": ["use"], "anim": "snack", "price": 12, "tags": ["guest", "food"], "per_minute": {"need.hunger": 2.0, "need.fun": 0.54}, "max_minutes": 15, "advertisements": {"need.hunger": 45, "need.fun": 15}},
+	{"id": "int.fountain.wish", "display_name": "Fazer um desejo", "slots": ["use", "use_2", "use_3"], "anim": "idle", "tags": ["guest"], "per_minute": {"need.fun": 1.25}, "max_minutes": 8, "advertisements": {"need.fun": 35}}
+]

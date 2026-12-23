@@ -1,0 +1,9 @@
+{
+	"id": "room.office",
+	"display_name": "Escritório",
+	"size": [3, 3],
+	"floor": "floor.wood_dark",
+	"paint": "paint.moss",
+	"openings": [{"edge": [1, 3, 0], "def": "opening.door_wood"}, {"edge": [0, 1, 1], "def": "opening.window_small"}],
+	"objects": [{"def": "obj.computer", "cell": [0, 0], "rot": 0}, {"def": "obj.lamp.floor", "cell": [1, 0], "rot": 0}, {"def": "obj.bookshelf", "cell": [2, 0], "rot": 0}]
+}

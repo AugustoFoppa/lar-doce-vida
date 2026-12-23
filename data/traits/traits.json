@@ -1,0 +1,23 @@
+[
+	{"id": "trait.lazy", "xp": {"skill.fitness": 0.7}, "display_name": "Preguiça boa", "description": "Cansa mais depressa e adora uma cama.", "conflicts": ["trait.active"], "decay": {"need.energy": 1.2}, "ads": {"int.bed.sleep": 1.3, "int.sofa.nap": 1.6, "int.seat.sit": 1.3, "int.treadmill.run": 0.5}},
+	{"id": "trait.active", "display_name": "Pique total", "description": "Tem pique de sobra e ama a esteira.", "conflicts": ["trait.lazy"], "decay": {"need.energy": 0.85}, "ads": {"int.treadmill.run": 1.8, "int.radio.dance": 1.4}},
+	{"id": "trait.foodie", "xp": {"skill.cooking": 1.3}, "display_name": "Bom garfo", "description": "Sente fome mais cedo e vive na cozinha.", "decay": {"need.hunger": 1.25}, "ads": {"int.stove.cook": 1.4, "int.fridge.snack": 1.2}},
+	{"id": "trait.neat", "display_name": "Capricho", "description": "Adora estar sempre com cheiro de banho.", "conflicts": ["trait.slob"], "decay": {"need.hygiene": 0.9}, "ads": {"int.shower.take": 1.4, "int.bathtub.bathe": 1.4}},
+	{"id": "trait.slob", "display_name": "Sem frescura", "description": "Suja mais depressa e nem liga para isso.", "conflicts": ["trait.neat"], "decay": {"need.hygiene": 1.3}, "no_buffs": ["buff.dirty"]},
+	{"id": "trait.outgoing", "display_name": "Alma da festa", "description": "Precisa de gente e é fácil de gostar.", "conflicts": ["trait.shy"], "decay": {"need.social": 1.4}, "acceptance": 0.1},
+	{"id": "trait.shy", "display_name": "Timidez", "description": "Fica bem na própria companhia; gente estranha intimida.", "conflicts": ["trait.outgoing"], "decay": {"need.social": 0.6}, "stranger_acceptance": -0.05},
+	{"id": "trait.funny", "display_name": "Alma brincalhona", "description": "As piadas costumam colar.", "chance": {"int.social.joke": 0.15}, "friendship": {"int.social.joke": 1.5}, "social_weight": {"int.social.joke": 2.5}},
+	{"id": "trait.romantic", "display_name": "Coração mole", "description": "Paquera por conta própria, e o romance cresce mais.", "romance": 1.3, "flirts": true, "social_weight": {"int.social.flirt": 1.5, "int.social.kiss": 1.5}},
+	{"id": "trait.creative", "xp": {"skill.creativity": 1.3}, "display_name": "Criatividade", "description": "Não resiste a um cavalete.", "ads": {"int.easel.paint": 1.5}},
+	{"id": "trait.bookworm", "xp": {"skill.logic": 1.3}, "display_name": "Rato de biblioteca", "description": "Um livro vale mais que qualquer festa.", "ads": {"int.bookshelf.read": 1.6, "int.chess.play": 1.3}},
+	{"id": "trait.cheerful", "display_name": "Alegre", "description": "Está quase sempre de bem com a vida.", "conflicts": ["trait.grumpy"]},
+	{"id": "trait.grumpy", "display_name": "Pavio curto", "description": "Implica fácil e se entedia rápido.", "conflicts": ["trait.cheerful"], "decay": {"need.fun": 1.15}, "social_weight": {"int.social.argue": 2.0}, "quarrels": true},
+	{"id": "trait.homebody", "display_name": "Amor pelo lar", "description": "Diverte-se mais dentro de casa.", "conflicts": ["trait.adventurer"], "gain": {"need.fun": 1.2}, "gain_where": "home"},
+	{"id": "trait.adventurer", "display_name": "Espírito aventureiro", "description": "Diverte-se mais ao ar livre.", "conflicts": ["trait.homebody"], "gain": {"need.fun": 1.3}, "gain_where": "outdoor"},
+	{"id": "trait.musical", "display_name": "Musical", "description": "Aprende música depressa e não larga o instrumento.", "xp": {"skill.music": 1.3}, "ads": {"int.music.play": 1.6}},
+	{"id": "trait.gardener", "display_name": "Dedo verde", "description": "Mão boa para planta.", "xp": {"skill.gardening": 1.3}, "ads": {"int.garden": 1.6}},
+	{"id": "trait.night_owl", "display_name": "Coruja", "description": "De noite cansa bem menos.", "conflicts": ["trait.early_bird"], "decay_when": {"from": 20, "to": 5, "factors": {"need.energy": 0.8}}},
+	{"id": "trait.early_bird", "display_name": "Galo da manhã", "description": "De manhã cansa bem menos.", "conflicts": ["trait.night_owl"], "decay_when": {"from": 5, "to": 11, "factors": {"need.energy": 0.8}}},
+	{"id": "trait.tidy", "display_name": "Ordem na casa", "description": "Arruma a bagunça sem ninguém pedir.", "conflicts": ["trait.slob"], "chore": 2.5},
+	{"id": "trait.dreamer", "display_name": "Cabeça nas nuvens", "description": "Tem sempre um desejo a mais e muita imaginação.", "xp": {"skill.creativity": 1.2}, "extra_wants": 1}
+]

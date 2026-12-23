@@ -1,0 +1,407 @@
+{
+	"id": "lot.fair",
+	"name": "Feira da Vila",
+	"description": "Barracas coloridas, banca de figurinhas e cheiro de pastel. Sábado a comida sai mais barata.",
+	"size": [
+		24,
+		24
+	],
+	"neighborhood": {
+		"type": "community",
+		"kind": "fair"
+	},
+	"walls": [],
+	"openings": [],
+	"floors": [
+		{
+			"rect": [
+				4,
+				4,
+				16,
+				16
+			],
+			"floor": "floor.stone"
+		},
+		{
+			"rect": [
+				11,
+				20,
+				2,
+				4
+			],
+			"floor": "floor.stone"
+		}
+	],
+	"objects": [
+		{
+			"def": "obj.village.stall",
+			"cell": [
+				5,
+				6
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.village.stall",
+			"cell": [
+				9,
+				6
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.village.stall",
+			"cell": [
+				13,
+				6
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.village.stall",
+			"cell": [
+				17,
+				6
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.village.stall",
+			"cell": [
+				5,
+				16
+			],
+			"rot": 2
+		},
+		{
+			"def": "obj.village.stall",
+			"cell": [
+				17,
+				16
+			],
+			"rot": 2
+		},
+		{
+			"def": "obj.village.newsstand",
+			"cell": [
+				11,
+				6
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.park.bench",
+			"cell": [
+				7,
+				11
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.park.bench",
+			"cell": [
+				15,
+				11
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.toilet.basic",
+			"cell": [
+				20,
+				19
+			],
+			"rot": 3
+		},
+		{
+			"def": "obj.sink.basic",
+			"cell": [
+				20,
+				17
+			],
+			"rot": 3
+		},
+		{
+			"def": "obj.radio",
+			"cell": [
+				12,
+				11
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.string.lights",
+			"cell": [
+				4,
+				4
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.string.lights",
+			"cell": [
+				19,
+				4
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.park.ipe",
+			"cell": [
+				2,
+				2
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.park.ipe",
+			"cell": [
+				21,
+				2
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.park.lamp",
+			"cell": [
+				4,
+				19
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.park.lamp",
+			"cell": [
+				19,
+				19
+			],
+			"rot": 0
+		}
+	],
+	"decor": [
+		{
+			"prop": "bush",
+			"pos": [
+				1.5,
+				0,
+				2.0
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 500
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				22.5,
+				0,
+				2.0
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 501
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				1.5,
+				0,
+				8.67
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 502
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				22.5,
+				0,
+				8.67
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 503
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				1.5,
+				0,
+				15.33
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 504
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				22.5,
+				0,
+				15.33
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 505
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				1.5,
+				0,
+				22.0
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 506
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				22.5,
+				0,
+				22.0
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 507
+		},
+		{
+			"prop": "flowerbed",
+			"pos": [
+				4.0,
+				0,
+				22.8
+			],
+			"rot": 0,
+			"size": [
+				1.6,
+				0.2,
+				0.7
+			],
+			"color": "#d9574c",
+			"seed": 520
+		},
+		{
+			"prop": "flowerbed",
+			"pos": [
+				7.2,
+				0,
+				22.8
+			],
+			"rot": 0,
+			"size": [
+				1.6,
+				0.2,
+				0.7
+			],
+			"color": "#e2a13c",
+			"seed": 521
+		},
+		{
+			"prop": "flowerbed",
+			"pos": [
+				10.4,
+				0,
+				22.8
+			],
+			"rot": 0,
+			"size": [
+				1.6,
+				0.2,
+				0.7
+			],
+			"color": "#c8607a",
+			"seed": 522
+		},
+		{
+			"prop": "flowerbed",
+			"pos": [
+				13.6,
+				0,
+				22.8
+			],
+			"rot": 0,
+			"size": [
+				1.6,
+				0.2,
+				0.7
+			],
+			"color": "#d9574c",
+			"seed": 523
+		},
+		{
+			"prop": "flowerbed",
+			"pos": [
+				16.8,
+				0,
+				22.8
+			],
+			"rot": 0,
+			"size": [
+				1.6,
+				0.2,
+				0.7
+			],
+			"color": "#e2a13c",
+			"seed": 524
+		},
+		{
+			"prop": "flowerbed",
+			"pos": [
+				20.0,
+				0,
+				22.8
+			],
+			"rot": 0,
+			"size": [
+				1.6,
+				0.2,
+				0.7
+			],
+			"color": "#c8607a",
+			"seed": 525
+		}
+	]
+}

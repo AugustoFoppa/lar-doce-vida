@@ -1,0 +1,17 @@
+[
+	{"id": "opening.door_wood", "display_name": "Porta de madeira", "price": 100, "color": "#8a5a3c", "color2": "#ffffff", "pattern": "plain", "kind": "door", "head": 2.2},
+	{"id": "opening.door_glass", "display_name": "Porta de vidro", "price": 180, "color": "#f4f1ea", "color2": "#ffffff", "pattern": "plain", "kind": "door", "head": 2.2, "glass": true},
+	{"id": "opening.window_small", "display_name": "Janela pequena", "price": 70, "color": "#f4f1ea", "color2": "#ffffff", "pattern": "plain", "kind": "window", "sill": 1.1, "head": 1.9, "glass": true},
+	{"id": "opening.window_large", "display_name": "Janela grande", "price": 140, "color": "#f4f1ea", "color2": "#ffffff", "pattern": "plain", "kind": "window", "sill": 0.6, "head": 2.2, "glass": true},
+	{"id": "opening.door_blue", "display_name": "Porta azul", "price": 130, "color": "#4F7FA8", "color2": "#ffffff", "pattern": "plain", "kind": "door", "head": 2.2},
+	{"id": "opening.door_green", "display_name": "Porta verde", "price": 130, "color": "#5F8061", "color2": "#ffffff", "pattern": "plain", "kind": "door", "head": 2.2},
+	{"id": "opening.door_red", "display_name": "Porta vermelha", "price": 130, "color": "#A8473C", "color2": "#ffffff", "pattern": "plain", "kind": "door", "head": 2.2},
+	{"id": "opening.door_yellow", "display_name": "Porta amarela", "price": 130, "color": "#D9A23A", "color2": "#ffffff", "pattern": "plain", "kind": "door", "head": 2.2},
+	{"id": "opening.door_sliding", "display_name": "Porta de correr", "price": 220, "color": "#6F5A48", "color2": "#ffffff", "pattern": "plain", "kind": "door", "head": 2.2, "glass": true, "style": "sliding"},
+	{"id": "opening.door_arch", "display_name": "Arco", "price": 100, "color": "#EFE4D2", "color2": "#ffffff", "pattern": "plain", "kind": "door", "head": 2.2, "style": "arch"},
+	{"id": "opening.window_round", "display_name": "Janela redonda", "price": 160, "color": "#f4f1ea", "color2": "#ffffff", "pattern": "plain", "kind": "window", "sill": 1.15, "head": 2.05, "glass": true, "style": "round"},
+	{"id": "opening.window_tilt", "display_name": "Basculante", "price": 90, "color": "#f4f1ea", "color2": "#ffffff", "pattern": "plain", "kind": "window", "sill": 1.5, "head": 2.1, "glass": true, "style": "tilt"},
+	{"id": "opening.window_shutter_green", "display_name": "Veneziana verde", "price": 180, "color": "#72885A", "color2": "#ffffff", "pattern": "plain", "kind": "window", "sill": 0.9, "head": 2.1, "glass": true, "style": "shutter"},
+	{"id": "opening.window_shutter_blue", "display_name": "Veneziana azul", "price": 180, "color": "#3E5C7E", "color2": "#ffffff", "pattern": "plain", "kind": "window", "sill": 0.9, "head": 2.1, "glass": true, "style": "shutter"},
+	{"id": "opening.window_shutter_red", "display_name": "Veneziana vinho", "price": 180, "color": "#8A3A34", "color2": "#ffffff", "pattern": "plain", "kind": "window", "sill": 0.9, "head": 2.1, "glass": true, "style": "shutter"}
+]

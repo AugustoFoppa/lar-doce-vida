@@ -1,0 +1,7 @@
+[
+	{"id": "int.baby.feed", "display_name": "Dar mamadeira", "target": "baby", "anim": "use", "autonomous": false, "per_minute": {"need.hunger": 7}, "until_full": "need.hunger", "max_minutes": 15, "tags": ["care"], "ages": ["teen", "young", "adult", "elder"]},
+	{"id": "int.baby.change", "display_name": "Trocar a fralda", "target": "baby", "anim": "use", "autonomous": false, "per_minute": {"need.hygiene": 12}, "until_full": "need.hygiene", "max_minutes": 10, "tags": ["care"], "ages": ["teen", "young", "adult", "elder"]},
+	{"id": "int.baby.cuddle", "display_name": "Ninar", "target": "baby", "anim": "talk", "autonomous": false, "per_minute": {"need.social": 6}, "until_full": "need.social", "max_minutes": 20, "tags": ["care"], "ages": ["teen", "young", "adult", "elder"]},
+	{"id": "int.bed.try_baby", "display_name": "Tentar ter um bebê", "slots": ["sleep", "sleep_2"], "pair": true, "anim": "sleep", "autonomous": false, "max_minutes": 20, "tags": ["private"]},
+	{"id": "int.phone.adopt", "display_name": "Adotar um bebê", "slots": ["use"], "anim": "phone", "autonomous": false, "max_minutes": 20, "ages": ["young", "adult", "elder"]}
+]

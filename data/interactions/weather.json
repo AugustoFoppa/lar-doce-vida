@@ -1,0 +1,5 @@
+[
+	{"id": "int.weather.puddles", "display_name": "Pular em poças", "target": "floor", "anim": "jump", "weather": "rain", "autonomous": false, "per_minute": {"need.fun": 1.0}, "max_minutes": 20},
+	{"id": "int.weather.snowman", "display_name": "Fazer boneco de neve", "target": "floor", "anim": "use", "weather": "snow", "autonomous": false, "per_minute": {"need.fun": 1.2}, "max_minutes": 45},
+	{"id": "int.pool.splash", "display_name": "Brincar na piscininha", "slots": ["use", "use_2"], "anim": "jump", "weather": "warm", "tags": ["guest"], "per_minute": {"need.fun": 0.9}, "max_minutes": 40, "until_full": "need.fun", "advertisements": {"need.fun": 45}, "outfit": "swim"}
+]

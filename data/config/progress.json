@@ -1,0 +1,34 @@
+{
+	"id": "config.progress",
+	"skills": {"max_level": 10, "xp_per_level": 60, "xp_per_minute": 1.0},
+	"work": {
+		"ages": ["young", "adult"],
+		"level_pay": [1.0, 1.35, 1.8, 2.4, 3.2],
+		"start_performance": 50, "went": 10, "good_mood": 10, "bad_mood": -10, "missed": -25,
+		"promote_at": 80, "skill_per_level": 2, "fire_at": 0, "warn_minutes": 60,
+		"away_effects": {"need.energy": -30, "need.hunger": -20, "need.fun": -15, "need.social": 25},
+		"away_set": {"need.bladder": 70},
+		"away_floor": 10,
+		"pension_rate": 0.5, "pension_hour": 12
+	},
+	"school": {
+		"ages": ["child", "teen"], "start_hour": 8, "end_hour": 14, "days": 5,
+		"start_grade": 50, "went": 5, "homework": 5, "missed": -10, "homework_hour": 16,
+		"homework_interaction": "int.study.homework"
+	},
+	"bills": {
+		"every_days": 3, "hour": 8, "due_days": 2, "land_value": 3000,
+		"brackets": [[20000, 0.02], [30000, 0.03], [50000, 0.035]], "top_rate": 0.05,
+		"cut_tags": ["tv", "computer"]
+	},
+	"wants": {
+		"slots": 2, "change_hours": 8, "points": 100, "reward_every": 500, "extra_reward_money": 500,
+		"rewards": [
+			{"id": "iron_stomach", "name": "Estômago de ferro", "decay": {"need.hunger": 0.7}},
+			{"id": "steel_bladder", "name": "Bexiga de aço", "decay": {"need.bladder": 0.7}},
+			{"id": "social_battery", "name": "Bateria social", "decay": {"need.social": 0.7}}
+		]
+	},
+	"aspiration_reward": 1000,
+	"aspiration_check_minutes": 10
+}

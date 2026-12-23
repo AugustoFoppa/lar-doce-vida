@@ -1,0 +1,55 @@
+{
+	"id": "ch.fixer",
+	"kind": "build",
+	"order": 10,
+	"name": "O Casarão da Tia Zulmira",
+	"difficulty": 3,
+	"description": "A tia deixou um casarão caindo aos pedaços. Devolvam a alegria a ele.",
+	"rules_text": [
+		"ƒ 8.000 para a reforma",
+		"As paredes de fora ficam",
+		"Tirar entulho: ƒ 40; consertar: ƒ 60"
+	],
+	"reward_text": "Chave da casa nova (com 3 estrelas)",
+	"start": {
+		"funds": 8000,
+		"lot": "lot.fixer",
+		"free_lot": true
+	},
+	"rules": {
+		"keep_outer_walls": true,
+		"rubble_cost": 40,
+		"fix_cost": 60
+	},
+	"inspection": {
+		"brief": "Três pessoas vão morar aqui. Limpem, consertem e renovem.",
+		"people": 3,
+		"prize_stars": 3,
+		"theme": [
+			{
+				"type": "no_rubble",
+				"points": 8,
+				"text": "Tirar todo o entulho"
+			},
+			{
+				"type": "no_worn",
+				"points": 8,
+				"text": "Trocar pisos gastos e pintar paredes manchadas"
+			},
+			{
+				"type": "all_fixed",
+				"points": 4,
+				"text": "Consertar tudo o que está quebrado"
+			}
+		]
+	},
+	"stages": [
+		{
+			"name": "Obra",
+			"goals": [],
+			"reward": {
+				"object": "obj.reward.key"
+			}
+		}
+	]
+}

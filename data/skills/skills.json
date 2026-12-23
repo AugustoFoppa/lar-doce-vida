@@ -1,0 +1,10 @@
+[
+	{"id": "skill.cooking", "display_name": "Culinária", "order": 1, "color": "#e8913a", "description": "Libera receitas novas e deixa a comida mais gostosa."},
+	{"id": "skill.fitness", "display_name": "Fitness", "order": 2, "color": "#c8553d", "description": "A energia acaba mais devagar.", "decay_need": "need.energy", "decay_per_level": 0.02},
+	{"id": "skill.logic", "display_name": "Lógica", "order": 3, "color": "#4f86c6", "description": "Quem trabalha com tecnologia ganha mais."},
+	{"id": "skill.charisma", "display_name": "Carisma", "order": 4, "color": "#d65f8e", "description": "As conversas dão certo mais vezes.", "acceptance_per_level": 0.02},
+	{"id": "skill.creativity", "display_name": "Criatividade", "order": 5, "color": "#7a5ba6", "description": "Os quadros que pinta vendem por mais.", "product": {"minutes": 90, "value_per_level": 20, "counter": "paintings", "message": "%s vendeu um quadro por %s."}},
+	{"id": "skill.gardening", "display_name": "Jardinagem", "order": 6, "color": "#56714a", "description": "Cuidar das plantas acalma."},
+	{"id": "skill.music", "display_name": "Música", "order": 7, "color": "#4f7fa8", "description": "Tocar fica cada vez mais gostoso."},
+	{"id": "skill.handiness", "display_name": "Consertos", "order": 8, "color": "#8a6a4a", "description": "Conserta o que quebra em casa mais depressa."}
+]

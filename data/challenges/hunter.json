@@ -1,0 +1,43 @@
+{
+	"id": "ch.hunter",
+	"kind": "life",
+	"order": 5,
+	"name": "Caçadora de Tesouros",
+	"difficulty": 2,
+	"description": "Conchas, pedrinhas, figurinhas: nada escapa.",
+	"rules_text": [
+		"Começa com ƒ 5.000",
+		"Explorem a vila"
+	],
+	"reward_text": "Baú dos achados",
+	"start": {
+		"funds": 5000,
+		"lot": "lot.starter",
+		"free_lot": true
+	},
+	"rules": {},
+	"stages": [
+		{
+			"name": "Caçadora de Tesouros",
+			"goals": [
+				{
+					"type": "collections_done",
+					"text": "Completar 2 coleções",
+					"count": 2
+				},
+				{
+					"type": "collection_items",
+					"text": "Achar 25 itens",
+					"count": 25
+				}
+			],
+			"reward": {
+				"object": "obj.reward.chest"
+			}
+		}
+	],
+	"medals": {
+		"gold_days": 21,
+		"silver_days": 35
+	}
+}

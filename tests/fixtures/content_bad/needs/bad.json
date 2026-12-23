@@ -1,0 +1,7 @@
+[
+	{ "id": "need.ok", "display_name": "Ok", "start": 50, "decay_per_hour": 1 },
+	{ "id": "need.ok", "display_name": "Repetido", "start": 50, "decay_per_hour": 1 },
+	{ "id": "wrong.prefix", "display_name": "Prefixo", "start": 50, "decay_per_hour": 1 },
+	{ "id": "need.missing", "display_name": "Sem campos" },
+	{ "id": "need.typed", "display_name": "Tipo errado", "start": "muito", "decay_per_hour": 1 }
+]

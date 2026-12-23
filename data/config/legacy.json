@@ -1,0 +1,58 @@
+[
+	{
+		"id": "config.legacy",
+		"goal_generations": 4,
+		"heir_bonus_max_level": 3,
+		"certificate_object": "obj.reward.family_tree",
+		"relics": [
+			"obj.relic.clock",
+			"obj.relic.music_box",
+			"obj.relic.vase",
+			"obj.relic.embroidery"
+		],
+		"points": {
+			"generation": {
+				"points": 20,
+				"once": "generation"
+			},
+			"aspiration": {
+				"points": 10,
+				"once": "legacy"
+			},
+			"skill10": {
+				"points": 5,
+				"once": "legacy"
+			},
+			"career5": {
+				"points": 10,
+				"once": "generation"
+			},
+			"collection": {
+				"points": 10,
+				"once": "legacy"
+			},
+			"marriage": {
+				"points": 5,
+				"once": "generation"
+			},
+			"party_gold": {
+				"points": 5,
+				"once": "generation"
+			},
+			"photo": {
+				"points": 5,
+				"once": "generation"
+			},
+			"house": {
+				"points": 10,
+				"once": "legacy"
+			}
+		},
+		"house_values": [
+			30000,
+			60000,
+			100000
+		],
+		"photo_min_people": 3
+	}
+]

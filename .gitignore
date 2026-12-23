@@ -1,0 +1,27 @@
+# Godot 4
+.godot/
+/android/
+*.translation
+export_presets.cfg.bak
+export_credentials.cfg
+
+# Saídas de build e de teste
+/build/
+/export/
+/reports/
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
+
+# Claude Code (configuração local)
+.claude/settings.local.json
+
+# Ferramentas locais (binários grandes, não versionar)
+/.tools/
+/builds/
+/screenshots/

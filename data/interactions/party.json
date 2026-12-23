@@ -1,0 +1,7 @@
+[
+	{"id": "int.party.candles", "display_name": "Soprar as velas", "slots": ["use", "use_2", "use_3", "use_4"], "anim": "use", "autonomous": false, "tags": ["guest", "party"], "per_minute": {"need.fun": 3.0}, "max_minutes": 6},
+	{"id": "int.party.cake", "display_name": "Comer bolo", "slots": ["use", "use_2", "use_3", "use_4"], "anim": "snack", "tags": ["guest", "party", "food"], "per_minute": {"need.hunger": 2.0, "need.fun": 0.8}, "max_minutes": 10, "advertisements": {"need.hunger": 30, "need.fun": 25}},
+	{"id": "int.party.snack", "display_name": "Petiscar", "slots": ["use", "use_2", "use_3", "use_4"], "anim": "snack", "tags": ["guest", "party", "food"], "per_minute": {"need.hunger": 2.0, "need.fun": 0.5}, "max_minutes": 10, "advertisements": {"need.hunger": 40, "need.fun": 15}},
+	{"id": "int.party.dine", "display_name": "Sentar para comer", "slots": ["use", "use_2", "use_3", "use_4"], "anim": "snack", "tags": ["guest", "party", "food"], "autonomous": false, "per_minute": {"need.hunger": 2.5, "need.social": 0.8}, "max_minutes": 20},
+	{"id": "int.party.vows", "display_name": "Trocar votos", "slots": ["use", "use_2"], "anim": "talk", "autonomous": false, "tags": ["guest", "party", "private"], "per_minute": {"need.social": 2.0, "need.fun": 1.0}, "max_minutes": 15}
+]

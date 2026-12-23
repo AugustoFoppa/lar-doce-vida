@@ -1,0 +1,9 @@
+{
+	"id": "room.bedroom.couple",
+	"display_name": "Quarto de casal",
+	"size": [4, 4],
+	"floor": "floor.parquet",
+	"paint": "paint.pink_dots",
+	"openings": [{"edge": [2, 4, 0], "def": "opening.door_wood"}, {"edge": [4, 1, 1], "def": "opening.window_small"}],
+	"objects": [{"def": "obj.bed.double", "cell": [1, 0], "rot": 0}, {"def": "obj.nightstand.lamp", "cell": [0, 0], "rot": 0}, {"def": "obj.nightstand.lamp", "cell": [3, 0], "rot": 0}, {"def": "obj.wardrobe", "cell": [0, 2], "rot": 1}, {"def": "obj.curtain", "cell": [3, 2], "rot": 3}, {"def": "obj.rug.living", "cell": [1, 2], "rot": 0}]
+}

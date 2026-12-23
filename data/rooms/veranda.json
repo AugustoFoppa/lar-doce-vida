@@ -1,0 +1,10 @@
+{
+	"id": "room.veranda",
+	"display_name": "Varanda",
+	"size": [4, 3],
+	"floor": "floor.deck",
+	"paint": "paint.panel_white",
+	"openings": [],
+	"objects": [{"def": "obj.bench", "cell": [1, 0], "rot": 0}, {"def": "obj.plant.pot", "cell": [0, 0], "rot": 0}, {"def": "obj.plant.pot", "cell": [3, 0], "rot": 0}, {"def": "obj.string.lights", "cell": [2, 0], "rot": 0}],
+	"open": true
+}

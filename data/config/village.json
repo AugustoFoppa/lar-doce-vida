@@ -1,0 +1,167 @@
+{
+	"id": "config.village",
+	"routines": [
+		[
+			[
+				0,
+				"home"
+			],
+			[
+				8,
+				"lot.cafe"
+			],
+			[
+				10,
+				"work"
+			],
+			[
+				17,
+				"lot.park"
+			],
+			[
+				20,
+				"home"
+			]
+		],
+		[
+			[
+				0,
+				"home"
+			],
+			[
+				7,
+				"lot.gym"
+			],
+			[
+				9,
+				"work"
+			],
+			[
+				16,
+				"lot.library"
+			],
+			[
+				19,
+				"home"
+			]
+		],
+		[
+			[
+				0,
+				"home"
+			],
+			[
+				9,
+				"lot.park"
+			],
+			[
+				12,
+				"lot.fair"
+			],
+			[
+				14,
+				"lot.lake"
+			],
+			[
+				18,
+				"lot.cafe"
+			],
+			[
+				21,
+				"home"
+			]
+		],
+		[
+			[
+				0,
+				"home"
+			],
+			[
+				10,
+				"lot.library"
+			],
+			[
+				13,
+				"lot.cafe"
+			],
+			[
+				15,
+				"lot.park"
+			],
+			[
+				19,
+				"home"
+			]
+		],
+		[
+			[
+				0,
+				"home"
+			],
+			[
+				8,
+				"lot.lake"
+			],
+			[
+				11,
+				"lot.fair"
+			],
+			[
+				15,
+				"lot.gym"
+			],
+			[
+				18,
+				"lot.park"
+			],
+			[
+				22,
+				"home"
+			]
+		]
+	],
+	"place_names": {
+		"home": "em casa",
+		"work": "no trabalho",
+		"lot.park": "na Praça do Ipê",
+		"lot.cafe": "no Café Colibri",
+		"lot.library": "na Biblioteca",
+		"lot.gym": "na Academia",
+		"lot.fair": "na Feira",
+		"lot.lake": "no Lago"
+	},
+	"call": {
+		"hour": 19,
+		"chance": 0.35,
+		"friendship": 3,
+		"social": 8
+	},
+	"breakable": [
+		"obj.stove.basic",
+		"obj.stove.good",
+		"obj.tv.basic",
+		"obj.tv.big",
+		"obj.shower.basic",
+		"obj.shower.glass",
+		"obj.sink.basic",
+		"obj.sink.cabinet",
+		"obj.sink.kitchen",
+		"obj.computer",
+		"obj.radio",
+		"obj.stereo"
+	],
+	"break_chance": 0.02,
+	"break_hour": 6,
+	"radios": [
+		"obj.radio",
+		"obj.stereo"
+	],
+	"tip_per_level": 10,
+	"harvest_per_level": 5,
+	"harvest_objects": [
+		"obj.camp.veg",
+		"obj.veg.bed"
+	],
+	"market_weekday": 5,
+	"market_factor": 0.7
+}

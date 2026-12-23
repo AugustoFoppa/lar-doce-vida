@@ -1,0 +1,39 @@
+{
+	"id": "config.tutorial",
+	"cards": [
+		{
+			"title": "A câmera",
+			"text": "Mova com WASD ou as setas, gire com Q e E e aproxime com a roda do mouse. Experimente os três.",
+			"do": "camera"
+		},
+		{
+			"title": "Faça alguma coisa",
+			"text": "Clique num móvel, numa pessoa ou no chão e escolha uma ação. Ela entra na fila, no canto de baixo.",
+			"do": "action"
+		},
+		{
+			"title": "Necessidades",
+			"text": "As barras embaixo mostram fome, energia, bexiga, higiene, diversão e social. O marcador sobre a cabeça muda com o humor."
+		},
+		{
+			"title": "O tempo",
+			"text": "Aperte 1, 2 ou 3 para o tempo andar (P pausa). Os moradores também se viram sozinhos.",
+			"do": "speed"
+		},
+		{
+			"title": "Comprar um móvel",
+			"text": "Aperte F2, escolha um móvel no catálogo e clique no chão para colocar. F1 volta a viver.",
+			"do": "buy"
+		},
+		{
+			"title": "Cozinhar",
+			"text": "Clique no fogão e escolha Cozinhar para abrir a lista de receitas.",
+			"do": "cook"
+		},
+		{
+			"title": "Salvar",
+			"text": "Aperte F5 para salvar. O jogo também salva sozinho, e F12 abre a ajuda quando precisar.",
+			"do": "save"
+		}
+	]
+}

@@ -1,0 +1,49 @@
+{
+	"id": "ch.tiny",
+	"kind": "build",
+	"order": 8,
+	"name": "Casinha de Noz",
+	"difficulty": 2,
+	"description": "Pequena no tamanho, grande no aconchego.",
+	"rules_text": [
+		"Obra sem família: ƒ 14.000",
+		"No máximo 36 quadradinhos dentro de casa"
+	],
+	"reward_text": "Noz de ouro (com 3 estrelas)",
+	"start": {
+		"funds": 14000,
+		"lot": "lot.empty",
+		"free_lot": true
+	},
+	"rules": {
+		"max_area": 36,
+		"full_refund": true
+	},
+	"inspection": {
+		"brief": "Uma casinha para 1 pessoa, bem aproveitada.",
+		"people": 1,
+		"prize_stars": 3,
+		"theme": [
+			{
+				"type": "max_area",
+				"cells": 30,
+				"points": 10,
+				"text": "Usar 30 quadradinhos ou menos"
+			},
+			{
+				"type": "multi_use_room",
+				"points": 10,
+				"text": "Um cômodo com dois usos (dormir e cozinhar, por exemplo)"
+			}
+		]
+	},
+	"stages": [
+		{
+			"name": "Obra",
+			"goals": [],
+			"reward": {
+				"object": "obj.reward.nutshell"
+			}
+		}
+	]
+}

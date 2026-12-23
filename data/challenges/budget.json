@@ -1,0 +1,49 @@
+{
+	"id": "ch.budget",
+	"kind": "build",
+	"order": 9,
+	"name": "Orçamento Curto",
+	"difficulty": 2,
+	"description": "Cada trocado conta: uma casa boa sem estourar a conta.",
+	"rules_text": [
+		"Obra sem família: ƒ 9.000",
+		"Não dá para passar do orçamento"
+	],
+	"reward_text": "Porquinho poupador (com 3 estrelas)",
+	"start": {
+		"funds": 9000,
+		"lot": "lot.empty",
+		"free_lot": true
+	},
+	"rules": {
+		"full_refund": true
+	},
+	"inspection": {
+		"brief": "Uma casa para 2 pessoas, com um jardinzinho.",
+		"people": 2,
+		"prize_stars": 3,
+		"theme": [
+			{
+				"type": "leftover",
+				"fraction": 0.1,
+				"points": 10,
+				"text": "Sobrar pelo menos 10% do orçamento"
+			},
+			{
+				"type": "garden",
+				"count": 3,
+				"points": 10,
+				"text": "Jardim do lado de fora com 3 plantas ou mais"
+			}
+		]
+	},
+	"stages": [
+		{
+			"name": "Obra",
+			"goals": [],
+			"reward": {
+				"object": "obj.reward.piggy"
+			}
+		}
+	]
+}

@@ -1,0 +1,551 @@
+[
+	{
+		"id": "ev.puppy",
+		"title": "Visita de quatro patas",
+		"text": "Um filhote molhado apareceu no portão de {nome}.",
+		"choices": [
+			{
+				"label": "Dar abrigo",
+				"outcomes": [
+					{
+						"text": "{nome} secou o filhote com a melhor toalha. Ninguém reclamou.",
+						"effects": [
+							{
+								"type": "need",
+								"need": "need.fun",
+								"amount": 30,
+								"all": false
+							},
+							{
+								"type": "buff",
+								"buff": "buff.good_news",
+								"all": false
+							}
+						],
+						"follow_up": {
+							"event": "ev.puppy_owner",
+							"days": 3
+						}
+					}
+				],
+				"cost": 40
+			},
+			{
+				"label": "Avisar a vizinhança",
+				"outcomes": [
+					{
+						"text": "{vizinho} agradeceu o aviso e já saiu procurando o dono.",
+						"effects": [
+							{
+								"type": "friendship",
+								"amount": 10
+							}
+						]
+					}
+				]
+			}
+		],
+		"needs_neighbor": true
+	},
+	{
+		"id": "ev.puppy_owner",
+		"title": "A dona do filhote",
+		"text": "{vizinho} veio agradecer pelo filhote.",
+		"choices": [
+			{
+				"label": "Aceitar o bolo",
+				"outcomes": [
+					{
+						"text": "Bolo de fubá ainda quentinho.",
+						"effects": [
+							{
+								"type": "need",
+								"need": "need.hunger",
+								"amount": 30,
+								"all": false
+							}
+						]
+					}
+				]
+			},
+			{
+				"label": "Puxar conversa",
+				"outcomes": [
+					{
+						"text": "A conversa rendeu até o café esfriar.",
+						"effects": [
+							{
+								"type": "friendship",
+								"amount": 15
+							}
+						]
+					}
+				]
+			}
+		],
+		"follow": true,
+		"needs_neighbor": true
+	},
+	{
+		"id": "ev.recipe",
+		"title": "Receita de família",
+		"text": "{nome} achou um caderno de receitas antigo.",
+		"choices": [
+			{
+				"label": "Testar hoje",
+				"outcomes": [
+					{
+						"text": "Deu certo! A cozinha cheirou a casa de vó.",
+						"effects": [
+							{
+								"type": "xp",
+								"skill": "skill.cooking",
+								"amount": 60
+							}
+						],
+						"chance": 0.7
+					},
+					{
+						"text": "Farinha no teto, no cabelo e no gato imaginário.",
+						"effects": [
+							{
+								"type": "need",
+								"need": "need.hygiene",
+								"amount": -20,
+								"all": false
+							}
+						],
+						"chance": 0.3
+					}
+				]
+			},
+			{
+				"label": "Guardar com carinho",
+				"outcomes": [
+					{
+						"text": "O caderno ganhou um lugar de honra na estante.",
+						"effects": [
+							{
+								"type": "buff",
+								"buff": "buff.warm_memory",
+								"all": false
+							}
+						]
+					}
+				]
+			}
+		],
+		"ages": [
+			"teen",
+			"young",
+			"adult",
+			"elder"
+		]
+	},
+	{
+		"id": "ev.pipe",
+		"title": "Cano teimoso",
+		"text": "Um pinga-pinga começou debaixo da pia.",
+		"choices": [
+			{
+				"label": "Chamar ajuda",
+				"outcomes": [
+					{
+						"text": "O encanador resolveu antes de o café ficar pronto.",
+						"effects": [
+							{
+								"type": "none"
+							}
+						]
+					}
+				],
+				"cost": 80
+			},
+			{
+				"label": "Consertar sozinho",
+				"outcomes": [
+					{
+						"text": "{nome} apertou a porca certa de primeira.",
+						"effects": [
+							{
+								"type": "xp",
+								"skill": "skill.handiness",
+								"amount": 60
+							}
+						],
+						"requires": {
+							"skill": "skill.handiness",
+							"level": 2
+						}
+					},
+					{
+						"text": "O pinga-pinga venceu a primeira rodada. Na segunda, parou sozinho.",
+						"effects": [
+							{
+								"type": "need",
+								"need": "need.fun",
+								"amount": -20,
+								"all": false
+							}
+						]
+					}
+				]
+			}
+		],
+		"ages": [
+			"young",
+			"adult",
+			"elder"
+		]
+	},
+	{
+		"id": "ev.swap_fair",
+		"title": "Feira de trocas",
+		"text": "A praça vai ter troca de cacarecos.",
+		"choices": [
+			{
+				"label": "Levar algo",
+				"outcomes": [
+					{
+						"text": "Voltaram com um achado para a coleção.",
+						"effects": [
+							{
+								"type": "collection_item"
+							}
+						]
+					}
+				]
+			},
+			{
+				"label": "Só passear",
+				"outcomes": [
+					{
+						"text": "{nome} conheceu meia vila entre uma banca e outra.",
+						"effects": [
+							{
+								"type": "need",
+								"need": "need.social",
+								"amount": 20,
+								"all": false
+							}
+						]
+					}
+				]
+			}
+		]
+	},
+	{
+		"id": "ev.library",
+		"title": "Vaquinha da biblioteca",
+		"text": "A biblioteca quer livros novos.",
+		"choices": [
+			{
+				"label": "Ajudar",
+				"outcomes": [
+					{
+						"text": "{vizinho} anotou o nome da família com letra caprichada.",
+						"effects": [
+							{
+								"type": "friendship",
+								"amount": 10
+							}
+						],
+						"follow_up": {
+							"event": "ev.library_plaque",
+							"days": 5
+						}
+					}
+				],
+				"cost": 100
+			},
+			{
+				"label": "Fica para a próxima",
+				"outcomes": [
+					{
+						"text": "Quem sabe no mês que vem.",
+						"effects": [
+							{
+								"type": "none"
+							}
+						]
+					}
+				]
+			}
+		],
+		"needs_neighbor": true
+	},
+	{
+		"id": "ev.library_plaque",
+		"title": "Uma placa na estante",
+		"text": "O nome da família agora está na biblioteca.",
+		"choices": [
+			{
+				"label": "Que orgulho",
+				"outcomes": [
+					{
+						"text": "{nome} passou lá duas vezes só para olhar.",
+						"effects": [
+							{
+								"type": "buff",
+								"buff": "buff.good_news",
+								"all": false
+							}
+						]
+					}
+				]
+			},
+			{
+				"label": "Ler um pouco",
+				"outcomes": [
+					{
+						"text": "A estante nova já ensinou uma coisa ou outra.",
+						"effects": [
+							{
+								"type": "xp",
+								"skill": "skill.logic",
+								"amount": 40
+							}
+						]
+					}
+				]
+			}
+		],
+		"follow": true
+	},
+	{
+		"id": "ev.blackout",
+		"title": "Noite sem luz",
+		"text": "A rua toda ficou no escuro.",
+		"choices": [
+			{
+				"label": "Contar histórias",
+				"outcomes": [
+					{
+						"text": "A da mula sem pressa fez todo mundo rir.",
+						"effects": [
+							{
+								"type": "need",
+								"need": "need.social",
+								"amount": 30,
+								"all": true
+							}
+						]
+					}
+				]
+			},
+			{
+				"label": "Dormir cedo",
+				"outcomes": [
+					{
+						"text": "Um sono daqueles, sem tela nenhuma.",
+						"effects": [
+							{
+								"type": "need",
+								"need": "need.energy",
+								"amount": 20,
+								"all": true
+							}
+						]
+					}
+				]
+			}
+		]
+	},
+	{
+		"id": "ev.parcel",
+		"title": "Encomenda errada",
+		"text": "Chegou um pacote que não é daqui.",
+		"choices": [
+			{
+				"label": "Devolver",
+				"outcomes": [
+					{
+						"text": "{vizinho} esperava por esse pacote há semanas.",
+						"effects": [
+							{
+								"type": "friendship",
+								"amount": 15
+							}
+						]
+					}
+				]
+			},
+			{
+				"label": "Deixar na porta de {vizinho}",
+				"outcomes": [
+					{
+						"text": "Era mesmo de {vizinho}! Que pontaria.",
+						"effects": [
+							{
+								"type": "friendship",
+								"amount": 10
+							}
+						],
+						"chance": 0.5
+					},
+					{
+						"text": "O pacote segue viagem.",
+						"effects": [
+							{
+								"type": "none"
+							}
+						],
+						"chance": 0.5
+					}
+				]
+			}
+		],
+		"needs_neighbor": true
+	},
+	{
+		"id": "ev.painting_contest",
+		"title": "Concurso de quadros",
+		"text": "O café aceita inscrições para o concurso de quadros.",
+		"choices": [
+			{
+				"label": "Inscrever",
+				"outcomes": [
+					{
+						"text": "O quadro de {nome} ganhou! Vai ficar um mês na parede do café.",
+						"effects": [
+							{
+								"type": "funds",
+								"amount": 200
+							}
+						],
+						"chance": 0.2,
+						"per_level": {
+							"skill": "skill.creativity",
+							"value": 0.1
+						}
+					},
+					{
+						"text": "Não foi desta vez, mas teve quem parasse para olhar.",
+						"effects": [
+							{
+								"type": "none"
+							}
+						],
+						"rest": true
+					}
+				],
+				"cost": 30
+			},
+			{
+				"label": "Só torcer",
+				"outcomes": [
+					{
+						"text": "Palpite, pipoca e torcida.",
+						"effects": [
+							{
+								"type": "need",
+								"need": "need.fun",
+								"amount": 15,
+								"all": false
+							}
+						]
+					}
+				]
+			}
+		],
+		"skill": {
+			"id": "skill.creativity",
+			"level": 2
+		}
+	},
+	{
+		"id": "ev.group_work",
+		"title": "Dever em grupo",
+		"text": "{nome} trouxe um trabalho de escola enorme.",
+		"choices": [
+			{
+				"label": "Ajudar",
+				"outcomes": [
+					{
+						"text": "Cartolina, cola e um sistema solar torto e lindo.",
+						"effects": [
+							{
+								"type": "xp",
+								"skill": "skill.logic",
+								"amount": 40
+							},
+							{
+								"type": "need",
+								"need": "need.energy",
+								"amount": -15,
+								"all": false
+							}
+						]
+					}
+				]
+			},
+			{
+				"label": "Confiar nela",
+				"outcomes": [
+					{
+						"text": "Saiu melhor do que encomenda.",
+						"effects": [
+							{
+								"type": "buff",
+								"buff": "buff.good_news",
+								"all": false
+							}
+						],
+						"chance": 0.5
+					},
+					{
+						"text": "Ficou do jeito que deu, e tudo bem.",
+						"effects": [
+							{
+								"type": "none"
+							}
+						],
+						"chance": 0.5
+					}
+				]
+			}
+		],
+		"ages": [
+			"child"
+		],
+		"has_child": true
+	},
+	{
+		"id": "ev.old_note",
+		"title": "Carta do passado",
+		"text": "{nome} achou um bilhete dentro de um móvel.",
+		"choices": [
+			{
+				"label": "Ler em voz alta",
+				"outcomes": [
+					{
+						"text": "Era um recado carinhoso de quem morou aqui.",
+						"effects": [
+							{
+								"type": "buff",
+								"buff": "buff.warm_memory",
+								"all": true
+							}
+						]
+					}
+				]
+			},
+			{
+				"label": "Guardar no diário",
+				"outcomes": [
+					{
+						"text": "O bilhete agora mora entre as páginas.",
+						"effects": [
+							{
+								"type": "diary",
+								"text": "{nome} guardou um bilhete antigo: \"cuidem bem desta casa e uns dos outros\"."
+							}
+						]
+					}
+				]
+			}
+		],
+		"once": true,
+		"min_day": 3
+	}
+]

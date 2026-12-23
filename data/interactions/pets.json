@@ -1,0 +1,8 @@
+[
+	{"id": "int.pet.cuddle", "display_name": "Fazer carinho", "target": "pet", "anim": "use", "per_minute": {"need.fun": 1.0, "need.social": 1.0}, "max_minutes": 8},
+	{"id": "int.pet.play", "display_name": "Brincar", "target": "pet", "anim": "use", "per_minute": {"need.fun": 1.0}, "max_minutes": 20},
+	{"id": "int.pet.walk", "display_name": "Passear com o cachorro", "target": "pet", "anim": "idle", "tags": ["private"], "ages": ["teen", "young", "adult", "elder"], "per_minute": {"need.fun": 0.25}, "max_minutes": 40, "autonomous": false},
+	{"id": "int.pet.trick", "display_name": "Ensinar truque", "target": "pet", "anim": "talk", "per_minute": {"need.fun": 0.2667}, "max_minutes": 30, "autonomous": false},
+	{"id": "int.mess.clean", "display_name": "Limpar a bagunça", "slots": ["use"], "anim": "use", "chore": 9, "max_minutes": 10},
+	{"id": "int.phone.pet", "display_name": "Adotar um bichinho", "slots": ["use"], "anim": "talk", "autonomous": false, "max_minutes": 5}
+]

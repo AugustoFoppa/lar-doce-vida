@@ -1,0 +1,19 @@
+{
+	"id": "config.gigs",
+	"per_day": 3,
+	"from_hour": 7,
+	"to_hour": 18,
+	"ages": ["young", "adult", "elder"],
+	"per_hour": {"need.energy": -6, "need.fun": -3, "need.hunger": -5},
+	"need_floor": 10,
+	"gigs": [
+		{"id": "gig.dog", "name": "Passear com o cachorro da vizinha", "hours": 2, "pay": 40},
+		{"id": "gig.plants", "name": "Regar os vasos do prédio", "hours": 2, "pay": 45},
+		{"id": "gig.grass", "name": "Aparar a grama da praça", "hours": 3, "pay": 70},
+		{"id": "gig.stall", "name": "Ajudar na barraca da feira", "hours": 4, "pay": 90},
+		{"id": "gig.books", "name": "Organizar livros na biblioteca", "hours": 3, "pay": 65, "skill": "skill.logic", "level": 1},
+		{"id": "gig.tap", "name": "Consertar uma torneira", "hours": 2, "pay": 75, "skill": "skill.handiness", "level": 1},
+		{"id": "gig.sweets", "name": "Fazer docinhos para uma festa", "hours": 3, "pay": 100, "skill": "skill.cooking", "level": 2},
+		{"id": "gig.music", "name": "Tocar no café", "hours": 2, "pay": 60, "skill": "skill.music", "level": 2, "level_skill": "skill.music", "pay_per_level": 10}
+	]
+}

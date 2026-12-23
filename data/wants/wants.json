@@ -1,0 +1,16 @@
+[
+	{"id": "want.chat", "text": "Bater papo com alguém", "interactions": ["int.social.chat"]},
+	{"id": "want.joke", "text": "Contar uma piada", "interactions": ["int.social.joke"]},
+	{"id": "want.compliment", "text": "Elogiar alguém", "interactions": ["int.social.compliment"]},
+	{"id": "want.hug", "text": "Dar um abraço", "interactions": ["int.social.hug"]},
+	{"id": "want.cook", "text": "Cozinhar uma refeição", "interactions": ["int.stove.cook"], "ages": ["teen", "young", "adult", "elder"]},
+	{"id": "want.buy", "text": "Comprar algo para a casa", "buy": true, "ages": ["young", "adult", "elder"]},
+	{"id": "want.tv", "text": "Ver um pouco de TV", "interactions": ["int.tv.watch"]},
+	{"id": "want.read", "text": "Ler um livro", "interactions": ["int.bookshelf.read"]},
+	{"id": "want.paint", "text": "Pintar um quadro", "interactions": ["int.easel.paint"]},
+	{"id": "want.run", "text": "Correr na esteira", "interactions": ["int.treadmill.run"]},
+	{"id": "want.chess", "text": "Jogar xadrez", "interactions": ["int.chess.play"]},
+	{"id": "want.dance", "text": "Dançar", "interactions": ["int.radio.dance"]},
+	{"id": "want.play", "text": "Jogar no computador", "interactions": ["int.computer.play"]},
+	{"id": "want.shower", "text": "Tomar um bom banho", "interactions": ["int.shower.take", "int.bathtub.bathe"]}
+]

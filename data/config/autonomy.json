@@ -1,0 +1,28 @@
+{
+	"id": "config.autonomy",
+	"default_level": 2,
+	"urgency_exponent": 2,
+	"distance_divisor": 10,
+	"ignore_at_or_above": 85,
+	"top_n": 3,
+	"weight_exponent": 2,
+	"min_score": 2,
+	"repeat_bonus": 1.15,
+	"think_delay_minutes": 5,
+	"urgent_level_below": 20,
+	"interrupt_below": 15,
+	"keep_current_below": 50,
+	"prepare_wait_above": 4,
+	"always_interrupts": [
+		"need.bladder"
+	],
+	"sleep_interrupts": {
+		"need.bladder": 10
+	},
+	"idle_interactions": [
+		"int.idle.wander",
+		"int.idle.look",
+		"int.seat.sit"
+	],
+	"wander_radius": 5
+}

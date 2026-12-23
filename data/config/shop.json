@@ -1,0 +1,103 @@
+{
+	"id": "config.shop",
+	"tabs": [
+		{
+			"name": "Quarto",
+			"categories": [
+				"bedroom"
+			]
+		},
+		{
+			"name": "Banheiro",
+			"categories": [
+				"bathroom"
+			]
+		},
+		{
+			"name": "Cozinha",
+			"categories": [
+				"kitchen",
+				"dining"
+			]
+		},
+		{
+			"name": "Sala",
+			"categories": [
+				"living"
+			]
+		},
+		{
+			"name": "Eletrônicos",
+			"categories": [
+				"electronics"
+			]
+		},
+		{
+			"name": "Escritório",
+			"categories": [
+				"study"
+			]
+		},
+		{
+			"name": "Externo",
+			"categories": [
+				"outdoor",
+				"garden"
+			]
+		},
+		{
+			"name": "Crianças",
+			"categories": [
+				"kids"
+			]
+		},
+		{
+			"name": "Lazer",
+			"categories": [
+				"hobby"
+			]
+		},
+		{
+			"name": "Exercício",
+			"categories": [
+				"exercise"
+			]
+		},
+		{
+			"name": "Música",
+			"categories": [
+				"music"
+			]
+		},
+		{
+			"name": "Luz",
+			"categories": [
+				"lighting"
+			]
+		},
+		{
+			"name": "Decoração",
+			"categories": [
+				"decor"
+			]
+		},
+		{
+			"name": "Estrutura",
+			"categories": [
+				"structure"
+			]
+		},
+		{
+			"name": "Animais",
+			"categories": [
+				"pets"
+			]
+		},
+		{
+			"name": "Festa",
+			"categories": [
+				"party"
+			]
+		}
+	]
+}

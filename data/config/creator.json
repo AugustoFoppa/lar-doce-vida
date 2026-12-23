@@ -1,0 +1,300 @@
+{
+	"id": "config.creator",
+	"max_members": 8,
+	"trait_limits": {
+		"child": 1,
+		"teen": 2,
+		"young": 3,
+		"adult": 3,
+		"elder": 3
+	},
+	"ages": [
+		[
+			"child",
+			"Criança"
+		],
+		[
+			"teen",
+			"Adolescente"
+		],
+		[
+			"young",
+			"Jovem adulto"
+		],
+		[
+			"adult",
+			"Adulto"
+		],
+		[
+			"elder",
+			"Idoso"
+		]
+	],
+	"age_scale": {
+		"child": 0.72,
+		"teen": 0.9,
+		"young": 1.0,
+		"adult": 1.0,
+		"elder": 0.96
+	},
+	"genders": [
+		[
+			"f",
+			"Feminino"
+		],
+		[
+			"m",
+			"Masculino"
+		],
+		[
+			"x",
+			"Não binário"
+		]
+	],
+	"skin_colors": [
+		"efc4a3",
+		"ecba98",
+		"e8b28e",
+		"e2a884",
+		"daa17c",
+		"d9a07a",
+		"c68e6b",
+		"b87f58",
+		"a9714b",
+		"8a5a3c",
+		"6f4530",
+		"5f3d2b",
+		"43291d",
+		"35201a"
+	],
+	"hair_colors": [
+		"171210",
+		"2b201a",
+		"4a2a1e",
+		"6b4226",
+		"8a5a2b",
+		"b5452f",
+		"c9772f",
+		"e0bd74",
+		"d8d4cf",
+		"7a4a9e",
+		"d65f8e",
+		"3f7f9e"
+	],
+	"cloth_colors": [
+		"e2665a",
+		"c8553d",
+		"f2b63c",
+		"f4e3b5",
+		"81b29a",
+		"3f8f7b",
+		"8ecae6",
+		"3f5f8a",
+		"7a5ba6",
+		"f4a6b8",
+		"4a4458",
+		"fff4e2"
+	],
+	"eye_colors": [
+		"2b2320",
+		"5a3a22",
+		"3f6b4a",
+		"3d6f9e",
+		"6e6a66",
+		"8a6a2a"
+	],
+	"names_f": [
+		"Lia",
+		"Nina",
+		"Duda",
+		"Clara",
+		"Sofia",
+		"Helena",
+		"Bia",
+		"Luna",
+		"Marina",
+		"Alice",
+		"Cecília",
+		"Iara"
+	],
+	"names_m": [
+		"Beto",
+		"Caio",
+		"Davi",
+		"Theo",
+		"Rafa",
+		"Lucas",
+		"Bento",
+		"Noah",
+		"Iago",
+		"Miguel",
+		"Otto",
+		"Vicente"
+	],
+	"names_x": [
+		"Ari",
+		"Sol",
+		"Ravi",
+		"Cris",
+		"Nico",
+		"Dani",
+		"Lu",
+		"Mel",
+		"Kim",
+		"Gael"
+	],
+	"family_names": [
+		"Amora",
+		"Pitanga",
+		"Ipê",
+		"Girassol",
+		"Nogueira",
+		"Figueira",
+		"Alecrim",
+		"Jacarandá",
+		"Manjericão",
+		"Carambola"
+	],
+	"occasions": [
+		[
+			"daily",
+			"Dia a dia"
+		],
+		[
+			"work",
+			"Trabalho e escola"
+		],
+		[
+			"sleep",
+			"Pijama"
+		],
+		[
+			"exercise",
+			"Exercício"
+		],
+		[
+			"party",
+			"Festa"
+		],
+		[
+			"swim",
+			"Piscina"
+		]
+	],
+	"occasion_outfits": {
+		"work": {
+			"top": "shirt",
+			"bottom": "pants",
+			"shoes": "formal",
+			"top_color": "fff4e2",
+			"bottom_color": "4a4458",
+			"shoe_color": "33302e"
+		},
+		"sleep": {
+			"top": "pajama",
+			"bottom": "pants",
+			"shoes": "slippers",
+			"top_color": "8ecae6",
+			"bottom_color": "8ecae6",
+			"shoe_color": "f4a6b8"
+		},
+		"exercise": {
+			"top": "sport_tank",
+			"bottom": "leggings",
+			"shoes": "high_sneakers",
+			"top_color": "f2b63c",
+			"bottom_color": "4a4458",
+			"shoe_color": "fff4e2"
+		},
+		"party": {
+			"top": "blazer",
+			"bottom": "pants",
+			"shoes": "formal",
+			"top_color": "7a5ba6",
+			"bottom_color": "33302e",
+			"shoe_color": "33302e"
+		},
+		"swim": {
+			"top": "swimsuit",
+			"bottom": "swim_briefs",
+			"shoes": "barefoot",
+			"top_color": "c8553d",
+			"bottom_color": "c8553d",
+			"shoe_color": "c8553d"
+		}
+	},
+	"sliders": [
+		[
+			"head",
+			"Cabeça",
+			"Menor",
+			"Maior"
+		],
+		[
+			"chin",
+			"Queixo",
+			"Curto",
+			"Longo"
+		],
+		[
+			"eye_size",
+			"Tamanho dos olhos",
+			"Pequenos",
+			"Grandes"
+		],
+		[
+			"eye_distance",
+			"Distância dos olhos",
+			"Juntos",
+			"Afastados"
+		],
+		[
+			"eye_height",
+			"Altura dos olhos",
+			"Baixos",
+			"Altos"
+		],
+		[
+			"brows",
+			"Sobrancelhas",
+			"Caídas",
+			"Arqueadas"
+		],
+		[
+			"nose_size",
+			"Nariz",
+			"Delicado",
+			"Marcante"
+		],
+		[
+			"mouth_width",
+			"Largura da boca",
+			"Estreita",
+			"Larga"
+		],
+		[
+			"mouth_height",
+			"Altura da boca",
+			"Baixa",
+			"Alta"
+		],
+		[
+			"ears",
+			"Orelhas",
+			"Pequenas",
+			"Grandes"
+		],
+		[
+			"shoulders",
+			"Ombros",
+			"Estreitos",
+			"Largos"
+		],
+		[
+			"hips",
+			"Quadril",
+			"Estreito",
+			"Largo"
+		]
+	]
+}

@@ -1,0 +1,8 @@
+[
+	{"id": "int.work.leave", "display_name": "Saindo", "target": "floor", "anim": "walk", "autonomous": false, "cancellable": false, "max_minutes": 0},
+	{"id": "int.phone.job", "display_name": "Candidatar-se ao emprego", "slots": ["use"], "anim": "phone", "autonomous": false, "max_minutes": 15, "ages": ["young", "adult"]},
+	{"id": "int.computer.job", "display_name": "Candidatar-se pela internet", "slots": ["use"], "anim": "use", "autonomous": false, "max_minutes": 15, "ages": ["young", "adult"]},
+	{"id": "int.computer.study", "display_name": "Estudar no computador", "slots": ["use"], "anim": "use", "skill": "skill.logic", "autonomous": false, "per_minute": {"need.fun": -0.1}, "max_minutes": 90},
+	{"id": "int.study.homework", "display_name": "Fazer a lição", "slots": ["use"], "anim": "use", "skill": "skill.logic", "autonomous": false, "per_minute": {"need.fun": -0.1}, "max_minutes": 45, "ages": ["child", "teen"]},
+	{"id": "int.mirror.rehearse", "display_name": "Ensaiar", "slots": ["use"], "anim": "use", "skill": "skill.charisma", "per_minute": {"need.fun": 0.3}, "max_minutes": 60, "advertisements": {"need.fun": 20}, "until_full": "need.fun"}
+]

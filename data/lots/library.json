@@ -1,0 +1,546 @@
+{
+	"id": "lot.library",
+	"name": "Biblioteca Sabiá",
+	"description": "Estantes até o teto, silêncio e mesas de estudo.",
+	"size": [
+		20,
+		20
+	],
+	"neighborhood": {
+		"type": "community",
+		"kind": "library"
+	},
+	"walls": [
+		{
+			"a": [
+				4,
+				3
+			],
+			"b": [
+				16,
+				3
+			],
+			"front": "paint.sage"
+		},
+		{
+			"a": [
+				4,
+				3
+			],
+			"b": [
+				4,
+				13
+			]
+		},
+		{
+			"a": [
+				16,
+				3
+			],
+			"b": [
+				16,
+				13
+			]
+		},
+		{
+			"a": [
+				4,
+				13
+			],
+			"b": [
+				16,
+				13
+			]
+		}
+	],
+	"openings": [
+		{
+			"edge": [
+				9,
+				13,
+				0
+			],
+			"def": "opening.door_glass"
+		},
+		{
+			"edge": [
+				10,
+				13,
+				0
+			],
+			"def": "opening.door_glass"
+		},
+		{
+			"edge": [
+				6,
+				13,
+				0
+			],
+			"def": "opening.window_large"
+		},
+		{
+			"edge": [
+				13,
+				13,
+				0
+			],
+			"def": "opening.window_large"
+		},
+		{
+			"edge": [
+				4,
+				5,
+				1
+			],
+			"def": "opening.window_large"
+		},
+		{
+			"edge": [
+				4,
+				10,
+				1
+			],
+			"def": "opening.window_large"
+		},
+		{
+			"edge": [
+				16,
+				5,
+				1
+			],
+			"def": "opening.window_large"
+		},
+		{
+			"edge": [
+				16,
+				10,
+				1
+			],
+			"def": "opening.window_large"
+		}
+	],
+	"floors": [
+		{
+			"rect": [
+				4,
+				3,
+				12,
+				10
+			],
+			"floor": "floor.herringbone"
+		},
+		{
+			"rect": [
+				9,
+				13,
+				2,
+				7
+			],
+			"floor": "floor.stone"
+		}
+	],
+	"objects": [
+		{
+			"def": "obj.bookshelf",
+			"cell": [
+				5,
+				3
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.bookshelf",
+			"cell": [
+				6,
+				3
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.bookshelf",
+			"cell": [
+				7,
+				3
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.bookshelf",
+			"cell": [
+				8,
+				3
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.bookshelf",
+			"cell": [
+				11,
+				3
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.bookshelf",
+			"cell": [
+				12,
+				3
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.bookshelf",
+			"cell": [
+				13,
+				3
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.bookshelf",
+			"cell": [
+				14,
+				3
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.table.family",
+			"cell": [
+				6,
+				7
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.chair.wood",
+			"cell": [
+				6,
+				8
+			],
+			"rot": 2
+		},
+		{
+			"def": "obj.chair.wood",
+			"cell": [
+				7,
+				8
+			],
+			"rot": 2
+		},
+		{
+			"def": "obj.table.family",
+			"cell": [
+				12,
+				7
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.chair.wood",
+			"cell": [
+				12,
+				8
+			],
+			"rot": 2
+		},
+		{
+			"def": "obj.chair.wood",
+			"cell": [
+				13,
+				8
+			],
+			"rot": 2
+		},
+		{
+			"def": "obj.armchair",
+			"cell": [
+				5,
+				11
+			],
+			"rot": 1
+		},
+		{
+			"def": "obj.armchair",
+			"cell": [
+				14,
+				11
+			],
+			"rot": 3
+		},
+		{
+			"def": "obj.computer",
+			"cell": [
+				9,
+				3
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.globe",
+			"cell": [
+				10,
+				3
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.plant.tall",
+			"cell": [
+				5,
+				12
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.plant.tall",
+			"cell": [
+				14,
+				12
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.lamp.floor",
+			"cell": [
+				4,
+				7
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.lamp.floor",
+			"cell": [
+				15,
+				7
+			],
+			"rot": 0
+		}
+	],
+	"decor": [
+		{
+			"prop": "bush",
+			"pos": [
+				1.5,
+				0,
+				2.0
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 300
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				18.5,
+				0,
+				2.0
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 301
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				1.5,
+				0,
+				7.33
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 302
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				18.5,
+				0,
+				7.33
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 303
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				1.5,
+				0,
+				12.67
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 304
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				18.5,
+				0,
+				12.67
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 305
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				1.5,
+				0,
+				18.0
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 306
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				18.5,
+				0,
+				18.0
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 307
+		},
+		{
+			"prop": "flowerbed",
+			"pos": [
+				4.0,
+				0,
+				18.8
+			],
+			"rot": 0,
+			"size": [
+				1.6,
+				0.2,
+				0.7
+			],
+			"color": "#d9574c",
+			"seed": 320
+		},
+		{
+			"prop": "flowerbed",
+			"pos": [
+				6.4,
+				0,
+				18.8
+			],
+			"rot": 0,
+			"size": [
+				1.6,
+				0.2,
+				0.7
+			],
+			"color": "#e2a13c",
+			"seed": 321
+		},
+		{
+			"prop": "flowerbed",
+			"pos": [
+				8.8,
+				0,
+				18.8
+			],
+			"rot": 0,
+			"size": [
+				1.6,
+				0.2,
+				0.7
+			],
+			"color": "#c8607a",
+			"seed": 322
+		},
+		{
+			"prop": "flowerbed",
+			"pos": [
+				11.2,
+				0,
+				18.8
+			],
+			"rot": 0,
+			"size": [
+				1.6,
+				0.2,
+				0.7
+			],
+			"color": "#d9574c",
+			"seed": 323
+		},
+		{
+			"prop": "flowerbed",
+			"pos": [
+				13.6,
+				0,
+				18.8
+			],
+			"rot": 0,
+			"size": [
+				1.6,
+				0.2,
+				0.7
+			],
+			"color": "#e2a13c",
+			"seed": 324
+		},
+		{
+			"prop": "flowerbed",
+			"pos": [
+				16.0,
+				0,
+				18.8
+			],
+			"rot": 0,
+			"size": [
+				1.6,
+				0.2,
+				0.7
+			],
+			"color": "#c8607a",
+			"seed": 325
+		}
+	]
+}

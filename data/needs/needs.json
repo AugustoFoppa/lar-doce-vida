@@ -1,0 +1,97 @@
+[
+	{
+		"id": "need.hunger",
+		"order": 1,
+		"display_name": "Fome",
+		"min": 0,
+		"max": 100,
+		"start": 80,
+		"decay_per_hour": 6,
+		"sleep_decay_mult": 0.4,
+		"color": "#e8913a",
+		"restrict_tags_at_zero": [
+			"food",
+			"relief"
+		]
+	},
+	{
+		"id": "need.energy",
+		"order": 2,
+		"display_name": "Energia",
+		"min": 0,
+		"max": 100,
+		"start": 90,
+		"decay_per_hour": 5.5,
+		"sleep_decay_mult": 0,
+		"color": "#e7c93c",
+		"on_zero": {
+			"action": "int.fail.collapse",
+			"message": "%s não aguentou e cochilou no chão!"
+		}
+	},
+	{
+		"id": "need.bladder",
+		"order": 3,
+		"display_name": "Bexiga",
+		"min": 0,
+		"max": 100,
+		"start": 80,
+		"decay_per_hour": 8,
+		"sleep_decay_mult": 0.4,
+		"color": "#8c6fd1",
+		"on_zero": {
+			"action": "int.fail.accident",
+			"message": "Ops! %s não chegou a tempo ao banheiro.",
+			"effects": [
+				{
+					"type": "need_set",
+					"need": "need.bladder",
+					"value": 100
+				},
+				{
+					"type": "need_set",
+					"need": "need.hygiene",
+					"value": 5
+				},
+				{
+					"type": "add_buff",
+					"buff": "buff.embarrassed"
+				}
+			]
+		}
+	},
+	{
+		"id": "need.hygiene",
+		"order": 4,
+		"display_name": "Higiene",
+		"min": 0,
+		"max": 100,
+		"start": 80,
+		"decay_per_hour": 4,
+		"sleep_decay_mult": 0.4,
+		"color": "#4bb7c9",
+		"zero_flag": "stinky"
+	},
+	{
+		"id": "need.fun",
+		"order": 5,
+		"display_name": "Diversão",
+		"min": 0,
+		"max": 100,
+		"start": 70,
+		"decay_per_hour": 6,
+		"sleep_decay_mult": 0,
+		"color": "#e0607e"
+	},
+	{
+		"id": "need.social",
+		"order": 6,
+		"display_name": "Social",
+		"min": 0,
+		"max": 100,
+		"start": 70,
+		"decay_per_hour": 4,
+		"sleep_decay_mult": 0,
+		"color": "#63b963"
+	}
+]

@@ -1,0 +1,408 @@
+{
+	"id": "lot.lake",
+	"name": "Lago das Garças",
+	"description": "Água calma para pescar, nadar e catar conchas.",
+	"size": [
+		24,
+		24
+	],
+	"neighborhood": {
+		"type": "community",
+		"kind": "lake"
+	},
+	"walls": [],
+	"openings": [],
+	"floors": [
+		{
+			"rect": [
+				5,
+				3,
+				14,
+				9
+			],
+			"floor": "floor.pool"
+		},
+		{
+			"rect": [
+				4,
+				12,
+				16,
+				3
+			],
+			"floor": "floor.stone"
+		},
+		{
+			"rect": [
+				11,
+				15,
+				2,
+				9
+			],
+			"floor": "floor.stone"
+		}
+	],
+	"objects": [
+		{
+			"def": "obj.village.dock",
+			"cell": [
+				6,
+				12
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.village.dock",
+			"cell": [
+				10,
+				12
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.village.dock",
+			"cell": [
+				14,
+				12
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.pool.ladder",
+			"cell": [
+				17,
+				12
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.park.bench",
+			"cell": [
+				6,
+				16
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.park.bench",
+			"cell": [
+				16,
+				16
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.village.dig",
+			"cell": [
+				3,
+				17
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.village.dig",
+			"cell": [
+				20,
+				17
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.grill",
+			"cell": [
+				8,
+				19
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.park.ipe",
+			"cell": [
+				2,
+				5
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.park.ipe",
+			"cell": [
+				21,
+				5
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.park.ipe",
+			"cell": [
+				2,
+				12
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.park.ipe",
+			"cell": [
+				21,
+				12
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.park.lamp",
+			"cell": [
+				13,
+				16
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.toilet.basic",
+			"cell": [
+				21,
+				21
+			],
+			"rot": 3
+		},
+		{
+			"def": "obj.park.flowers",
+			"cell": [
+				4,
+				11
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.park.flowers",
+			"cell": [
+				19,
+				11
+			],
+			"rot": 0
+		}
+	],
+	"decor": [
+		{
+			"prop": "bush",
+			"pos": [
+				1.5,
+				0,
+				2.0
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 600
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				22.5,
+				0,
+				2.0
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 601
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				1.5,
+				0,
+				8.67
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 602
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				22.5,
+				0,
+				8.67
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 603
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				1.5,
+				0,
+				15.33
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 604
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				22.5,
+				0,
+				15.33
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 605
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				1.5,
+				0,
+				22.0
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 606
+		},
+		{
+			"prop": "bush",
+			"pos": [
+				22.5,
+				0,
+				22.0
+			],
+			"rot": 0,
+			"size": [
+				1.0,
+				0.8,
+				1.0
+			],
+			"color": "#4E8A45",
+			"seed": 607
+		},
+		{
+			"prop": "flowerbed",
+			"pos": [
+				4.0,
+				0,
+				22.8
+			],
+			"rot": 0,
+			"size": [
+				1.6,
+				0.2,
+				0.7
+			],
+			"color": "#d9574c",
+			"seed": 620
+		},
+		{
+			"prop": "flowerbed",
+			"pos": [
+				7.2,
+				0,
+				22.8
+			],
+			"rot": 0,
+			"size": [
+				1.6,
+				0.2,
+				0.7
+			],
+			"color": "#e2a13c",
+			"seed": 621
+		},
+		{
+			"prop": "flowerbed",
+			"pos": [
+				10.4,
+				0,
+				22.8
+			],
+			"rot": 0,
+			"size": [
+				1.6,
+				0.2,
+				0.7
+			],
+			"color": "#c8607a",
+			"seed": 622
+		},
+		{
+			"prop": "flowerbed",
+			"pos": [
+				13.6,
+				0,
+				22.8
+			],
+			"rot": 0,
+			"size": [
+				1.6,
+				0.2,
+				0.7
+			],
+			"color": "#d9574c",
+			"seed": 623
+		},
+		{
+			"prop": "flowerbed",
+			"pos": [
+				16.8,
+				0,
+				22.8
+			],
+			"rot": 0,
+			"size": [
+				1.6,
+				0.2,
+				0.7
+			],
+			"color": "#e2a13c",
+			"seed": 624
+		},
+		{
+			"prop": "flowerbed",
+			"pos": [
+				20.0,
+				0,
+				22.8
+			],
+			"rot": 0,
+			"size": [
+				1.6,
+				0.2,
+				0.7
+			],
+			"color": "#c8607a",
+			"seed": 625
+		}
+	]
+}

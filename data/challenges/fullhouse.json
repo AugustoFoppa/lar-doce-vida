@@ -1,0 +1,49 @@
+{
+	"id": "ch.fullhouse",
+	"kind": "life",
+	"order": 4,
+	"name": "Casa Cheia",
+	"difficulty": 1,
+	"description": "A casa que todo mundo quer visitar.",
+	"rules_text": [
+		"Começa com ƒ 8.000",
+		"Amigos, festas e um bichinho"
+	],
+	"reward_text": "Capacho de boas-vindas",
+	"start": {
+		"funds": 8000,
+		"lot": "lot.starter",
+		"free_lot": true
+	},
+	"rules": {},
+	"stages": [
+		{
+			"name": "Casa Cheia",
+			"goals": [
+				{
+					"type": "friends",
+					"text": "Ter 4 amizades na vila",
+					"count": 4
+				},
+				{
+					"type": "parties",
+					"text": "Duas festas com ouro",
+					"medal": 3,
+					"count": 2
+				},
+				{
+					"type": "pets",
+					"text": "Adotar um bichinho",
+					"count": 1
+				}
+			],
+			"reward": {
+				"object": "obj.reward.welcome_mat"
+			}
+		}
+	],
+	"medals": {
+		"gold_days": 18,
+		"silver_days": 28
+	}
+}

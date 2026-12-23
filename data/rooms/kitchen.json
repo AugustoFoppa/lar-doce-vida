@@ -1,0 +1,9 @@
+{
+	"id": "room.kitchen",
+	"display_name": "Cozinha",
+	"size": [4, 4],
+	"floor": "floor.checker",
+	"paint": "paint.butter",
+	"openings": [{"edge": [3, 4, 0], "def": "opening.door_wood"}, {"edge": [0, 1, 1], "def": "opening.window_small"}],
+	"objects": [{"def": "obj.fridge.basic", "cell": [0, 0], "rot": 0}, {"def": "obj.stove.basic", "cell": [1, 0], "rot": 0}, {"def": "obj.sink.kitchen", "cell": [2, 0], "rot": 0}, {"def": "obj.counter.basic", "cell": [3, 0], "rot": 0}, {"def": "obj.counter.basic", "cell": [0, 3], "rot": 1}, {"def": "obj.table.small", "cell": [1, 2], "rot": 0}, {"def": "obj.chair.wood", "cell": [0, 2], "rot": 1}, {"def": "obj.chair.wood", "cell": [2, 2], "rot": 3}]
+}

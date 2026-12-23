@@ -1,0 +1,37 @@
+{
+	"id": "config.help",
+	"tabs": [
+		{"title": "Controles", "lines": [
+			"Câmera: WASD ou setas movem, Q e E giram (ou arraste com o botão direito), a roda do mouse aproxima. C centraliza no morador.",
+			"Agir: clique num móvel, numa pessoa, num bicho ou no chão e escolha. O × na fila cancela.",
+			"Tempo: P ou 0 pausa; 1, 2 e 3 mudam a velocidade; 4 é o ultra.",
+			"Moradores: Espaço passa para o próximo.",
+			"Modos: F1 viver, F2 comprar, F3 construir, F4 ou M bairro.",
+			"Andares e paredes: PageUp e PageDown trocam de andar; Home e End sobem ou abaixam as paredes.",
+			"Na compra e na obra: vírgula e ponto giram a peça, Delete vende, I copia, Ctrl+Z desfaz e Ctrl+Y refaz.",
+			"Jogo: F5 salva, F9 carrega, F12 abre esta ajuda, Esc abre o menu."
+		]},
+		{"title": "Necessidades", "lines": [
+			"São seis: fome, energia, bexiga, higiene, diversão e social. Elas caem com o tempo e o marcador sobre a cabeça muda com o humor.",
+			"Fome: lanche da geladeira (mata pouco) ou uma receita no fogão. Comida boa rende mais.",
+			"Energia: cama descansa mais que sofá. Sem energia, a pessoa desmaia onde estiver.",
+			"Bexiga e higiene: vaso, chuveiro, banheira e pia.",
+			"Diversão: televisão, rádio, livros, computador, jardim, passeios.",
+			"Social: conversar, telefonar, fazer festa. Amizade e romance crescem com o tempo.",
+			"Os balões mostram no que a pessoa está pensando. Móvel quebrado aparece marcado: clique e escolha Consertar."
+		]},
+		{"title": "Carreiras", "source": "careers", "lines": [
+			"Para procurar emprego, clique no computador. Chegar com bom humor e treinar a habilidade da carreira ajuda na promoção.",
+			"As contas chegam pela caixa de correio; atrasadas, cortam a luz e a água."
+		]},
+		{"title": "Receitas", "source": "recipes", "lines": [
+			"No fogão, escolha Cozinhar. Cada nível de culinária libera receitas novas; a do nível seguinte pode queimar. O que sobrar vai para a geladeira."
+		]},
+		{"title": "Construção", "lines": [
+			"F3 abre a obra: paredes, cômodos prontos, portas, janelas, pisos, pinturas, cercas, escadas, telhado e piscina.",
+			"Arraste para desenhar paredes e pisos. A piscina precisa de blocos de pelo menos 2 por 2, ao ar livre, e de uma escada encostada na água.",
+			"Para o 1º andar, coloque uma escada e aperte PageUp. O botão Ver telhado mostra a casa pronta.",
+			"Tudo pode ser desfeito com Ctrl+Z. Só dá para construir na própria casa."
+		]}
+	]
+}

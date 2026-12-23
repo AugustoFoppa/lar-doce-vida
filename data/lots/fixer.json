@@ -1,0 +1,290 @@
+{
+	"id": "lot.fixer",
+	"name": "Casarão da Tia Zulmira",
+	"price": 6000,
+	"description": "Um casarão cansado, cheio de entulho e de boas lembranças.",
+	"slot": "lot.jasmine",
+	"size": [
+		20,
+		15
+	],
+	"floors": [
+		{
+			"rect": [
+				5,
+				3,
+				10,
+				8
+			],
+			"floor": "floor.worn"
+		}
+	],
+	"walls": [
+		{
+			"a": [
+				5,
+				3
+			],
+			"b": [
+				15,
+				3
+			],
+			"front": "paint.stained",
+			"back": "paint.stained"
+		},
+		{
+			"a": [
+				5,
+				3
+			],
+			"b": [
+				5,
+				11
+			],
+			"front": "paint.stained",
+			"back": "paint.stained"
+		},
+		{
+			"a": [
+				15,
+				3
+			],
+			"b": [
+				15,
+				11
+			],
+			"front": "paint.stained",
+			"back": "paint.stained"
+		},
+		{
+			"a": [
+				5,
+				11
+			],
+			"b": [
+				15,
+				11
+			],
+			"front": "paint.stained",
+			"back": "paint.stained"
+		},
+		{
+			"a": [
+				10,
+				3
+			],
+			"b": [
+				10,
+				11
+			],
+			"front": "paint.stained",
+			"back": "paint.stained"
+		},
+		{
+			"a": [
+				5,
+				7
+			],
+			"b": [
+				15,
+				7
+			],
+			"front": "paint.stained",
+			"back": "paint.stained"
+		}
+	],
+	"openings": [
+		{
+			"edge": [
+				7,
+				11,
+				0
+			],
+			"def": "opening.door_wood"
+		},
+		{
+			"edge": [
+				10,
+				5,
+				1
+			],
+			"def": "opening.door_wood"
+		},
+		{
+			"edge": [
+				10,
+				9,
+				1
+			],
+			"def": "opening.door_wood"
+		},
+		{
+			"edge": [
+				7,
+				7,
+				0
+			],
+			"def": "opening.door_wood"
+		},
+		{
+			"edge": [
+				7,
+				3,
+				0
+			],
+			"def": "opening.window_small"
+		},
+		{
+			"edge": [
+				13,
+				3,
+				0
+			],
+			"def": "opening.window_small"
+		},
+		{
+			"edge": [
+				5,
+				9,
+				1
+			],
+			"def": "opening.window_small"
+		}
+	],
+	"objects": [
+		{
+			"def": "obj.fridge.basic",
+			"cell": [
+				5,
+				8
+			],
+			"rot": 1
+		},
+		{
+			"def": "obj.stove.basic",
+			"cell": [
+				5,
+				9
+			],
+			"rot": 1
+		},
+		{
+			"def": "obj.shower.basic",
+			"cell": [
+				14,
+				3
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.toilet.basic",
+			"cell": [
+				11,
+				3
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.sink.basic",
+			"cell": [
+				14,
+				6
+			],
+			"rot": 3
+		},
+		{
+			"def": "obj.rubble",
+			"cell": [
+				5,
+				3
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.rubble",
+			"cell": [
+				8,
+				4
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.rubble",
+			"cell": [
+				6,
+				6
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.rubble",
+			"cell": [
+				12,
+				5
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.rubble",
+			"cell": [
+				8,
+				9
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.rubble",
+			"cell": [
+				6,
+				10
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.rubble",
+			"cell": [
+				13,
+				9
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.rubble",
+			"cell": [
+				11,
+				10
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.rubble",
+			"cell": [
+				14,
+				10
+			],
+			"rot": 0
+		},
+		{
+			"def": "obj.rubble",
+			"cell": [
+				3,
+				12
+			],
+			"rot": 0
+		}
+	],
+	"broken": [
+		[
+			5,
+			8
+		],
+		[
+			5,
+			9
+		],
+		[
+			14,
+			3
+		]
+	]
+}

@@ -1,0 +1,9 @@
+{
+	"id": "room.bathroom",
+	"display_name": "Banheiro",
+	"size": [3, 3],
+	"floor": "floor.tile_blue",
+	"paint": "paint.mosaic_green",
+	"openings": [{"edge": [1, 3, 0], "def": "opening.door_wood"}, {"edge": [0, 1, 1], "def": "opening.window_small"}],
+	"objects": [{"def": "obj.toilet.basic", "cell": [0, 0], "rot": 0}, {"def": "obj.shower.basic", "cell": [2, 0], "rot": 0}, {"def": "obj.sink.basic", "cell": [2, 1], "rot": 3}, {"def": "obj.towel.rack", "cell": [1, 0], "rot": 0}]
+}
